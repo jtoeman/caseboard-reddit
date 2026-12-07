@@ -47,3 +47,8 @@ export async function loadLeaderboard(dateKey: string, username: string | null):
   }
   return { type: 'leaderboard', dateKey, locked: false, total, entries, you };
 }
+
+// How many players closed this case on its day.
+export async function finishedCount(dateKey: string): Promise<number> {
+  return redis.zCard(lbKey(dateKey));
+}

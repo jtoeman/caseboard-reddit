@@ -127,6 +127,13 @@ try {
   assert.equal(archive.stats.currentStreak, 1);
   assert.ok(!archive.days.some((d) => d.dateKey === "2026-12-06"));
 
+  // The feed view: progress and counts, never words.
+  const splash = await json(`/splash?date=${today}`);
+  assert.equal(splash.status, "closed");
+  assert.equal(splash.closedToday, 5);
+  assert.equal(splash.streak, 1);
+  assert.ok(!("words" in splash) && !("view" in splash));
+
   // Future days and days before the first case are refused.
   assert.equal((await api.request("/state?date=2099-01-01")).status, 404);
   assert.equal((await api.request("/state?date=2026-01-01")).status, 404);

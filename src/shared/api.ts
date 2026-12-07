@@ -86,3 +86,22 @@ export type PostResultResponse = {
 export type FlairRequest = { enabled: boolean };
 
 export type FlairResponse = { type: 'flair'; enabled: boolean; ok: boolean; message: string };
+
+// What the inline feed view shows: no words, no clues.
+export type SplashResponse = {
+  type: 'splash';
+  dateKey: string;
+  isToday: boolean;
+  caseNumber: number;
+  caseLabel: string;
+  longDate: string;
+  signedIn: boolean;
+  status: 'new' | 'playing' | 'closed';
+  found: number;
+  totalTargets: number;
+  score: number | null;
+  rank: number | null;
+  closedToday: number; // players who closed this case on its day
+  streak: number;
+  build: string;
+};

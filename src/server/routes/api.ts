@@ -10,6 +10,7 @@ import type {
   LeaderboardResponse,
   PostResultRequest,
   PostResultResponse,
+  SplashResponse,
   StateResponse,
   StatsResponse,
 } from '../../shared/api';
@@ -33,7 +34,7 @@ import {
   savePostedComment,
   saveTutorialSeen,
 } from '../core/saved';
-import { loadLeaderboard, recordScore } from '../core/leaderboard';
+import { finishedCount, loadLeaderboard, recordScore } from '../core/leaderboard';
 import { setStreakFlair } from '../core/flair';
 import { findExisting } from '../core/dailyPost';
 import { buildResultText } from '../../shared/game/shareText';
@@ -284,4 +285,39 @@ api.post('/flair', async (c) => {
     return reply(true, true, 'Your streak is now your flair here.');
   }
   return reply(false, false, 'This community does not allow the app to set flair.');
+});
+
+// The inline feed view: the day, this player's progress, and how many have closed it.
+api.get('/splash', async (c) => {
+  const dateKey = requestedDate(c.req.query('date'));
+  const found = findCase(dateKey);
+  if (!found.ok) return c.json(fail(found.message), 404);
+
+  const userId = currentUserId();
+  const saved = userId ? await loadDay(userId, dateKey) : null;
+  const view = publicView(replay(found.data, saved?.actions ?? []));
+  const [closedToday, outcomes, username] = await Promise.all([
+    finishedCount(dateKey),
+    userId ? loadFinished(userId) : Promise.resolve([]),
+    userId && view.over ? currentUsername() : Promise.resolve(null),
+  ]);
+  const board = username ? await loadLeaderboard(dateKey, username) : null;
+
+  return c.json<SplashResponse>({
+    type: 'splash',
+    dateKey,
+    isToday: dateKey === todayKey(),
+    caseNumber: caseNumberFor(dateKey),
+    caseLabel: caseLabel(dateKey, found.data.theme),
+    longDate: formatLongDate(dateKey),
+    signedIn: Boolean(userId),
+    status: view.over ? 'closed' : view.actionCount > 0 ? 'playing' : 'new',
+    found: view.foundCount,
+    totalTargets: view.totalTargets,
+    score: view.over ? view.tally.score : null,
+    rank: board?.you?.rank ?? null,
+    closedToday,
+    streak: computeStats(outcomes, todayKey()).currentStreak,
+    build: BUILD_LABEL,
+  });
 });

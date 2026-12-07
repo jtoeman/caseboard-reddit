@@ -152,7 +152,7 @@ function fitViewport() {
   var avail = window.innerHeight - used;
   var tileH = Math.floor(Math.max(44, Math.min(tileW, (avail - 4 * BOARD_GAP) / 5)));
   boardEl.style.gridAutoRows = tileH + 'px';
-  var tileFont = Math.max(12, Math.min(14, Math.min(tileW, tileH * 1.2) * 0.17));
+  var tileFont = Math.max(12, Math.min(16, Math.min(tileW, tileH * 1.2) * 0.19));
   boardEl.style.setProperty('--tile-font', tileFont + 'px');
   if (view) fitTileWords();
 }

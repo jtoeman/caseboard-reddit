@@ -62,9 +62,13 @@ The scheduler runs `daily-post` every hour. It makes today's post (`Caseboard #7
 - Post my result: comments the spoiler-free result (`Caseboard #75 · score 7` plus the squares, no link) on the day's post from the player's own account (`runAs: USER`). If Reddit would post it as the app, the comment is deleted and the result is copied instead. One result comment per player per day.
 - Streak flair: opt-in from the Stats dialog. Sets the player's flair in this community to `🔍 <streak>`, updated when they close a case on its day, and cleared when turned off. Needs user flair enabled in the subreddit.
 
+## Feed view (Step 4)
+
+The inline post shows the case number and date, a small blank 5x5 board where the player's found words show as checked cards, their progress (not started, words found, or closed with score and rank), how many players have closed it, and their streak. `GET /api/splash` sends only those numbers, never words or clues. The button opens the full game.
+
 ## Fitting Reddit's frame
 
-Reddit's mobile frame on desktop is about 375x595. The board sizes its rows from the height that is left after the header, clue panel and button, so the whole case fits without scrolling. Tile words use a condensed system font; a word that still does not fit is split once with a hyphen at a natural break (THANK-FUL, GATHER-ING).
+Reddit's mobile frame on desktop is about 375x595. The board sizes its rows from the height that is left after the header, clue panel and button, so the whole case fits without scrolling. Tile words use a condensed system font (12px at the smallest, up to 16px on larger tiles); a word that still does not fit is split once with a hyphen at a natural break (THANK-FUL, GATHER-ING).
 
 ## Testing locally
 
