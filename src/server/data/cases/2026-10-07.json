@@ -1,0 +1,123 @@
+{
+  "date": "2026-10-07",
+  "words": [
+    "BETRAYAL",
+    "ASH",
+    "BITE",
+    "SAWMILL",
+    "MATTRESS",
+    "REFRIGERATOR",
+    "RADAR",
+    "MINUS",
+    "DRACULA",
+    "DWELLING",
+    "OTTER",
+    "RESTAURANT",
+    "MICROPHONE",
+    "FANCY",
+    "LATHE",
+    "BOBSLED",
+    "PARKOUR",
+    "BUTLER",
+    "CANINE",
+    "MOUSE",
+    "CHILL",
+    "COSMOLOGY",
+    "JUMP",
+    "HEADQUARTERS",
+    "FATE"
+  ],
+  "targets": [
+    "BITE",
+    "DRACULA",
+    "DWELLING",
+    "FANCY",
+    "BOBSLED",
+    "BUTLER",
+    "CANINE",
+    "CHILL"
+  ],
+  "doubleCost": [
+    "MATTRESS",
+    "HEADQUARTERS"
+  ],
+  "openingClues": [
+    {
+      "label": "Teeth",
+      "count": 3,
+      "words": [
+        "BITE",
+        "DRACULA",
+        "CANINE"
+      ]
+    },
+    {
+      "label": "Mansion",
+      "count": 3,
+      "words": [
+        "DWELLING",
+        "FANCY",
+        "BUTLER"
+      ]
+    },
+    {
+      "label": "Winter",
+      "count": 2,
+      "words": [
+        "BOBSLED",
+        "CHILL"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Over",
+      "words": [
+        "BITE"
+      ]
+    },
+    {
+      "label": "Undead",
+      "words": [
+        "DRACULA"
+      ]
+    },
+    {
+      "label": "Home",
+      "words": [
+        "DWELLING"
+      ]
+    },
+    {
+      "label": "Posh",
+      "words": [
+        "FANCY"
+      ]
+    },
+    {
+      "label": "Luge",
+      "words": [
+        "BOBSLED"
+      ]
+    },
+    {
+      "label": "Servant",
+      "words": [
+        "BUTLER"
+      ]
+    },
+    {
+      "label": "Dog",
+      "words": [
+        "CANINE"
+      ]
+    },
+    {
+      "label": "Relax",
+      "words": [
+        "CHILL"
+      ]
+    }
+  ],
+  "theme": ""
+}

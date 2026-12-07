@@ -1,0 +1,123 @@
+{
+  "date": "2026-11-19",
+  "words": [
+    "BADMINTON",
+    "VILLAGE",
+    "ESCARGOT",
+    "SPEAKER",
+    "FLU",
+    "CHALLENGE",
+    "TIGER",
+    "HAWK",
+    "DINAH",
+    "BROWNIE",
+    "ATTORNEY",
+    "COPPER",
+    "SHELL",
+    "LIGHTHOUSE",
+    "TITAN",
+    "BATTERY",
+    "BROOK",
+    "AWESOME",
+    "EXPLORER",
+    "POWER PLANT",
+    "PACE",
+    "BAGUETTE",
+    "CHEESECAKE",
+    "COAST",
+    "CURLING"
+  ],
+  "targets": [
+    "ESCARGOT",
+    "FLU",
+    "DINAH",
+    "SHELL",
+    "LIGHTHOUSE",
+    "AWESOME",
+    "PACE",
+    "COAST"
+  ],
+  "doubleCost": [
+    "ATTORNEY",
+    "BATTERY"
+  ],
+  "openingClues": [
+    {
+      "label": "Snail",
+      "count": 3,
+      "words": [
+        "ESCARGOT",
+        "SHELL",
+        "PACE"
+      ]
+    },
+    {
+      "label": "Sick",
+      "count": 2,
+      "words": [
+        "FLU",
+        "AWESOME"
+      ]
+    },
+    {
+      "label": "Shore",
+      "count": 3,
+      "words": [
+        "DINAH",
+        "LIGHTHOUSE",
+        "COAST"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "French",
+      "words": [
+        "ESCARGOT"
+      ]
+    },
+    {
+      "label": "Vaccine",
+      "words": [
+        "FLU"
+      ]
+    },
+    {
+      "label": "Woman",
+      "words": [
+        "DINAH"
+      ]
+    },
+    {
+      "label": "Gas",
+      "words": [
+        "SHELL"
+      ]
+    },
+    {
+      "label": "Fog",
+      "words": [
+        "LIGHTHOUSE"
+      ]
+    },
+    {
+      "label": "Rad",
+      "words": [
+        "AWESOME"
+      ]
+    },
+    {
+      "label": "Speed",
+      "words": [
+        "PACE"
+      ]
+    },
+    {
+      "label": "Atlantic",
+      "words": [
+        "COAST"
+      ]
+    }
+  ],
+  "theme": ""
+}

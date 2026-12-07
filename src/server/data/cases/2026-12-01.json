@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-01",
+  "words": [
+    "CANNON",
+    "LUXURY",
+    "JUPITER",
+    "PUPPET",
+    "SOLSTICE",
+    "COLOSSEUM",
+    "YEARNING",
+    "CHERRY",
+    "CURTAIN",
+    "KING",
+    "PIZZA",
+    "BUTTERFLY",
+    "BUCKET",
+    "LIBRARIAN",
+    "SALSA",
+    "KATNISS",
+    "FORTNITE",
+    "BAND",
+    "BRUSH",
+    "AXE",
+    "CHART",
+    "HEAD",
+    "COVER",
+    "EARWIG",
+    "TOGA"
+  ],
+  "targets": [
+    "JUPITER",
+    "COLOSSEUM",
+    "YEARNING",
+    "CHERRY",
+    "PIZZA",
+    "KATNISS",
+    "CHART",
+    "TOGA"
+  ],
+  "doubleCost": [
+    "HEAD",
+    "COVER"
+  ],
+  "openingClues": [
+    {
+      "label": "Roman",
+      "count": 3,
+      "words": [
+        "JUPITER",
+        "COLOSSEUM",
+        "TOGA"
+      ]
+    },
+    {
+      "label": "Hunger",
+      "count": 2,
+      "words": [
+        "YEARNING",
+        "KATNISS"
+      ]
+    },
+    {
+      "label": "Pie",
+      "count": 3,
+      "words": [
+        "CHERRY",
+        "PIZZA",
+        "CHART"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Zeus",
+      "words": [
+        "JUPITER"
+      ]
+    },
+    {
+      "label": "Wonder",
+      "words": [
+        "COLOSSEUM"
+      ]
+    },
+    {
+      "label": "Desire",
+      "words": [
+        "YEARNING"
+      ]
+    },
+    {
+      "label": "Fruit",
+      "words": [
+        "CHERRY"
+      ]
+    },
+    {
+      "label": "Pepperoni",
+      "words": [
+        "PIZZA"
+      ]
+    },
+    {
+      "label": "JLaw",
+      "words": [
+        "KATNISS"
+      ]
+    },
+    {
+      "label": "Graph",
+      "words": [
+        "CHART"
+      ]
+    },
+    {
+      "label": "Costume",
+      "words": [
+        "TOGA"
+      ]
+    }
+  ],
+  "theme": ""
+}

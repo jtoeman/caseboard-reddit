@@ -1,0 +1,123 @@
+{
+  "date": "2026-11-10",
+  "words": [
+    "HUMOR",
+    "KIWI",
+    "FUSION",
+    "VALET",
+    "WAVE",
+    "TWIST",
+    "IRONIC",
+    "WINDOW",
+    "FLAGPOLE",
+    "VANE",
+    "PATROL",
+    "COFFEE",
+    "FIGURE",
+    "BOUTIQUE",
+    "ICE CUBE",
+    "COUSCOUS",
+    "COURTESY",
+    "DINGO",
+    "SNUB",
+    "CYCLE",
+    "JURASSIC",
+    "EDITOR",
+    "COSMOS",
+    "GAME",
+    "BADGER"
+  ],
+  "targets": [
+    "FUSION",
+    "WAVE",
+    "TWIST",
+    "FLAGPOLE",
+    "ICE CUBE",
+    "SNUB",
+    "CYCLE",
+    "GAME"
+  ],
+  "doubleCost": [
+    "BOUTIQUE",
+    "COSMOS"
+  ],
+  "openingClues": [
+    {
+      "label": "Cold",
+      "count": 3,
+      "words": [
+        "FUSION",
+        "ICE CUBE",
+        "SNUB"
+      ]
+    },
+    {
+      "label": "Ride",
+      "count": 3,
+      "words": [
+        "WAVE",
+        "FLAGPOLE",
+        "CYCLE"
+      ]
+    },
+    {
+      "label": "Turn",
+      "count": 2,
+      "words": [
+        "TWIST",
+        "GAME"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Reactor",
+      "words": [
+        "FUSION"
+      ]
+    },
+    {
+      "label": "Surf",
+      "words": [
+        "WAVE"
+      ]
+    },
+    {
+      "label": "Ending",
+      "words": [
+        "TWIST"
+      ]
+    },
+    {
+      "label": "Salute",
+      "words": [
+        "FLAGPOLE"
+      ]
+    },
+    {
+      "label": "Tray",
+      "words": [
+        "ICE CUBE"
+      ]
+    },
+    {
+      "label": "Ignore",
+      "words": [
+        "SNUB"
+      ]
+    },
+    {
+      "label": "Washer",
+      "words": [
+        "CYCLE"
+      ]
+    },
+    {
+      "label": "Monopoly",
+      "words": [
+        "GAME"
+      ]
+    }
+  ],
+  "theme": ""
+}

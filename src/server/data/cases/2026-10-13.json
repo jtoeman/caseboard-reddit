@@ -1,0 +1,123 @@
+{
+  "date": "2026-10-13",
+  "words": [
+    "CHOICE",
+    "CONAN",
+    "ISOLATION",
+    "RUNNER",
+    "FALL",
+    "PICKLE",
+    "TRUST",
+    "RESONANCE",
+    "THERMOSTAT",
+    "DAGGER",
+    "GRIZZLY",
+    "MINISTER",
+    "RIVER",
+    "PISTON",
+    "MIDNIGHT",
+    "TALENT",
+    "BARREN",
+    "EPEE",
+    "MOONLIGHT",
+    "PEAR",
+    "EGGS",
+    "LENO",
+    "ICE",
+    "TRAIT",
+    "CURTAIN"
+  ],
+  "targets": [
+    "CONAN",
+    "RUNNER",
+    "THERMOSTAT",
+    "DAGGER",
+    "MIDNIGHT",
+    "EPEE",
+    "EGGS",
+    "LENO"
+  ],
+  "doubleCost": [
+    "FALL",
+    "MINISTER"
+  ],
+  "openingClues": [
+    {
+      "label": "Late",
+      "count": 3,
+      "words": [
+        "CONAN",
+        "MIDNIGHT",
+        "LENO"
+      ]
+    },
+    {
+      "label": "Blade",
+      "count": 3,
+      "words": [
+        "RUNNER",
+        "DAGGER",
+        "EPEE"
+      ]
+    },
+    {
+      "label": "Nest",
+      "count": 2,
+      "words": [
+        "THERMOSTAT",
+        "EGGS"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Barbarian",
+      "words": [
+        "CONAN"
+      ]
+    },
+    {
+      "label": "Sprint",
+      "words": [
+        "RUNNER"
+      ]
+    },
+    {
+      "label": "Celsius",
+      "words": [
+        "THERMOSTAT"
+      ]
+    },
+    {
+      "label": "Cloak",
+      "words": [
+        "DAGGER"
+      ]
+    },
+    {
+      "label": "24",
+      "words": [
+        "MIDNIGHT"
+      ]
+    },
+    {
+      "label": "Fencing",
+      "words": [
+        "EPEE"
+      ]
+    },
+    {
+      "label": "Dozen",
+      "words": [
+        "EGGS"
+      ]
+    },
+    {
+      "label": "Jay",
+      "words": [
+        "LENO"
+      ]
+    }
+  ],
+  "theme": ""
+}

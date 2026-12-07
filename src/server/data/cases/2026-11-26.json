@@ -1,0 +1,123 @@
+{
+  "date": "2026-11-26",
+  "words": [
+    "THANKFUL",
+    "FAMILY",
+    "FOOTBALL",
+    "MASHED",
+    "TRADITION",
+    "VACATION",
+    "PECAN PIE",
+    "AUTUMN",
+    "GRATITUDE",
+    "DINNER",
+    "HARVEST",
+    "PARADE",
+    "BEANS",
+    "GATHERING",
+    "CRANBERRIES",
+    "MEAL",
+    "MAYFLOWER",
+    "GRAVY",
+    "POLITICS",
+    "STUFFING",
+    "PLYMOUTH",
+    "TURKEY",
+    "FEAST",
+    "CORNBREAD",
+    "DRIVING"
+  ],
+  "targets": [
+    "PECAN PIE",
+    "PARADE",
+    "BEANS",
+    "GATHERING",
+    "STUFFING",
+    "TURKEY",
+    "CORNBREAD",
+    "DRIVING"
+  ],
+  "doubleCost": [
+    "DINNER",
+    "MAYFLOWER"
+  ],
+  "openingClues": [
+    {
+      "label": "Oven",
+      "count": 4,
+      "words": [
+        "PECAN PIE",
+        "STUFFING",
+        "TURKEY",
+        "CORNBREAD"
+      ]
+    },
+    {
+      "label": "Route",
+      "count": 2,
+      "words": [
+        "PARADE",
+        "DRIVING"
+      ]
+    },
+    {
+      "label": "Magic",
+      "count": 2,
+      "words": [
+        "BEANS",
+        "GATHERING"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Crust",
+      "words": [
+        "PECAN PIE"
+      ]
+    },
+    {
+      "label": "Macys",
+      "words": [
+        "PARADE"
+      ]
+    },
+    {
+      "label": "Lima",
+      "words": [
+        "BEANS"
+      ]
+    },
+    {
+      "label": "Ensemble",
+      "words": [
+        "GATHERING"
+      ]
+    },
+    {
+      "label": "Teddy",
+      "words": [
+        "STUFFING"
+      ]
+    },
+    {
+      "label": "Gobble",
+      "words": [
+        "TURKEY"
+      ]
+    },
+    {
+      "label": "Cob",
+      "words": [
+        "CORNBREAD"
+      ]
+    },
+    {
+      "label": "Car",
+      "words": [
+        "DRIVING"
+      ]
+    }
+  ],
+  "theme": "Thanksgiving"
+}

@@ -1,0 +1,123 @@
+{
+  "date": "2026-10-23",
+  "words": [
+    "MOSQUITO",
+    "PLEASURE",
+    "VERTIGO",
+    "BLACKSMITH",
+    "TURRET",
+    "FOLDER",
+    "NOVELTY",
+    "MASK",
+    "CHOMP",
+    "CHICK",
+    "LIVERY",
+    "TELEPORT",
+    "PAVILION",
+    "AGREE",
+    "HANDSTAND",
+    "AUDITOR",
+    "DIZZY",
+    "GHOST",
+    "BUTTERFLY",
+    "ESSENCE",
+    "FITTINGS",
+    "CLAMP",
+    "BADMINTON",
+    "SNAKE",
+    "BOX"
+  ],
+  "targets": [
+    "MOSQUITO",
+    "VERTIGO",
+    "CHOMP",
+    "HANDSTAND",
+    "DIZZY",
+    "GHOST",
+    "ESSENCE",
+    "SNAKE"
+  ],
+  "doubleCost": [
+    "AGREE",
+    "AUDITOR"
+  ],
+  "openingClues": [
+    {
+      "label": "Bite",
+      "count": 3,
+      "words": [
+        "MOSQUITO",
+        "CHOMP",
+        "SNAKE"
+      ]
+    },
+    {
+      "label": "Balance",
+      "count": 3,
+      "words": [
+        "VERTIGO",
+        "HANDSTAND",
+        "DIZZY"
+      ]
+    },
+    {
+      "label": "Spirit",
+      "count": 2,
+      "words": [
+        "GHOST",
+        "ESSENCE"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Malaria",
+      "words": [
+        "MOSQUITO"
+      ]
+    },
+    {
+      "label": "Hitchcock",
+      "words": [
+        "VERTIGO"
+      ]
+    },
+    {
+      "label": "Teeth",
+      "words": [
+        "CHOMP"
+      ]
+    },
+    {
+      "label": "Gymnastics",
+      "words": [
+        "HANDSTAND"
+      ]
+    },
+    {
+      "label": "Spinning",
+      "words": [
+        "DIZZY"
+      ]
+    },
+    {
+      "label": "Ignore",
+      "words": [
+        "GHOST"
+      ]
+    },
+    {
+      "label": "Core",
+      "words": [
+        "ESSENCE"
+      ]
+    },
+    {
+      "label": "Hiss",
+      "words": [
+        "SNAKE"
+      ]
+    }
+  ],
+  "theme": ""
+}

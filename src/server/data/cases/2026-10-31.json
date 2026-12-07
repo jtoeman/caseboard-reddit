@@ -1,0 +1,123 @@
+{
+  "date": "2026-10-31",
+  "words": [
+    "GHOST",
+    "NURSE",
+    "FIREMAN",
+    "MARIO",
+    "SPONGEBOB",
+    "MUMMY",
+    "CLOWN",
+    "DINOSAUR",
+    "CHUCKY",
+    "WITCH",
+    "NINJA",
+    "DETECTIVE",
+    "COWBOY",
+    "ALIEN",
+    "KNIGHT",
+    "CYBORG",
+    "HERO",
+    "PIRATE",
+    "CHEF",
+    "DEMON",
+    "ATHLETE",
+    "ASTRONAUT",
+    "QUEEN",
+    "MERMAID",
+    "PILOT"
+  ],
+  "targets": [
+    "FIREMAN",
+    "MARIO",
+    "KNIGHT",
+    "HERO",
+    "CHEF",
+    "DEMON",
+    "ATHLETE",
+    "ASTRONAUT"
+  ],
+  "doubleCost": [
+    "WITCH",
+    "PILOT"
+  ],
+  "openingClues": [
+    {
+      "label": "Hot",
+      "count": 3,
+      "words": [
+        "FIREMAN",
+        "CHEF",
+        "DEMON"
+      ]
+    },
+    {
+      "label": "Super",
+      "count": 2,
+      "words": [
+        "MARIO",
+        "HERO"
+      ]
+    },
+    {
+      "label": "Helmet",
+      "count": 3,
+      "words": [
+        "KNIGHT",
+        "ATHLETE",
+        "ASTRONAUT"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Hydrant",
+      "words": [
+        "FIREMAN"
+      ]
+    },
+    {
+      "label": "Luigi",
+      "words": [
+        "MARIO"
+      ]
+    },
+    {
+      "label": "Sword",
+      "words": [
+        "KNIGHT"
+      ]
+    },
+    {
+      "label": "Marvel",
+      "words": [
+        "HERO"
+      ]
+    },
+    {
+      "label": "Cook",
+      "words": [
+        "CHEF"
+      ]
+    },
+    {
+      "label": "Devil",
+      "words": [
+        "DEMON"
+      ]
+    },
+    {
+      "label": "Ball",
+      "words": [
+        "ATHLETE"
+      ]
+    },
+    {
+      "label": "Armstrong",
+      "words": [
+        "ASTRONAUT"
+      ]
+    }
+  ],
+  "theme": "Trick Or Treat"
+}

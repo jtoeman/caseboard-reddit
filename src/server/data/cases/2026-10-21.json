@@ -1,0 +1,123 @@
+{
+  "date": "2026-10-21",
+  "words": [
+    "CHEST",
+    "COLOR",
+    "ENVY",
+    "ARK",
+    "PAD",
+    "STATS",
+    "BETRAY",
+    "SPEAR",
+    "CAP",
+    "IGNITION",
+    "MARBLES",
+    "MEMORY",
+    "CROSSING",
+    "ERROR",
+    "ATHENS",
+    "EDGE",
+    "YAM",
+    "MARTINI",
+    "CARROT",
+    "PROFESSOR",
+    "MANTLE",
+    "PIANO",
+    "LATCH",
+    "MERCENARY",
+    "ROCKET"
+  ],
+  "targets": [
+    "COLOR",
+    "ARK",
+    "PAD",
+    "IGNITION",
+    "MARBLES",
+    "CROSSING",
+    "EDGE",
+    "ROCKET"
+  ],
+  "doubleCost": [
+    "MEMORY",
+    "MARTINI"
+  ],
+  "openingClues": [
+    {
+      "label": "Border",
+      "count": 3,
+      "words": [
+        "COLOR",
+        "CROSSING",
+        "EDGE"
+      ]
+    },
+    {
+      "label": "Lost",
+      "count": 2,
+      "words": [
+        "ARK",
+        "MARBLES"
+      ]
+    },
+    {
+      "label": "Launch",
+      "count": 3,
+      "words": [
+        "PAD",
+        "IGNITION",
+        "ROCKET"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Rainbow",
+      "words": [
+        "COLOR"
+      ]
+    },
+    {
+      "label": "Raiders",
+      "words": [
+        "ARK"
+      ]
+    },
+    {
+      "label": "Mattress",
+      "words": [
+        "PAD"
+      ]
+    },
+    {
+      "label": "Starter",
+      "words": [
+        "IGNITION"
+      ]
+    },
+    {
+      "label": "Glass",
+      "words": [
+        "MARBLES"
+      ]
+    },
+    {
+      "label": "Guard",
+      "words": [
+        "CROSSING"
+      ]
+    },
+    {
+      "label": "Side",
+      "words": [
+        "EDGE"
+      ]
+    },
+    {
+      "label": "Missile",
+      "words": [
+        "ROCKET"
+      ]
+    }
+  ],
+  "theme": ""
+}

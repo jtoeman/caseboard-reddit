@@ -1,0 +1,123 @@
+{
+  "date": "2026-11-11",
+  "words": [
+    "CHAPEL",
+    "DENSITY",
+    "FIFTH",
+    "ROWING",
+    "PASSIONFRUIT",
+    "MUSEUM",
+    "WHEY",
+    "MERCHANT",
+    "LIGHT",
+    "BULLET",
+    "COPPER",
+    "SILVER",
+    "HORSESHOE",
+    "PEN",
+    "KEANU",
+    "SOLAR PANEL",
+    "HISTORICAL",
+    "PHILOSOPHY",
+    "BOUNCER",
+    "PICTURE",
+    "MOZZARELLA",
+    "CITADEL",
+    "STRATEGY",
+    "PILATES",
+    "SETUP"
+  ],
+  "targets": [
+    "MUSEUM",
+    "WHEY",
+    "LIGHT",
+    "BULLET",
+    "KEANU",
+    "PICTURE",
+    "MOZZARELLA",
+    "SETUP"
+  ],
+  "doubleCost": [
+    "PASSIONFRUIT",
+    "HORSESHOE"
+  ],
+  "openingClues": [
+    {
+      "label": "Frame",
+      "count": 3,
+      "words": [
+        "MUSEUM",
+        "PICTURE",
+        "SETUP"
+      ]
+    },
+    {
+      "label": "Dairy",
+      "count": 2,
+      "words": [
+        "WHEY",
+        "MOZZARELLA"
+      ]
+    },
+    {
+      "label": "Speed",
+      "count": 3,
+      "words": [
+        "LIGHT",
+        "BULLET",
+        "KEANU"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Art",
+      "words": [
+        "MUSEUM"
+      ]
+    },
+    {
+      "label": "Protein",
+      "words": [
+        "WHEY"
+      ]
+    },
+    {
+      "label": "Bulb",
+      "words": [
+        "LIGHT"
+      ]
+    },
+    {
+      "label": "Gun",
+      "words": [
+        "BULLET"
+      ]
+    },
+    {
+      "label": "Wick",
+      "words": [
+        "KEANU"
+      ]
+    },
+    {
+      "label": "Selfie",
+      "words": [
+        "PICTURE"
+      ]
+    },
+    {
+      "label": "Cheese",
+      "words": [
+        "MOZZARELLA"
+      ]
+    },
+    {
+      "label": "Configure",
+      "words": [
+        "SETUP"
+      ]
+    }
+  ],
+  "theme": ""
+}

@@ -1,0 +1,123 @@
+{
+  "date": "2026-10-04",
+  "words": [
+    "LOCK",
+    "X",
+    "IPAD",
+    "HACKER",
+    "GOLD",
+    "ROOM",
+    "RAVIOLI",
+    "DOCTOR",
+    "ARM",
+    "STADIUM",
+    "MILK",
+    "SUNSET",
+    "THEATER",
+    "DIME",
+    "DUKE",
+    "ERASER",
+    "COUNT",
+    "ROCK",
+    "TEDDY BEAR",
+    "HAIL",
+    "NEBULA",
+    "PARIS",
+    "CALZONE",
+    "MONOLITH",
+    "FINGERS"
+  ],
+  "targets": [
+    "X",
+    "RAVIOLI",
+    "STADIUM",
+    "THEATER",
+    "DIME",
+    "TEDDY BEAR",
+    "CALZONE",
+    "FINGERS"
+  ],
+  "doubleCost": [
+    "IPAD",
+    "COUNT"
+  ],
+  "openingClues": [
+    {
+      "label": "Ten",
+      "count": 3,
+      "words": [
+        "X",
+        "DIME",
+        "FINGERS"
+      ]
+    },
+    {
+      "label": "Filled",
+      "count": 3,
+      "words": [
+        "RAVIOLI",
+        "TEDDY BEAR",
+        "CALZONE"
+      ]
+    },
+    {
+      "label": "Venue",
+      "count": 2,
+      "words": [
+        "STADIUM",
+        "THEATER"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Spot",
+      "words": [
+        "X"
+      ]
+    },
+    {
+      "label": "Cheese",
+      "words": [
+        "RAVIOLI"
+      ]
+    },
+    {
+      "label": "Arena",
+      "words": [
+        "STADIUM"
+      ]
+    },
+    {
+      "label": "Broadway",
+      "words": [
+        "THEATER"
+      ]
+    },
+    {
+      "label": "Coin",
+      "words": [
+        "DIME"
+      ]
+    },
+    {
+      "label": "Snuggle",
+      "words": [
+        "TEDDY BEAR"
+      ]
+    },
+    {
+      "label": "Pizza",
+      "words": [
+        "CALZONE"
+      ]
+    },
+    {
+      "label": "Sticky",
+      "words": [
+        "FINGERS"
+      ]
+    }
+  ],
+  "theme": ""
+}

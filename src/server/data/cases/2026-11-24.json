@@ -1,0 +1,123 @@
+{
+  "date": "2026-11-24",
+  "words": [
+    "MEDUSA",
+    "DIFFRACTION",
+    "INDIANA",
+    "MONUMENT",
+    "PAPER",
+    "SPARROW",
+    "DESIGNER",
+    "CRAYON",
+    "PLANE",
+    "ROD",
+    "RELIEF",
+    "ORCA",
+    "FUTURE",
+    "BREEZE",
+    "FILM",
+    "SCOUT",
+    "MEETING",
+    "HECTOR",
+    "TIMER",
+    "SUNSET",
+    "SHEEP",
+    "GRAVITY",
+    "BLIZZARD",
+    "GARTERS",
+    "PUZZLE"
+  ],
+  "targets": [
+    "MEDUSA",
+    "INDIANA",
+    "PLANE",
+    "ROD",
+    "FUTURE",
+    "FILM",
+    "SUNSET",
+    "GARTERS"
+  ],
+  "doubleCost": [
+    "HECTOR",
+    "SPARROW"
+  ],
+  "openingClues": [
+    {
+      "label": "Snakes",
+      "count": 4,
+      "words": [
+        "MEDUSA",
+        "INDIANA",
+        "PLANE",
+        "GARTERS"
+      ]
+    },
+    {
+      "label": "Reel",
+      "count": 2,
+      "words": [
+        "ROD",
+        "FILM"
+      ]
+    },
+    {
+      "label": "Horizon",
+      "count": 2,
+      "words": [
+        "FUTURE",
+        "SUNSET"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Myth",
+      "words": [
+        "MEDUSA"
+      ]
+    },
+    {
+      "label": "Jones",
+      "words": [
+        "INDIANA"
+      ]
+    },
+    {
+      "label": "Boeing",
+      "words": [
+        "PLANE"
+      ]
+    },
+    {
+      "label": "Fishing",
+      "words": [
+        "ROD"
+      ]
+    },
+    {
+      "label": "Past",
+      "words": [
+        "FUTURE"
+      ]
+    },
+    {
+      "label": "Movie",
+      "words": [
+        "FILM"
+      ]
+    },
+    {
+      "label": "Dusk",
+      "words": [
+        "SUNSET"
+      ]
+    },
+    {
+      "label": "Belts",
+      "words": [
+        "GARTERS"
+      ]
+    }
+  ],
+  "theme": ""
+}

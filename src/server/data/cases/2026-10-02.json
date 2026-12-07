@@ -1,0 +1,123 @@
+{
+  "date": "2026-10-02",
+  "words": [
+    "HOLLYWOOD",
+    "TABLE",
+    "BATMAN",
+    "YIELD",
+    "SPOON",
+    "KITTEN",
+    "WINDOW",
+    "SAHARA",
+    "CLOCK",
+    "JURASSIC",
+    "CHAIR",
+    "NIAGARA",
+    "MIRROR",
+    "EGYPT",
+    "LAMP",
+    "CAR",
+    "DOOR",
+    "MENU",
+    "KEYBOARD",
+    "TSUNAMI",
+    "BLANKET",
+    "GODZILLA",
+    "DESK",
+    "TIMES",
+    "SWITCH"
+  ],
+  "targets": [
+    "HOLLYWOOD",
+    "TABLE",
+    "YIELD",
+    "SPOON",
+    "JURASSIC",
+    "CAR",
+    "MENU",
+    "TIMES"
+  ],
+  "doubleCost": [
+    "CHAIR",
+    "NIAGARA"
+  ],
+  "openingClues": [
+    {
+      "label": "Sign",
+      "count": 3,
+      "words": [
+        "HOLLYWOOD",
+        "YIELD",
+        "TIMES"
+      ]
+    },
+    {
+      "label": "Dinner",
+      "count": 3,
+      "words": [
+        "TABLE",
+        "SPOON",
+        "MENU"
+      ]
+    },
+    {
+      "label": "Park",
+      "count": 2,
+      "words": [
+        "JURASSIC",
+        "CAR"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Studios",
+      "words": [
+        "HOLLYWOOD"
+      ]
+    },
+    {
+      "label": "Postpone",
+      "words": [
+        "TABLE"
+      ]
+    },
+    {
+      "label": "Slow",
+      "words": [
+        "YIELD"
+      ]
+    },
+    {
+      "label": "Cuddle",
+      "words": [
+        "SPOON"
+      ]
+    },
+    {
+      "label": "Age",
+      "words": [
+        "JURASSIC"
+      ]
+    },
+    {
+      "label": "Passenger",
+      "words": [
+        "CAR"
+      ]
+    },
+    {
+      "label": "Order",
+      "words": [
+        "MENU"
+      ]
+    },
+    {
+      "label": "News",
+      "words": [
+        "TIMES"
+      ]
+    }
+  ],
+  "theme": ""
+}

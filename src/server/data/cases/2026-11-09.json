@@ -1,0 +1,123 @@
+{
+  "date": "2026-11-09",
+  "words": [
+    "TYPE",
+    "MAJESTY",
+    "DRY",
+    "BROADWAY",
+    "CONSUL",
+    "OBLIGATION",
+    "ARTIST",
+    "HIP HOP",
+    "SUBWAY",
+    "AMBASSADOR",
+    "TRANQUIL",
+    "LIQUORICE",
+    "ALPACA",
+    "BANKER",
+    "BLANKET",
+    "PATHOLOGY",
+    "SMOG",
+    "ALEXANDER",
+    "BOX",
+    "SKATE",
+    "HYDRA",
+    "LO-FI",
+    "VILLA",
+    "HOBBIT",
+    "VANILLA"
+  ],
+  "targets": [
+    "TYPE",
+    "DRY",
+    "ARTIST",
+    "HIP HOP",
+    "SUBWAY",
+    "SKATE",
+    "LO-FI",
+    "VANILLA"
+  ],
+  "doubleCost": [
+    "BROADWAY",
+    "ALPACA"
+  ],
+  "openingClues": [
+    {
+      "label": "Genre",
+      "count": 3,
+      "words": [
+        "TYPE",
+        "HIP HOP",
+        "LO-FI"
+      ]
+    },
+    {
+      "label": "Ice",
+      "count": 3,
+      "words": [
+        "DRY",
+        "SKATE",
+        "VANILLA"
+      ]
+    },
+    {
+      "label": "Graffiti",
+      "count": 2,
+      "words": [
+        "ARTIST",
+        "SUBWAY"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Keyboard",
+      "words": [
+        "TYPE"
+      ]
+    },
+    {
+      "label": "Wit",
+      "words": [
+        "DRY"
+      ]
+    },
+    {
+      "label": "Painter",
+      "words": [
+        "ARTIST"
+      ]
+    },
+    {
+      "label": "Rap",
+      "words": [
+        "HIP HOP"
+      ]
+    },
+    {
+      "label": "Metro",
+      "words": [
+        "SUBWAY"
+      ]
+    },
+    {
+      "label": "Roller",
+      "words": [
+        "SKATE"
+      ]
+    },
+    {
+      "label": "Beats",
+      "words": [
+        "LO-FI"
+      ]
+    },
+    {
+      "label": "Bean",
+      "words": [
+        "VANILLA"
+      ]
+    }
+  ],
+  "theme": ""
+}

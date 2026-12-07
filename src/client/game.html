@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+<title>Caseboard</title>
+<link rel="stylesheet" href="./game.css" />
+</head>
+<body>
+
+<div class="app">
+  <div class="masthead">
+    <div class="masthead-row">
+      <div class="masthead-title">
+        <div class="eyebrow"><span id="eyebrowLabel">Loading&hellip;</span></div>
+        <h1>Caseboard</h1>
+        <p class="tagline">Find the 8 words to solve the case (beware the red herrings!)</p>
+      </div>
+      <span class="head-actions">
+        <button type="button" class="help-btn" id="helpBtn">How to play</button>
+        <button type="button" class="help-btn" id="archiveBtn" hidden>Archive</button>
+      </span>
+    </div>
+  </div>
+
+  <div class="clue-panel" id="cluePanel">
+    <div class="clue-row">
+      <span class="clue-label">Current clue</span>
+      <span class="clue-label" id="clueIndexLabel">&nbsp;</span>
+    </div>
+    <div class="clue-text" id="clueText">Loading the case&hellip;</div>
+    <div class="dots-row" id="dotsRow">
+      <div class="dots" id="clueDots"></div>
+      <span class="dots-caption" id="turnCaption"></span>
+    </div>
+    <div class="header-share-row" id="headerShareRow" hidden>
+      <button type="button" class="primary btn-sm" id="viewResultBtn">View result</button>
+    </div>
+  </div>
+
+  <div class="board-wrap"><div class="board" id="board"></div><span class="feedback-toast" id="feedbackToast" aria-live="polite"></span></div>
+
+  <div class="turn-controls">
+    <button id="passBtn" disabled>Proceed to next clue</button>
+  </div>
+
+  <div class="history" id="history">
+    <div class="history-label" id="historyLabel" hidden>Previous Clues:</div>
+    <div class="log" id="log"></div>
+  </div>
+</div>
+
+<dialog id="helpModal">
+  <div class="modal-inner">
+    <div class="modal-header">
+      <h2>How Caseboard works</h2>
+      <button type="button" class="modal-close" id="helpCloseBtn">Close</button>
+    </div>
+
+    <div class="tut-panel" id="tutPlay">
+      <p class="tut-prompt" id="tutPrompt"></p>
+      <hr class="tut-divider">
+      <div class="wiz-visual">
+        <div class="wiz-clue-card">
+          <span class="clue-label">Current clue</span>
+          <div class="clue-text">FRUIT <span class="clue-count">&middot; 2</span></div>
+          <div class="dots" id="tutDots"></div>
+        </div>
+      </div>
+      <div class="tut-board" id="tutBoard"></div>
+    </div>
+
+    <div class="tut-panel" id="tutClosing" hidden>
+      <h3 class="wiz-step-title">Now you&rsquo;ve got it, good luck!</h3>
+      <p>
+        Remember, the opening clues cover every target between them. Try to find all the
+        answers in the opening round for max points!
+      </p>
+      <div class="wiz-visual">
+        <div class="wiz-score-card"><b>Final Score</b> (lower is better)<br># clues used<br>+ 1 per miss or skip<br>+ 2 per Red Herring miss</div>
+      </div>
+      <p>
+        3 points is a perfect score. A note from case file 37: guess the word you are surest
+        of first. The cases are curated by humans who make mistakes (sorry!), and a new case
+        opens every day at midnight Eastern. Thanks for playing!
+      </p>
+    </div>
+
+    <div class="wizard-nav">
+      <button type="button" class="primary" id="tutPrimaryBtn" hidden>Continue</button>
+    </div>
+  </div>
+</dialog>
+
+<dialog id="confirmModal">
+  <div class="modal-inner">
+    <div class="modal-header">
+      <h2 id="confirmHeader">Guesses left</h2>
+    </div>
+    <p id="confirmText">You can still make more guesses this turn. Proceed anyway?</p>
+    <div class="actions">
+      <button type="button" id="confirmBackBtn">Go Back</button>
+      <button type="button" class="primary" id="confirmProceedBtn">Proceed</button>
+    </div>
+  </div>
+</dialog>
+
+<dialog id="nextClueModal">
+  <div class="modal-inner">
+    <div class="modal-header">
+      <h2>Next Clue&hellip;</h2>
+    </div>
+    <div class="nc-clue" id="nextClueLabel"></div>
+    <div class="nc-status" id="nextClueStatus"></div>
+    <div class="actions">
+      <button type="button" class="primary" id="nextClueOkBtn">Let&rsquo;s go</button>
+    </div>
+  </div>
+</dialog>
+
+<dialog id="resultModal">
+  <div class="modal-inner">
+    <div class="modal-header">
+      <h2 id="resultHeadline">Case cleared</h2>
+      <button type="button" class="modal-close" id="resultCloseBtn">Close</button>
+    </div>
+    <div class="share-card">
+      <span class="share-heading" id="shareHeading">CASEBOARD</span>
+      <div id="shareGrid"></div>
+    </div>
+    <div class="stats" id="resultStats"></div>
+    <div class="actions">
+      <button class="primary" id="shareBtn">Copy spoiler-free result</button>
+    </div>
+    <div class="toast" id="toast"></div>
+    <div class="next-case" id="nextCase"></div>
+  </div>
+</dialog>
+
+<script type="module" src="./game.js"></script>
+</body>
+</html>

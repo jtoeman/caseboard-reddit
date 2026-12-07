@@ -1,0 +1,123 @@
+{
+  "date": "2026-10-03",
+  "words": [
+    "PRINTER",
+    "COVER",
+    "EAGLE",
+    "COTTON",
+    "ZEPPELIN",
+    "GENOME",
+    "MARIO",
+    "MANX",
+    "HULK",
+    "TARZAN",
+    "CANADA",
+    "HAM",
+    "OUTLET",
+    "LINE",
+    "FAIR",
+    "METEOR",
+    "MAIL",
+    "MOTH",
+    "TRIANGLE",
+    "WRIGHT",
+    "SUSHI",
+    "SHELL",
+    "BACK",
+    "BRANCH",
+    "CHRISTIAN"
+  ],
+  "targets": [
+    "PRINTER",
+    "EAGLE",
+    "MARIO",
+    "MANX",
+    "MAIL",
+    "WRIGHT",
+    "SHELL",
+    "CHRISTIAN"
+  ],
+  "doubleCost": [
+    "HULK",
+    "HAM"
+  ],
+  "openingClues": [
+    {
+      "label": "Brother",
+      "count": 4,
+      "words": [
+        "PRINTER",
+        "MARIO",
+        "WRIGHT",
+        "CHRISTIAN"
+      ]
+    },
+    {
+      "label": "Bald",
+      "count": 2,
+      "words": [
+        "EAGLE",
+        "MANX"
+      ]
+    },
+    {
+      "label": "Snail",
+      "count": 2,
+      "words": [
+        "MAIL",
+        "SHELL"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Epson",
+      "words": [
+        "PRINTER"
+      ]
+    },
+    {
+      "label": "America",
+      "words": [
+        "EAGLE"
+      ]
+    },
+    {
+      "label": "Plumber",
+      "words": [
+        "MARIO"
+      ]
+    },
+    {
+      "label": "Cat",
+      "words": [
+        "MANX"
+      ]
+    },
+    {
+      "label": "Junk",
+      "words": [
+        "MAIL"
+      ]
+    },
+    {
+      "label": "Flight",
+      "words": [
+        "WRIGHT"
+      ]
+    },
+    {
+      "label": "Turtle",
+      "words": [
+        "SHELL"
+      ]
+    },
+    {
+      "label": "Religious",
+      "words": [
+        "CHRISTIAN"
+      ]
+    }
+  ],
+  "theme": ""
+}

@@ -1,0 +1,123 @@
+{
+  "date": "2026-11-23",
+  "words": [
+    "KING ARTHUR",
+    "GULL",
+    "BEAKER",
+    "ACCIDENT",
+    "CONDUCT",
+    "GRID",
+    "MAP",
+    "FORESTER",
+    "SCIENTIST",
+    "FROYO",
+    "ISLAND",
+    "WHARF",
+    "MYTH",
+    "PRINCIPAL",
+    "CAPE",
+    "VIENNA",
+    "CHOCOLATE",
+    "MANATEE",
+    "MANILA",
+    "EPIC",
+    "TECTONICS",
+    "VOLCANISM",
+    "FISH",
+    "EMPATHY",
+    "DEDICATION"
+  ],
+  "targets": [
+    "KING ARTHUR",
+    "BEAKER",
+    "MAP",
+    "SCIENTIST",
+    "MYTH",
+    "CAPE",
+    "EPIC",
+    "FISH"
+  ],
+  "doubleCost": [
+    "CONDUCT",
+    "GRID"
+  ],
+  "openingClues": [
+    {
+      "label": "Legend",
+      "count": 4,
+      "words": [
+        "KING ARTHUR",
+        "MAP",
+        "MYTH",
+        "EPIC"
+      ]
+    },
+    {
+      "label": "Lab",
+      "count": 2,
+      "words": [
+        "BEAKER",
+        "SCIENTIST"
+      ]
+    },
+    {
+      "label": "Cod",
+      "count": 2,
+      "words": [
+        "CAPE",
+        "FISH"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Camelot",
+      "words": [
+        "KING ARTHUR"
+      ]
+    },
+    {
+      "label": "Container",
+      "words": [
+        "BEAKER"
+      ]
+    },
+    {
+      "label": "Atlas",
+      "words": [
+        "MAP"
+      ]
+    },
+    {
+      "label": "Microscope",
+      "words": [
+        "SCIENTIST"
+      ]
+    },
+    {
+      "label": "Tale",
+      "words": [
+        "MYTH"
+      ]
+    },
+    {
+      "label": "Horn",
+      "words": [
+        "CAPE"
+      ]
+    },
+    {
+      "label": "Massive",
+      "words": [
+        "EPIC"
+      ]
+    },
+    {
+      "label": "Lure",
+      "words": [
+        "FISH"
+      ]
+    }
+  ],
+  "theme": ""
+}

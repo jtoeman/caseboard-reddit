@@ -1,0 +1,123 @@
+{
+  "date": "2026-11-06",
+  "words": [
+    "JOUSTING",
+    "SEWING",
+    "SCREWDRIVER",
+    "ACCELERATION",
+    "INSPECTOR",
+    "WISDOM",
+    "BOWLING",
+    "MINT",
+    "EMPEROR",
+    "JUNCTION",
+    "THYME",
+    "LOG",
+    "STATUE",
+    "EXCHANGE",
+    "CANVAS",
+    "AWARENESS",
+    "CHANDELIER",
+    "FINALE",
+    "BODYBUILDING",
+    "BARN",
+    "DUBAI",
+    "DOCK",
+    "RECIPE",
+    "NEEDLES",
+    "GUN"
+  ],
+  "targets": [
+    "SEWING",
+    "BOWLING",
+    "MINT",
+    "THYME",
+    "CANVAS",
+    "RECIPE",
+    "NEEDLES",
+    "GUN"
+  ],
+  "doubleCost": [
+    "WISDOM",
+    "JUNCTION"
+  ],
+  "openingClues": [
+    {
+      "label": "Pins",
+      "count": 3,
+      "words": [
+        "SEWING",
+        "BOWLING",
+        "NEEDLES"
+      ]
+    },
+    {
+      "label": "Herb",
+      "count": 3,
+      "words": [
+        "MINT",
+        "THYME",
+        "RECIPE"
+      ]
+    },
+    {
+      "label": "Blank",
+      "count": 2,
+      "words": [
+        "CANVAS",
+        "GUN"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Hem",
+      "words": [
+        "SEWING"
+      ]
+    },
+    {
+      "label": "Strike",
+      "words": [
+        "BOWLING"
+      ]
+    },
+    {
+      "label": "Toothpaste",
+      "words": [
+        "MINT"
+      ]
+    },
+    {
+      "label": "Clock",
+      "words": [
+        "THYME"
+      ]
+    },
+    {
+      "label": "Paint",
+      "words": [
+        "CANVAS"
+      ]
+    },
+    {
+      "label": "Cooking",
+      "words": [
+        "RECIPE"
+      ]
+    },
+    {
+      "label": "Pointy",
+      "words": [
+        "NEEDLES"
+      ]
+    },
+    {
+      "label": "Shoot",
+      "words": [
+        "GUN"
+      ]
+    }
+  ],
+  "theme": ""
+}

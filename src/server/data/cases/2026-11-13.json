@@ -1,0 +1,123 @@
+{
+  "date": "2026-11-13",
+  "words": [
+    "EXTINGUISHER",
+    "SARDINE",
+    "CHARM",
+    "GELATO",
+    "HOLE",
+    "BASEBALL",
+    "RING",
+    "OCEAN",
+    "SAXOPHONE",
+    "ENJOY",
+    "BREWERY",
+    "GOLF",
+    "EASTER",
+    "SNORKEL",
+    "JOY",
+    "SHOVEL",
+    "ESCALATOR",
+    "FLASH",
+    "RECORDS",
+    "FLUTE",
+    "CABLE",
+    "CARAT",
+    "ARCHER",
+    "EXCAVATE",
+    "TORONTO"
+  ],
+  "targets": [
+    "EXTINGUISHER",
+    "RING",
+    "OCEAN",
+    "ENJOY",
+    "EASTER",
+    "SHOVEL",
+    "RECORDS",
+    "EXCAVATE"
+  ],
+  "doubleCost": [
+    "CHARM",
+    "GOLF"
+  ],
+  "openingClues": [
+    {
+      "label": "Fire",
+      "count": 2,
+      "words": [
+        "EXTINGUISHER",
+        "RING"
+      ]
+    },
+    {
+      "label": "Island",
+      "count": 3,
+      "words": [
+        "OCEAN",
+        "EASTER",
+        "RECORDS"
+      ]
+    },
+    {
+      "label": "Dig",
+      "count": 3,
+      "words": [
+        "ENJOY",
+        "SHOVEL",
+        "EXCAVATE"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Red",
+      "words": [
+        "EXTINGUISHER"
+      ]
+    },
+    {
+      "label": "Engagement",
+      "words": [
+        "RING"
+      ]
+    },
+    {
+      "label": "Pacific",
+      "words": [
+        "OCEAN"
+      ]
+    },
+    {
+      "label": "Revel",
+      "words": [
+        "ENJOY"
+      ]
+    },
+    {
+      "label": "Egg",
+      "words": [
+        "EASTER"
+      ]
+    },
+    {
+      "label": "Garden",
+      "words": [
+        "SHOVEL"
+      ]
+    },
+    {
+      "label": "Preserves",
+      "words": [
+        "RECORDS"
+      ]
+    },
+    {
+      "label": "Hole",
+      "words": [
+        "EXCAVATE"
+      ]
+    }
+  ],
+  "theme": ""
+}

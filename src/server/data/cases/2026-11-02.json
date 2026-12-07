@@ -1,0 +1,123 @@
+{
+  "date": "2026-11-02",
+  "words": [
+    "LIFEGUARD",
+    "FROG",
+    "CARROT",
+    "PASTRY",
+    "MERLIN",
+    "PETAL",
+    "VALET",
+    "LIGHTER",
+    "YOGURT",
+    "PEGASUS",
+    "CHIVES",
+    "PUDDING",
+    "UMPIRE",
+    "BANGKOK",
+    "MANILA",
+    "POCKET",
+    "BASS",
+    "SCHOOL",
+    "DRESSING",
+    "SEED",
+    "GOURD",
+    "WATCH",
+    "COUSCOUS",
+    "GOUDA",
+    "BLOW"
+  ],
+  "targets": [
+    "LIFEGUARD",
+    "PASTRY",
+    "PETAL",
+    "YOGURT",
+    "PUDDING",
+    "UMPIRE",
+    "SEED",
+    "BLOW"
+  ],
+  "doubleCost": [
+    "FROG",
+    "POCKET"
+  ],
+  "openingClues": [
+    {
+      "label": "Whistle",
+      "count": 3,
+      "words": [
+        "LIFEGUARD",
+        "UMPIRE",
+        "BLOW"
+      ]
+    },
+    {
+      "label": "Dessert",
+      "count": 3,
+      "words": [
+        "PASTRY",
+        "YOGURT",
+        "PUDDING"
+      ]
+    },
+    {
+      "label": "Flower",
+      "count": 2,
+      "words": [
+        "PETAL",
+        "SEED"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Pool",
+      "words": [
+        "LIFEGUARD"
+      ]
+    },
+    {
+      "label": "Eclair",
+      "words": [
+        "PASTRY"
+      ]
+    },
+    {
+      "label": "Rose",
+      "words": [
+        "PETAL"
+      ]
+    },
+    {
+      "label": "Greek",
+      "words": [
+        "YOGURT"
+      ]
+    },
+    {
+      "label": "Chocolate",
+      "words": [
+        "PUDDING"
+      ]
+    },
+    {
+      "label": "Referee",
+      "words": [
+        "UMPIRE"
+      ]
+    },
+    {
+      "label": "Germinate",
+      "words": [
+        "SEED"
+      ]
+    },
+    {
+      "label": "Hole",
+      "words": [
+        "BLOW"
+      ]
+    }
+  ],
+  "theme": ""
+}

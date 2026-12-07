@@ -1,0 +1,123 @@
+{
+  "date": "2026-11-18",
+  "words": [
+    "CANOPY",
+    "LOUDSPEAKER",
+    "CARETAKER",
+    "ARRAY",
+    "SKATE",
+    "BUOY",
+    "CHALK",
+    "FACTORY",
+    "BENCH",
+    "NEO",
+    "DAGGER",
+    "VERANDA",
+    "SAUTÉ",
+    "PHEASANT",
+    "CONFIDENCE",
+    "TEA",
+    "PENDANT",
+    "ENTOMOLOGIST",
+    "CHESS",
+    "MOVIE",
+    "ILLUSION",
+    "DWARF",
+    "PERMAFROST",
+    "TRUFFLE",
+    "VEAL"
+  ],
+  "targets": [
+    "ARRAY",
+    "SKATE",
+    "CHALK",
+    "NEO",
+    "SAUTÉ",
+    "CHESS",
+    "MOVIE",
+    "TRUFFLE"
+  ],
+  "doubleCost": [
+    "BENCH",
+    "PHEASANT"
+  ],
+  "openingClues": [
+    {
+      "label": "Matrix",
+      "count": 3,
+      "words": [
+        "ARRAY",
+        "NEO",
+        "MOVIE"
+      ]
+    },
+    {
+      "label": "Board",
+      "count": 3,
+      "words": [
+        "SKATE",
+        "CHALK",
+        "CHESS"
+      ]
+    },
+    {
+      "label": "Fries",
+      "count": 2,
+      "words": [
+        "SAUTÉ",
+        "TRUFFLE"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Grid",
+      "words": [
+        "ARRAY"
+      ]
+    },
+    {
+      "label": "Roller",
+      "words": [
+        "SKATE"
+      ]
+    },
+    {
+      "label": "Sidewalk",
+      "words": [
+        "CHALK"
+      ]
+    },
+    {
+      "label": "Modern",
+      "words": [
+        "NEO"
+      ]
+    },
+    {
+      "label": "Pan",
+      "words": [
+        "SAUTÉ"
+      ]
+    },
+    {
+      "label": "King",
+      "words": [
+        "CHESS"
+      ]
+    },
+    {
+      "label": "Film",
+      "words": [
+        "MOVIE"
+      ]
+    },
+    {
+      "label": "Fancy",
+      "words": [
+        "TRUFFLE"
+      ]
+    }
+  ],
+  "theme": ""
+}

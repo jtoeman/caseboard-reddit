@@ -1,0 +1,123 @@
+{
+  "date": "2026-10-20",
+  "words": [
+    "CLOCK",
+    "KIWI",
+    "BRAVERY",
+    "KONG",
+    "CAIRO",
+    "NEUTRINO",
+    "HANGER",
+    "DEBATE",
+    "FILMMAKER",
+    "GLIDER",
+    "SUPPORT",
+    "ELECTRICIAN",
+    "PERSIMMON",
+    "OIL",
+    "ROYAL",
+    "COMPUTER",
+    "BED",
+    "FLOUNDER",
+    "ARTHUR",
+    "MACHINERY",
+    "RODEO",
+    "GAME",
+    "FIGURE",
+    "BOW",
+    "CAKE"
+  ],
+  "targets": [
+    "KIWI",
+    "KONG",
+    "SUPPORT",
+    "PERSIMMON",
+    "ROYAL",
+    "ARTHUR",
+    "GAME",
+    "CAKE"
+  ],
+  "doubleCost": [
+    "BRAVERY",
+    "FILMMAKER"
+  ],
+  "openingClues": [
+    {
+      "label": "Fruit",
+      "count": 3,
+      "words": [
+        "KIWI",
+        "PERSIMMON",
+        "CAKE"
+      ]
+    },
+    {
+      "label": "King",
+      "count": 3,
+      "words": [
+        "KONG",
+        "ROYAL",
+        "ARTHUR"
+      ]
+    },
+    {
+      "label": "Console",
+      "count": 2,
+      "words": [
+        "SUPPORT",
+        "GAME"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Bird",
+      "words": [
+        "KIWI"
+      ]
+    },
+    {
+      "label": "Donkey",
+      "words": [
+        "KONG"
+      ]
+    },
+    {
+      "label": "Backup",
+      "words": [
+        "SUPPORT"
+      ]
+    },
+    {
+      "label": "Orange",
+      "words": [
+        "PERSIMMON"
+      ]
+    },
+    {
+      "label": "Flush",
+      "words": [
+        "ROYAL"
+      ]
+    },
+    {
+      "label": "Ashe",
+      "words": [
+        "ARTHUR"
+      ]
+    },
+    {
+      "label": "Board",
+      "words": [
+        "GAME"
+      ]
+    },
+    {
+      "label": "Chocolate",
+      "words": [
+        "CAKE"
+      ]
+    }
+  ],
+  "theme": ""
+}

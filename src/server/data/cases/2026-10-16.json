@@ -1,0 +1,123 @@
+{
+  "date": "2026-10-16",
+  "words": [
+    "CROSSFIT",
+    "PLATYPUS",
+    "HORN",
+    "FLARE",
+    "HORSESHOE",
+    "FILTER",
+    "TRUTH",
+    "PERSEUS",
+    "GOZILLA",
+    "UNICORN",
+    "WALL-E",
+    "TREADMILL",
+    "FINCH",
+    "BENCH",
+    "WRENCH",
+    "CASE",
+    "MUG",
+    "SHRIMP",
+    "NOZZLE",
+    "WASP",
+    "BOWLER",
+    "TOWEL",
+    "STOCKYARD",
+    "SKUNK",
+    "STICK"
+  ],
+  "targets": [
+    "CROSSFIT",
+    "FILTER",
+    "TREADMILL",
+    "FINCH",
+    "BENCH",
+    "MUG",
+    "WASP",
+    "TOWEL"
+  ],
+  "doubleCost": [
+    "PLATYPUS",
+    "UNICORN"
+  ],
+  "openingClues": [
+    {
+      "label": "Gym",
+      "count": 4,
+      "words": [
+        "CROSSFIT",
+        "TREADMILL",
+        "BENCH",
+        "TOWEL"
+      ]
+    },
+    {
+      "label": "Coffee",
+      "count": 2,
+      "words": [
+        "FILTER",
+        "MUG"
+      ]
+    },
+    {
+      "label": "Wings",
+      "count": 2,
+      "words": [
+        "FINCH",
+        "WASP"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Workout",
+      "words": [
+        "CROSSFIT"
+      ]
+    },
+    {
+      "label": "Refine",
+      "words": [
+        "FILTER"
+      ]
+    },
+    {
+      "label": "Endless",
+      "words": [
+        "TREADMILL"
+      ]
+    },
+    {
+      "label": "Bird",
+      "words": [
+        "FINCH"
+      ]
+    },
+    {
+      "label": "Press",
+      "words": [
+        "BENCH"
+      ]
+    },
+    {
+      "label": "Drink",
+      "words": [
+        "MUG"
+      ]
+    },
+    {
+      "label": "Sting",
+      "words": [
+        "WASP"
+      ]
+    },
+    {
+      "label": "Wet",
+      "words": [
+        "TOWEL"
+      ]
+    }
+  ],
+  "theme": ""
+}

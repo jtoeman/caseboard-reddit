@@ -1,0 +1,123 @@
+{
+  "date": "2026-10-19",
+  "words": [
+    "GEARBOX",
+    "SEDIMENT",
+    "PING PONG",
+    "SUNLIGHT",
+    "BATTLESHIP",
+    "BARGAIN",
+    "EXCITEMENT",
+    "COST",
+    "MAYO",
+    "SURGEON",
+    "SCREW",
+    "SPARE",
+    "TAPE",
+    "VELOCITY",
+    "SCULPTURE",
+    "HORROR",
+    "CASHIER",
+    "CRUST",
+    "COOK",
+    "DESTINY",
+    "TREASURE",
+    "CATAPULT",
+    "KAYAK",
+    "ROBIN HOOD",
+    "BACON"
+  ],
+  "targets": [
+    "PING PONG",
+    "BATTLESHIP",
+    "COST",
+    "SURGEON",
+    "CASHIER",
+    "COOK",
+    "TREASURE",
+    "KAYAK"
+  ],
+  "doubleCost": [
+    "GEARBOX",
+    "SCULPTURE"
+  ],
+  "openingClues": [
+    {
+      "label": "Paddle",
+      "count": 2,
+      "words": [
+        "PING PONG",
+        "KAYAK"
+      ]
+    },
+    {
+      "label": "Sunk",
+      "count": 3,
+      "words": [
+        "BATTLESHIP",
+        "COST",
+        "TREASURE"
+      ]
+    },
+    {
+      "label": "Profession",
+      "count": 3,
+      "words": [
+        "SURGEON",
+        "CASHIER",
+        "COOK"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Forrest",
+      "words": [
+        "PING PONG"
+      ]
+    },
+    {
+      "label": "Potemkin",
+      "words": [
+        "BATTLESHIP"
+      ]
+    },
+    {
+      "label": "Price",
+      "words": [
+        "COST"
+      ]
+    },
+    {
+      "label": "Procedure",
+      "words": [
+        "SURGEON"
+      ]
+    },
+    {
+      "label": "Register",
+      "words": [
+        "CASHIER"
+      ]
+    },
+    {
+      "label": "Chef",
+      "words": [
+        "COOK"
+      ]
+    },
+    {
+      "label": "Buried",
+      "words": [
+        "TREASURE"
+      ]
+    },
+    {
+      "label": "Expedia",
+      "words": [
+        "KAYAK"
+      ]
+    }
+  ],
+  "theme": ""
+}

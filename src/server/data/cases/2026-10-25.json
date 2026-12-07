@@ -1,0 +1,123 @@
+{
+  "date": "2026-10-25",
+  "words": [
+    "BASILICA",
+    "LEAF",
+    "MARVEL",
+    "COUCH",
+    "PAGER",
+    "ESTEEM",
+    "ENVELOPE",
+    "SKATER",
+    "SYRUP",
+    "EMPRESS",
+    "SPARTACUS",
+    "COLONIAL",
+    "SECRET",
+    "AROUND",
+    "GYMNASTICS",
+    "MIRROR",
+    "NEWT",
+    "RAINBOW",
+    "PARACHUTE",
+    "SUGAR",
+    "MAT",
+    "LEVIATHAN",
+    "PROSPECTOR",
+    "JACK",
+    "SLEDDING"
+  ],
+  "targets": [
+    "LEAF",
+    "ESTEEM",
+    "SYRUP",
+    "AROUND",
+    "GYMNASTICS",
+    "MIRROR",
+    "SUGAR",
+    "JACK"
+  ],
+  "doubleCost": [
+    "RAINBOW",
+    "PARACHUTE"
+  ],
+  "openingClues": [
+    {
+      "label": "Maple",
+      "count": 3,
+      "words": [
+        "LEAF",
+        "SYRUP",
+        "SUGAR"
+      ]
+    },
+    {
+      "label": "Self",
+      "count": 2,
+      "words": [
+        "ESTEEM",
+        "MIRROR"
+      ]
+    },
+    {
+      "label": "Jump",
+      "count": 3,
+      "words": [
+        "AROUND",
+        "GYMNASTICS",
+        "JACK"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Branch",
+      "words": [
+        "LEAF"
+      ]
+    },
+    {
+      "label": "Ego",
+      "words": [
+        "ESTEEM"
+      ]
+    },
+    {
+      "label": "Pancakes",
+      "words": [
+        "SYRUP"
+      ]
+    },
+    {
+      "label": "Nearby",
+      "words": [
+        "AROUND"
+      ]
+    },
+    {
+      "label": "Backflip",
+      "words": [
+        "GYMNASTICS"
+      ]
+    },
+    {
+      "label": "Image",
+      "words": [
+        "MIRROR"
+      ]
+    },
+    {
+      "label": "Cane",
+      "words": [
+        "SUGAR"
+      ]
+    },
+    {
+      "label": "Jill",
+      "words": [
+        "JACK"
+      ]
+    }
+  ],
+  "theme": ""
+}

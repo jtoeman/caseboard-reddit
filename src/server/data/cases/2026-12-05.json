@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-05",
+  "words": [
+    "CHESS",
+    "COVER",
+    "DIAL",
+    "PRINTER",
+    "WHARF",
+    "NOVICE",
+    "HAMMER",
+    "PAYMENT",
+    "BETRAYAL",
+    "YODA",
+    "PICKLE",
+    "ESTEEM",
+    "MANOR",
+    "APP",
+    "ARCHITECT",
+    "PAINTER",
+    "TELEPORT",
+    "RESTAURANT",
+    "CONVENT",
+    "ANTENNA",
+    "ALADDIN",
+    "MOONLIGHT",
+    "FACE",
+    "STATION",
+    "CAP"
+  ],
+  "targets": [
+    "DIAL",
+    "NOVICE",
+    "PAYMENT",
+    "YODA",
+    "PICKLE",
+    "APP",
+    "ANTENNA",
+    "STATION"
+  ],
+  "doubleCost": [
+    "TELEPORT",
+    "MOONLIGHT"
+  ],
+  "openingClues": [
+    {
+      "label": "Radio",
+      "count": 3,
+      "words": [
+        "DIAL",
+        "ANTENNA",
+        "STATION"
+      ]
+    },
+    {
+      "label": "Green",
+      "count": 3,
+      "words": [
+        "NOVICE",
+        "YODA",
+        "PICKLE"
+      ]
+    },
+    {
+      "label": "Venmo",
+      "count": 2,
+      "words": [
+        "PAYMENT",
+        "APP"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Turn",
+      "words": [
+        "DIAL"
+      ]
+    },
+    {
+      "label": "Rookie",
+      "words": [
+        "NOVICE"
+      ]
+    },
+    {
+      "label": "Cash",
+      "words": [
+        "PAYMENT"
+      ]
+    },
+    {
+      "label": "Force",
+      "words": [
+        "YODA"
+      ]
+    },
+    {
+      "label": "Cucumber",
+      "words": [
+        "PICKLE"
+      ]
+    },
+    {
+      "label": "Store",
+      "words": [
+        "APP"
+      ]
+    },
+    {
+      "label": "Frequency",
+      "words": [
+        "ANTENNA"
+      ]
+    },
+    {
+      "label": "Subway",
+      "words": [
+        "STATION"
+      ]
+    }
+  ],
+  "theme": ""
+}

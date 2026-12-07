@@ -1,0 +1,123 @@
+{
+  "date": "2026-10-22",
+  "words": [
+    "RADAR",
+    "CABIN",
+    "DRIVER",
+    "RAT",
+    "PAYMENT",
+    "ANXIETY",
+    "PROBLEM",
+    "APPETIZER",
+    "RADIO",
+    "FORUM",
+    "ARMCHAIR",
+    "STAMPS",
+    "PRETZEL",
+    "PAINTER",
+    "BIRCH",
+    "HARMONY",
+    "TYPIST",
+    "BASE",
+    "CLAM",
+    "HISTORY",
+    "CLUBHOUSE",
+    "POKEMON",
+    "WEBCAM",
+    "MONITOR",
+    "MAZE"
+  ],
+  "targets": [
+    "CABIN",
+    "PAYMENT",
+    "PROBLEM",
+    "STAMPS",
+    "BIRCH",
+    "HISTORY",
+    "POKEMON",
+    "MAZE"
+  ],
+  "doubleCost": [
+    "DRIVER",
+    "RAT"
+  ],
+  "openingClues": [
+    {
+      "label": "Log",
+      "count": 3,
+      "words": [
+        "CABIN",
+        "BIRCH",
+        "HISTORY"
+      ]
+    },
+    {
+      "label": "Collect",
+      "count": 3,
+      "words": [
+        "PAYMENT",
+        "STAMPS",
+        "POKEMON"
+      ]
+    },
+    {
+      "label": "Solve",
+      "count": 2,
+      "words": [
+        "PROBLEM",
+        "MAZE"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Woods",
+      "words": [
+        "CABIN"
+      ]
+    },
+    {
+      "label": "Cash",
+      "words": [
+        "PAYMENT"
+      ]
+    },
+    {
+      "label": "Challenge",
+      "words": [
+        "PROBLEM"
+      ]
+    },
+    {
+      "label": "Envelope",
+      "words": [
+        "STAMPS"
+      ]
+    },
+    {
+      "label": "Tree",
+      "words": [
+        "BIRCH"
+      ]
+    },
+    {
+      "label": "Past",
+      "words": [
+        "HISTORY"
+      ]
+    },
+    {
+      "label": "Cards",
+      "words": [
+        "POKEMON"
+      ]
+    },
+    {
+      "label": "Twisted",
+      "words": [
+        "MAZE"
+      ]
+    }
+  ],
+  "theme": ""
+}

@@ -1,0 +1,123 @@
+{
+  "date": "2026-11-29",
+  "words": [
+    "LENS",
+    "FOOT",
+    "CART",
+    "CLAM",
+    "WINCH",
+    "BRAKE",
+    "CEMENT",
+    "SINGAPORE",
+    "LUGE",
+    "STRAIT",
+    "ADVENTURE",
+    "CAR",
+    "FISHING",
+    "LETTUCE",
+    "CONCERT",
+    "ACTOR",
+    "CHIPMUNK",
+    "JUDGMENT",
+    "PUDDING",
+    "MOUNT",
+    "MYSTERY",
+    "ATMOSPHERE",
+    "TOUCH",
+    "WHEEL",
+    "FORUM"
+  ],
+  "targets": [
+    "LENS",
+    "WINCH",
+    "BRAKE",
+    "LUGE",
+    "ADVENTURE",
+    "CHIPMUNK",
+    "TOUCH",
+    "WHEEL"
+  ],
+  "doubleCost": [
+    "JUDGMENT",
+    "PUDDING"
+  ],
+  "openingClues": [
+    {
+      "label": "Contact",
+      "count": 2,
+      "words": [
+        "LENS",
+        "TOUCH"
+      ]
+    },
+    {
+      "label": "Squeak",
+      "count": 4,
+      "words": [
+        "WINCH",
+        "BRAKE",
+        "CHIPMUNK",
+        "WHEEL"
+      ]
+    },
+    {
+      "label": "Adrenaline",
+      "count": 2,
+      "words": [
+        "LUGE",
+        "ADVENTURE"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Glass",
+      "words": [
+        "LENS"
+      ]
+    },
+    {
+      "label": "Haul",
+      "words": [
+        "WINCH"
+      ]
+    },
+    {
+      "label": "Stop",
+      "words": [
+        "BRAKE"
+      ]
+    },
+    {
+      "label": "Bobsled",
+      "words": [
+        "LUGE"
+      ]
+    },
+    {
+      "label": "Journey",
+      "words": [
+        "ADVENTURE"
+      ]
+    },
+    {
+      "label": "Alvin",
+      "words": [
+        "CHIPMUNK"
+      ]
+    },
+    {
+      "label": "Sense",
+      "words": [
+        "TOUCH"
+      ]
+    },
+    {
+      "label": "Axle",
+      "words": [
+        "WHEEL"
+      ]
+    }
+  ],
+  "theme": ""
+}

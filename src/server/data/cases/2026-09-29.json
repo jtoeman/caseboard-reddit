@@ -1,0 +1,123 @@
+{
+  "date": "2026-09-29",
+  "words": [
+    "DUCK",
+    "BRUIN",
+    "SABRE",
+    "FLAME",
+    "HURRICANE",
+    "AVALANCHE",
+    "CAPITAL",
+    "STAR",
+    "JET",
+    "OILER",
+    "PANTHER",
+    "KING",
+    "WILD",
+    "CANADIEN",
+    "PREDATOR",
+    "DEVIL",
+    "ISLANDER",
+    "RANGER",
+    "SENATOR",
+    "FLYER",
+    "PENGUIN",
+    "SHARK",
+    "BLUE",
+    "LIGHTNING",
+    "MAPLE LEAF"
+  ],
+  "targets": [
+    "DUCK",
+    "BRUIN",
+    "CAPITAL",
+    "CANADIEN",
+    "RANGER",
+    "SENATOR",
+    "PENGUIN",
+    "MAPLE LEAF"
+  ],
+  "doubleCost": [
+    "ISLANDER",
+    "SHARK"
+  ],
+  "openingClues": [
+    {
+      "label": "Waterfowl",
+      "count": 2,
+      "words": [
+        "DUCK",
+        "PENGUIN"
+      ]
+    },
+    {
+      "label": "Original",
+      "count": 4,
+      "words": [
+        "BRUIN",
+        "CANADIEN",
+        "RANGER",
+        "MAPLE LEAF"
+      ]
+    },
+    {
+      "label": "Elected",
+      "count": 2,
+      "words": [
+        "CAPITAL",
+        "SENATOR"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Mighty",
+      "words": [
+        "DUCK"
+      ]
+    },
+    {
+      "label": "Bear",
+      "words": [
+        "BRUIN"
+      ]
+    },
+    {
+      "label": "Washington",
+      "words": [
+        "CAPITAL"
+      ]
+    },
+    {
+      "label": "Francophone",
+      "words": [
+        "CANADIEN"
+      ]
+    },
+    {
+      "label": "MSG",
+      "words": [
+        "RANGER"
+      ]
+    },
+    {
+      "label": "Bernie",
+      "words": [
+        "SENATOR"
+      ]
+    },
+    {
+      "label": "Tuxedo",
+      "words": [
+        "PENGUIN"
+      ]
+    },
+    {
+      "label": "Syrup",
+      "words": [
+        "MAPLE LEAF"
+      ]
+    }
+  ],
+  "theme": "NHL Opening Night"
+}

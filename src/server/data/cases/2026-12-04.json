@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-04",
+  "words": [
+    "SINK",
+    "MARIO",
+    "SATELLITE",
+    "SPOON",
+    "LUNGS",
+    "COTTON",
+    "WALNUT",
+    "THUMB",
+    "LEAF",
+    "ULYSSES",
+    "GONG",
+    "DWELLING",
+    "RHINO",
+    "RIGHT",
+    "TARZAN",
+    "SECRET",
+    "FEATHER",
+    "TRUST",
+    "TILE",
+    "GREEN",
+    "TEMPLE",
+    "ROTUNDA",
+    "GLASS",
+    "GOLD",
+    "SIBLINGS"
+  ],
+  "targets": [
+    "MARIO",
+    "SPOON",
+    "LEAF",
+    "RIGHT",
+    "TILE",
+    "GREEN",
+    "GLASS",
+    "SIBLINGS"
+  ],
+  "doubleCost": [
+    "DWELLING",
+    "FEATHER"
+  ],
+  "openingClues": [
+    {
+      "label": "Brothers",
+      "count": 3,
+      "words": [
+        "MARIO",
+        "RIGHT",
+        "SIBLINGS"
+      ]
+    },
+    {
+      "label": "Tea",
+      "count": 3,
+      "words": [
+        "SPOON",
+        "LEAF",
+        "GREEN"
+      ]
+    },
+    {
+      "label": "Marble",
+      "count": 2,
+      "words": [
+        "TILE",
+        "GLASS"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Luigi",
+      "words": [
+        "MARIO"
+      ]
+    },
+    {
+      "label": "Soup",
+      "words": [
+        "SPOON"
+      ]
+    },
+    {
+      "label": "Maple",
+      "words": [
+        "LEAF"
+      ]
+    },
+    {
+      "label": "Correct",
+      "words": [
+        "RIGHT"
+      ]
+    },
+    {
+      "label": "Kitchen",
+      "words": [
+        "TILE"
+      ]
+    },
+    {
+      "label": "Grass",
+      "words": [
+        "GREEN"
+      ]
+    },
+    {
+      "label": "Window",
+      "words": [
+        "GLASS"
+      ]
+    },
+    {
+      "label": "Relatives",
+      "words": [
+        "SIBLINGS"
+      ]
+    }
+  ],
+  "theme": ""
+}

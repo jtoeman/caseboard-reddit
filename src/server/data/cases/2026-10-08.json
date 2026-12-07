@@ -1,0 +1,123 @@
+{
+  "date": "2026-10-08",
+  "words": [
+    "LOBBY",
+    "DOMINOES",
+    "SCISSORS",
+    "TOFU",
+    "EARTH",
+    "CREEK",
+    "GREEN",
+    "SACK",
+    "INCLINE",
+    "GUACAMOLE",
+    "CHEETAH",
+    "INSULATION",
+    "LEAF",
+    "SNOW",
+    "ATTIC",
+    "TOP",
+    "JIGSAW",
+    "SWAMP",
+    "QUEST",
+    "RAISIN",
+    "BOURBON",
+    "CENTIPEDE",
+    "BOX",
+    "LISBON",
+    "CARD"
+  ],
+  "targets": [
+    "SCISSORS",
+    "EARTH",
+    "GREEN",
+    "INSULATION",
+    "SNOW",
+    "ATTIC",
+    "JIGSAW",
+    "BOX"
+  ],
+  "doubleCost": [
+    "LOBBY",
+    "SACK"
+  ],
+  "openingClues": [
+    {
+      "label": "Tool",
+      "count": 3,
+      "words": [
+        "SCISSORS",
+        "JIGSAW",
+        "BOX"
+      ]
+    },
+    {
+      "label": "Globe",
+      "count": 2,
+      "words": [
+        "EARTH",
+        "SNOW"
+      ]
+    },
+    {
+      "label": "House",
+      "count": 3,
+      "words": [
+        "GREEN",
+        "INSULATION",
+        "ATTIC"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Cut",
+      "words": [
+        "SCISSORS"
+      ]
+    },
+    {
+      "label": "Soil",
+      "words": [
+        "EARTH"
+      ]
+    },
+    {
+      "label": "Thumb",
+      "words": [
+        "GREEN"
+      ]
+    },
+    {
+      "label": "Walls",
+      "words": [
+        "INSULATION"
+      ]
+    },
+    {
+      "label": "Flake",
+      "words": [
+        "SNOW"
+      ]
+    },
+    {
+      "label": "Roof",
+      "words": [
+        "ATTIC"
+      ]
+    },
+    {
+      "label": "Puzzle",
+      "words": [
+        "JIGSAW"
+      ]
+    },
+    {
+      "label": "Ali",
+      "words": [
+        "BOX"
+      ]
+    }
+  ],
+  "theme": ""
+}

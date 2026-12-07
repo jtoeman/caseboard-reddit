@@ -1,0 +1,123 @@
+{
+  "date": "2026-11-21",
+  "words": [
+    "SUIT",
+    "PEDOMETER",
+    "COURAGE",
+    "HOT DOG",
+    "ASTRONOMER",
+    "CANDY",
+    "OIL",
+    "SPIN",
+    "FORTNITE",
+    "BOMBER",
+    "RADIANCE",
+    "PENTATHLON",
+    "ALCHEMY",
+    "HEAD",
+    "DISHWASHER",
+    "KITESURFING",
+    "SPAGHETTI",
+    "TURTLE",
+    "FORKLIFT",
+    "WHEEL",
+    "THYME",
+    "BOOK",
+    "RAP",
+    "JUDGE",
+    "WARSAW"
+  ],
+  "targets": [
+    "SUIT",
+    "CANDY",
+    "SPIN",
+    "BOMBER",
+    "HEAD",
+    "SPAGHETTI",
+    "BOOK",
+    "RAP"
+  ],
+  "doubleCost": [
+    "HOT DOG",
+    "FORKLIFT"
+  ],
+  "openingClues": [
+    {
+      "label": "Jacket",
+      "count": 3,
+      "words": [
+        "SUIT",
+        "BOMBER",
+        "BOOK"
+      ]
+    },
+    {
+      "label": "Eminem",
+      "count": 3,
+      "words": [
+        "CANDY",
+        "SPAGHETTI",
+        "RAP"
+      ]
+    },
+    {
+      "label": "Top",
+      "count": 2,
+      "words": [
+        "SPIN",
+        "HEAD"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Tuxedo",
+      "words": [
+        "SUIT"
+      ]
+    },
+    {
+      "label": "Cotton",
+      "words": [
+        "CANDY"
+      ]
+    },
+    {
+      "label": "Records",
+      "words": [
+        "SPIN"
+      ]
+    },
+    {
+      "label": "Stealth",
+      "words": [
+        "BOMBER"
+      ]
+    },
+    {
+      "label": "Noggin",
+      "words": [
+        "HEAD"
+      ]
+    },
+    {
+      "label": "Noodle",
+      "words": [
+        "SPAGHETTI"
+      ]
+    },
+    {
+      "label": "Read",
+      "words": [
+        "BOOK"
+      ]
+    },
+    {
+      "label": "Genre",
+      "words": [
+        "RAP"
+      ]
+    }
+  ],
+  "theme": ""
+}

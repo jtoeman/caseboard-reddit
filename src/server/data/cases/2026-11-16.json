@@ -1,0 +1,123 @@
+{
+  "date": "2026-11-16",
+  "words": [
+    "UDDER",
+    "SAGE",
+    "LIMA",
+    "GUTTER",
+    "FREEZER",
+    "FORTUNE",
+    "MOTOR",
+    "GOAT",
+    "PARAGLIDING",
+    "PADDLEBOARD",
+    "HERMITAGE",
+    "SAFFRON",
+    "POSTCARD",
+    "HAMSTER",
+    "SCHOOL",
+    "ASSEMBLY",
+    "MANDO",
+    "VANILLA",
+    "ALMOND",
+    "HERON",
+    "HYDROGEN",
+    "DEGREE",
+    "CLOISTER",
+    "MISTER",
+    "DECISION"
+  ],
+  "targets": [
+    "UDDER",
+    "LIMA",
+    "GOAT",
+    "SCHOOL",
+    "VANILLA",
+    "ALMOND",
+    "DEGREE",
+    "MISTER"
+  ],
+  "doubleCost": [
+    "SAGE",
+    "MOTOR"
+  ],
+  "openingClues": [
+    {
+      "label": "Milk",
+      "count": 3,
+      "words": [
+        "UDDER",
+        "GOAT",
+        "ALMOND"
+      ]
+    },
+    {
+      "label": "Bean",
+      "count": 3,
+      "words": [
+        "LIMA",
+        "VANILLA",
+        "MISTER"
+      ]
+    },
+    {
+      "label": "College",
+      "count": 2,
+      "words": [
+        "SCHOOL",
+        "DEGREE"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Cow",
+      "words": [
+        "UDDER"
+      ]
+    },
+    {
+      "label": "Peru",
+      "words": [
+        "LIMA"
+      ]
+    },
+    {
+      "label": "Best",
+      "words": [
+        "GOAT"
+      ]
+    },
+    {
+      "label": "Elementary",
+      "words": [
+        "SCHOOL"
+      ]
+    },
+    {
+      "label": "Chocolate",
+      "words": [
+        "VANILLA"
+      ]
+    },
+    {
+      "label": "Nut",
+      "words": [
+        "ALMOND"
+      ]
+    },
+    {
+      "label": "Celsius",
+      "words": [
+        "DEGREE"
+      ]
+    },
+    {
+      "label": "Sir",
+      "words": [
+        "MISTER"
+      ]
+    }
+  ],
+  "theme": ""
+}

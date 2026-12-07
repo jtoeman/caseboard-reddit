@@ -1,0 +1,123 @@
+{
+  "date": "2026-11-15",
+  "words": [
+    "PARIS",
+    "LANDMARK",
+    "OUTPOST",
+    "RACECOURSE",
+    "RIO",
+    "BARGAIN",
+    "BATHHOUSE",
+    "TRIP",
+    "SHIELD",
+    "PEACE",
+    "BADGE",
+    "COOKIE",
+    "DRINK",
+    "BOAR",
+    "OPTOMETRIST",
+    "DRAFT",
+    "LOS ANGELES",
+    "KAYAK",
+    "SPOCK",
+    "AUTUMN",
+    "SAIL",
+    "AUCTIONEER",
+    "PURPOSE",
+    "CELLAR",
+    "CLUSTER"
+  ],
+  "targets": [
+    "PARIS",
+    "RACECOURSE",
+    "RIO",
+    "TRIP",
+    "DRINK",
+    "OPTOMETRIST",
+    "LOS ANGELES",
+    "AUTUMN"
+  ],
+  "doubleCost": [
+    "SAIL",
+    "PURPOSE"
+  ],
+  "openingClues": [
+    {
+      "label": "Olympics",
+      "count": 4,
+      "words": [
+        "PARIS",
+        "RACECOURSE",
+        "RIO",
+        "LOS ANGELES"
+      ]
+    },
+    {
+      "label": "Fall",
+      "count": 2,
+      "words": [
+        "TRIP",
+        "AUTUMN"
+      ]
+    },
+    {
+      "label": "Glasses",
+      "count": 2,
+      "words": [
+        "DRINK",
+        "OPTOMETRIST"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Texas",
+      "words": [
+        "PARIS"
+      ]
+    },
+    {
+      "label": "Track",
+      "words": [
+        "RACECOURSE"
+      ]
+    },
+    {
+      "label": "Duran",
+      "words": [
+        "RIO"
+      ]
+    },
+    {
+      "label": "Vacation",
+      "words": [
+        "TRIP"
+      ]
+    },
+    {
+      "label": "Beverage",
+      "words": [
+        "DRINK"
+      ]
+    },
+    {
+      "label": "Vision",
+      "words": [
+        "OPTOMETRIST"
+      ]
+    },
+    {
+      "label": "SoCal",
+      "words": [
+        "LOS ANGELES"
+      ]
+    },
+    {
+      "label": "Season",
+      "words": [
+        "AUTUMN"
+      ]
+    }
+  ],
+  "theme": ""
+}

@@ -1,0 +1,123 @@
+{
+  "date": "2026-09-26",
+  "words": [
+    "ORACLE",
+    "STRIKE",
+    "BEAR",
+    "CRANBERRY",
+    "PILOT",
+    "JOKE",
+    "PARK",
+    "MARATHON",
+    "BARK",
+    "TIE",
+    "PANTS",
+    "APPLE",
+    "COMET",
+    "FORCE",
+    "CROSS",
+    "SPIKE",
+    "POLE",
+    "MOUSTACHE",
+    "AXLE",
+    "LION",
+    "CORD",
+    "MINE",
+    "BRAKE",
+    "PIGEON",
+    "AMAZON"
+  ],
+  "targets": [
+    "ORACLE",
+    "BEAR",
+    "PARK",
+    "APPLE",
+    "AXLE",
+    "LION",
+    "BRAKE",
+    "AMAZON"
+  ],
+  "doubleCost": [
+    "PILOT",
+    "PIGEON"
+  ],
+  "openingClues": [
+    {
+      "label": "Tech",
+      "count": 3,
+      "words": [
+        "ORACLE",
+        "APPLE",
+        "AMAZON"
+      ]
+    },
+    {
+      "label": "Predator",
+      "count": 2,
+      "words": [
+        "BEAR",
+        "LION"
+      ]
+    },
+    {
+      "label": "Car",
+      "count": 3,
+      "words": [
+        "PARK",
+        "AXLE",
+        "BRAKE"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Seer",
+      "words": [
+        "ORACLE"
+      ]
+    },
+    {
+      "label": "Gummy",
+      "words": [
+        "BEAR"
+      ]
+    },
+    {
+      "label": "Baseball",
+      "words": [
+        "PARK"
+      ]
+    },
+    {
+      "label": "Strudel",
+      "words": [
+        "APPLE"
+      ]
+    },
+    {
+      "label": "Wheels",
+      "words": [
+        "AXLE"
+      ]
+    },
+    {
+      "label": "King",
+      "words": [
+        "LION"
+      ]
+    },
+    {
+      "label": "Stop",
+      "words": [
+        "BRAKE"
+      ]
+    },
+    {
+      "label": "River",
+      "words": [
+        "AMAZON"
+      ]
+    }
+  ],
+  "theme": ""
+}

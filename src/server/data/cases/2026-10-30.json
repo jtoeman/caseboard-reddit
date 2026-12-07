@@ -1,0 +1,123 @@
+{
+  "date": "2026-10-30",
+  "words": [
+    "COSTUME",
+    "TRICK",
+    "TREAT",
+    "COFFIN",
+    "SKELETON",
+    "SPOOKY",
+    "HAUNTED",
+    "HOUSE",
+    "LIGHTS",
+    "PUMPKIN",
+    "COBWEB",
+    "GHOST",
+    "MONSTER",
+    "SKULL",
+    "CAULDRON",
+    "CANDY",
+    "BROOMSTICK",
+    "SPIDER",
+    "CEMETARY",
+    "TOMBSTONE",
+    "PHANTOM",
+    "APPLE",
+    "GOBLIN",
+    "BLACK CAT",
+    "CARVE"
+  ],
+  "targets": [
+    "COFFIN",
+    "SKELETON",
+    "PUMPKIN",
+    "CANDY",
+    "SPIDER",
+    "CEMETARY",
+    "APPLE",
+    "BLACK CAT"
+  ],
+  "doubleCost": [
+    "TOMBSTONE",
+    "GOBLIN"
+  ],
+  "openingClues": [
+    {
+      "label": "Buried",
+      "count": 3,
+      "words": [
+        "COFFIN",
+        "SKELETON",
+        "CEMETARY"
+      ]
+    },
+    {
+      "label": "Eat",
+      "count": 3,
+      "words": [
+        "PUMPKIN",
+        "CANDY",
+        "APPLE"
+      ]
+    },
+    {
+      "label": "Alive",
+      "count": 2,
+      "words": [
+        "SPIDER",
+        "BLACK CAT"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Bedding",
+      "words": [
+        "COFFIN"
+      ]
+    },
+    {
+      "label": "Luge",
+      "words": [
+        "SKELETON"
+      ]
+    },
+    {
+      "label": "Spice",
+      "words": [
+        "PUMPKIN"
+      ]
+    },
+    {
+      "label": "Sugary",
+      "words": [
+        "CANDY"
+      ]
+    },
+    {
+      "label": "Weaver",
+      "words": [
+        "SPIDER"
+      ]
+    },
+    {
+      "label": "Plots",
+      "words": [
+        "CEMETARY"
+      ]
+    },
+    {
+      "label": "Delicious",
+      "words": [
+        "APPLE"
+      ]
+    },
+    {
+      "label": "Unlucky",
+      "words": [
+        "BLACK CAT"
+      ]
+    }
+  ],
+  "theme": "Halloween"
+}

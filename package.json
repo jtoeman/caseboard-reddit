@@ -1,0 +1,40 @@
+{
+  "private": true,
+  "name": "caseboard",
+  "version": "0.0.0",
+  "license": "BSD-3-Clause",
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "deploy": "node scripts/bump-build.mjs && npm run test:types && npm run lint && devvit upload",
+    "dev": "node scripts/bump-build.mjs && devvit playtest",
+    "launch": "echo \"Do not publish before judging ends.\" && exit 1",
+    "lint": "eslint 'src/**/*.{ts,js}'",
+    "login": "devvit login",
+    "prettier": "prettier --write .",
+    "test:types": "tsc --build",
+    "test:unit": "rolldown tests/engine.test.ts --format esm --platform node -o .cache/tests/engine.test.mjs && node --test .cache/tests/engine.test.mjs",
+    "cases": "node scripts/build-cases.mjs",
+    "preview:local": "vite -c tests/vite.preview.config.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "dependencies": {
+    "@devvit/start": "0.15.6",
+    "@devvit/web": "0.15.6",
+    "@hono/node-server": "2.1.6",
+    "devvit": "0.15.6",
+    "hono": "4.13.17"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@types/node": "^24.13.3",
+    "eslint": "10.14.0",
+    "globals": "17.14.0",
+    "prettier": "3.9.10",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.72.2",
+    "vite": "8.3.7"
+  }
+}

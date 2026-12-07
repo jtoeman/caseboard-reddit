@@ -1,0 +1,123 @@
+{
+  "date": "2026-10-15",
+  "words": [
+    "NATURE",
+    "RUGBY",
+    "AGREEMENT",
+    "CLASS",
+    "TAIPEI",
+    "TRAGEDY",
+    "RESORT",
+    "CIRCUS",
+    "REASON",
+    "ARCHIPELAGO",
+    "CAR",
+    "EASEL",
+    "SLEAZY",
+    "POMEGRANATE",
+    "FOOL",
+    "LOUSY",
+    "FAME",
+    "GENERATOR",
+    "KERMIT",
+    "LOLLIPOP",
+    "SKATEBOARD",
+    "CANNON",
+    "LAWYER",
+    "DANCER",
+    "TARGET"
+  ],
+  "targets": [
+    "RUGBY",
+    "CLASS",
+    "CIRCUS",
+    "CAR",
+    "SLEAZY",
+    "POMEGRANATE",
+    "FOOL",
+    "CANNON"
+  ],
+  "doubleCost": [
+    "TRAGEDY",
+    "LOUSY"
+  ],
+  "openingClues": [
+    {
+      "label": "Ball",
+      "count": 2,
+      "words": [
+        "RUGBY",
+        "CANNON"
+      ]
+    },
+    {
+      "label": "Clown",
+      "count": 4,
+      "words": [
+        "CLASS",
+        "CIRCUS",
+        "CAR",
+        "FOOL"
+      ]
+    },
+    {
+      "label": "Seedy",
+      "count": 2,
+      "words": [
+        "SLEAZY",
+        "POMEGRANATE"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Scrum",
+      "words": [
+        "RUGBY"
+      ]
+    },
+    {
+      "label": "First",
+      "words": [
+        "CLASS"
+      ]
+    },
+    {
+      "label": "Tightrope",
+      "words": [
+        "CIRCUS"
+      ]
+    },
+    {
+      "label": "Sedan",
+      "words": [
+        "CAR"
+      ]
+    },
+    {
+      "label": "Trashy",
+      "words": [
+        "SLEAZY"
+      ]
+    },
+    {
+      "label": "Fruit",
+      "words": [
+        "POMEGRANATE"
+      ]
+    },
+    {
+      "label": "Trick",
+      "words": [
+        "FOOL"
+      ]
+    },
+    {
+      "label": "Fort",
+      "words": [
+        "CANNON"
+      ]
+    }
+  ],
+  "theme": ""
+}

@@ -1,0 +1,123 @@
+{
+  "date": "2026-09-27",
+  "words": [
+    "TOWER",
+    "PUNT",
+    "FLUTE",
+    "CAPITAL",
+    "DOG",
+    "LEMON",
+    "CENTAUR",
+    "DRAGON",
+    "CALCULATOR",
+    "GERMANY",
+    "SPACE",
+    "HEADPHONES",
+    "SANDWICH",
+    "DINOSAUR",
+    "LUCK",
+    "BOOT",
+    "WALL",
+    "HEART",
+    "JACK",
+    "AGENT",
+    "MINT",
+    "DROP",
+    "FACE",
+    "CRANE",
+    "MOON"
+  ],
+  "targets": [
+    "PUNT",
+    "CAPITAL",
+    "CENTAUR",
+    "DRAGON",
+    "GERMANY",
+    "BOOT",
+    "WALL",
+    "DROP"
+  ],
+  "doubleCost": [
+    "DOG",
+    "DINOSAUR"
+  ],
+  "openingClues": [
+    {
+      "label": "Kick",
+      "count": 3,
+      "words": [
+        "PUNT",
+        "BOOT",
+        "DROP"
+      ]
+    },
+    {
+      "label": "Berlin",
+      "count": 3,
+      "words": [
+        "CAPITAL",
+        "GERMANY",
+        "WALL"
+      ]
+    },
+    {
+      "label": "Fantasy",
+      "count": 2,
+      "words": [
+        "CENTAUR",
+        "DRAGON"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Defer",
+      "words": [
+        "PUNT"
+      ]
+    },
+    {
+      "label": "Federal",
+      "words": [
+        "CAPITAL"
+      ]
+    },
+    {
+      "label": "Horsey",
+      "words": [
+        "CENTAUR"
+      ]
+    },
+    {
+      "label": "Fire",
+      "words": [
+        "DRAGON"
+      ]
+    },
+    {
+      "label": "Nation",
+      "words": [
+        "GERMANY"
+      ]
+    },
+    {
+      "label": "Shoe",
+      "words": [
+        "BOOT"
+      ]
+    },
+    {
+      "label": "Border",
+      "words": [
+        "WALL"
+      ]
+    },
+    {
+      "label": "Release",
+      "words": [
+        "DROP"
+      ]
+    }
+  ],
+  "theme": ""
+}

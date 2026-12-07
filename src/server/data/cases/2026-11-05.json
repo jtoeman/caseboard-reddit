@@ -1,0 +1,123 @@
+{
+  "date": "2026-11-05",
+  "words": [
+    "SEOUL",
+    "DRILL",
+    "CRITIC",
+    "ACADEMY",
+    "SOLAR",
+    "APRON",
+    "DISPATCHER",
+    "HEATER",
+    "WRATH",
+    "XYLOPHONE",
+    "DUSK",
+    "ARTWORK",
+    "BLUEBERRY",
+    "CHEMISTRY",
+    "MIAMI",
+    "CHICKEN",
+    "GENGHIS",
+    "AEROBICS",
+    "ATTITUDE",
+    "CASKET",
+    "AUTHOR",
+    "IDEA",
+    "PLUMBER",
+    "RUM",
+    "SHOP"
+  ],
+  "targets": [
+    "DRILL",
+    "ACADEMY",
+    "SOLAR",
+    "HEATER",
+    "WRATH",
+    "GENGHIS",
+    "PLUMBER",
+    "SHOP"
+  ],
+  "doubleCost": [
+    "MIAMI",
+    "AUTHOR"
+  ],
+  "openingClues": [
+    {
+      "label": "Repair",
+      "count": 3,
+      "words": [
+        "DRILL",
+        "PLUMBER",
+        "SHOP"
+      ]
+    },
+    {
+      "label": "Khan",
+      "count": 3,
+      "words": [
+        "ACADEMY",
+        "WRATH",
+        "GENGHIS"
+      ]
+    },
+    {
+      "label": "Sun",
+      "count": 2,
+      "words": [
+        "SOLAR",
+        "HEATER"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Dentist",
+      "words": [
+        "DRILL"
+      ]
+    },
+    {
+      "label": "School",
+      "words": [
+        "ACADEMY"
+      ]
+    },
+    {
+      "label": "Power",
+      "words": [
+        "SOLAR"
+      ]
+    },
+    {
+      "label": "Warmth",
+      "words": [
+        "HEATER"
+      ]
+    },
+    {
+      "label": "Anger",
+      "words": [
+        "WRATH"
+      ]
+    },
+    {
+      "label": "Mongol",
+      "words": [
+        "GENGHIS"
+      ]
+    },
+    {
+      "label": "Pipes",
+      "words": [
+        "PLUMBER"
+      ]
+    },
+    {
+      "label": "Checkout",
+      "words": [
+        "SHOP"
+      ]
+    }
+  ],
+  "theme": ""
+}

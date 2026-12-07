@@ -1,0 +1,123 @@
+{
+  "date": "2026-11-27",
+  "words": [
+    "CHAMELEON",
+    "BERMUDA",
+    "SCISSORS",
+    "FIBER",
+    "FISHERMAN",
+    "CASHEW",
+    "LANCELOT",
+    "TRUE",
+    "CANYONING",
+    "HYPOTHESIS",
+    "CLIMATE",
+    "BARREL",
+    "CHICAGO",
+    "IGUANA",
+    "STEAK",
+    "HARBOR",
+    "MERLIN",
+    "INSTRUCTOR",
+    "LION",
+    "PEACOCK",
+    "LIBERTY",
+    "PAINT",
+    "CULTURE",
+    "COMPOTE",
+    "THREAD"
+  ],
+  "targets": [
+    "CHAMELEON",
+    "BERMUDA",
+    "FISHERMAN",
+    "LANCELOT",
+    "TRUE",
+    "HARBOR",
+    "MERLIN",
+    "PEACOCK"
+  ],
+  "doubleCost": [
+    "BARREL",
+    "THREAD"
+  ],
+  "openingClues": [
+    {
+      "label": "Colors",
+      "count": 3,
+      "words": [
+        "CHAMELEON",
+        "TRUE",
+        "PEACOCK"
+      ]
+    },
+    {
+      "label": "Ocean",
+      "count": 3,
+      "words": [
+        "BERMUDA",
+        "FISHERMAN",
+        "HARBOR"
+      ]
+    },
+    {
+      "label": "Arthur",
+      "count": 2,
+      "words": [
+        "LANCELOT",
+        "MERLIN"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Blend",
+      "words": [
+        "CHAMELEON"
+      ]
+    },
+    {
+      "label": "Triangle",
+      "words": [
+        "BERMUDA"
+      ]
+    },
+    {
+      "label": "Trout",
+      "words": [
+        "FISHERMAN"
+      ]
+    },
+    {
+      "label": "Knight",
+      "words": [
+        "LANCELOT"
+      ]
+    },
+    {
+      "label": "FALSE",
+      "words": [
+        "TRUE"
+      ]
+    },
+    {
+      "label": "Ships",
+      "words": [
+        "HARBOR"
+      ]
+    },
+    {
+      "label": "Wizard",
+      "words": [
+        "MERLIN"
+      ]
+    },
+    {
+      "label": "Streamer",
+      "words": [
+        "PEACOCK"
+      ]
+    }
+  ],
+  "theme": ""
+}

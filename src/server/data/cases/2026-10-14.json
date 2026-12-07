@@ -1,0 +1,123 @@
+{
+  "date": "2026-10-14",
+  "words": [
+    "SOLITUDE",
+    "BOOTS",
+    "CRUISE",
+    "BADGE",
+    "BOUILLON",
+    "CRICKETS",
+    "LUGGAGE",
+    "JOINT",
+    "BOOKSHELF",
+    "PHILOSOPHER",
+    "TENNIS",
+    "LASAGNA",
+    "MAP",
+    "BOUNCER",
+    "COSMOS",
+    "WINE",
+    "MACARONI",
+    "GROTTO",
+    "ANGER",
+    "ARCTIC",
+    "CALDERA",
+    "DARTS",
+    "METROPOLIS",
+    "POSEIDON",
+    "DOLLAR"
+  ],
+  "targets": [
+    "SOLITUDE",
+    "CRUISE",
+    "CRICKETS",
+    "JOINT",
+    "TENNIS",
+    "MACARONI",
+    "ARCTIC",
+    "POSEIDON"
+  ],
+  "doubleCost": [
+    "PHILOSOPHER",
+    "MAP"
+  ],
+  "openingClues": [
+    {
+      "label": "Quiet",
+      "count": 2,
+      "words": [
+        "SOLITUDE",
+        "CRICKETS"
+      ]
+    },
+    {
+      "label": "Ocean",
+      "count": 3,
+      "words": [
+        "CRUISE",
+        "ARCTIC",
+        "POSEIDON"
+      ]
+    },
+    {
+      "label": "Elbow",
+      "count": 3,
+      "words": [
+        "JOINT",
+        "TENNIS",
+        "MACARONI"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Alone",
+      "words": [
+        "SOLITUDE"
+      ]
+    },
+    {
+      "label": "Carnival",
+      "words": [
+        "CRUISE"
+      ]
+    },
+    {
+      "label": "Bugs",
+      "words": [
+        "CRICKETS"
+      ]
+    },
+    {
+      "label": "Together",
+      "words": [
+        "JOINT"
+      ]
+    },
+    {
+      "label": "Net",
+      "words": [
+        "TENNIS"
+      ]
+    },
+    {
+      "label": "Noodle",
+      "words": [
+        "MACARONI"
+      ]
+    },
+    {
+      "label": "Cold",
+      "words": [
+        "ARCTIC"
+      ]
+    },
+    {
+      "label": "Neptune",
+      "words": [
+        "POSEIDON"
+      ]
+    }
+  ],
+  "theme": ""
+}

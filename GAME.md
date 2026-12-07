@@ -1,0 +1,46 @@
+# GAME.md
+
+Short record of the decisions for the Reddit build of Caseboard and what is stored where.
+
+## Exceptions to the Froobaloo convention (Reddit build only)
+
+All approved by the owner for this build [Owner, this session]:
+
+1. No outside links: no Froobaloo header or footer, no Ko-fi, no cross-links to other games, no next-game prompt.
+2. No analytics and no consent banner.
+3. No outside services: no Google Sheets fetch, no Apps Script, no OneSignal, no email signup, no CDN or Google Fonts. Fonts are the device's system fonts.
+4. Stats move from localStorage to Redis, keyed by Reddit user id, with a versioned shape.
+5. Cases live on the server. The client only ever gets a view of today's case or a past case from `/api/`, never the answers. The turn engine runs on the server.
+6. No trademarked game names anywhere in the app, README, or listing.
+
+Also decided during the build [Owner, this session]:
+
+- Day numbering: `Caseboard #1` is 2026-09-24 (the first valid case in the sheet), then one number per calendar day. Today's number never changes if a broken day is fixed later. (The web game numbers only valid days, so its numbers differ.)
+- A day with no valid case gets no post.
+- The "Restart this board" button is cut: a closed case stays closed (streaks and the leaderboard depend on it).
+- The `?testdate` preview and the Reminders dialog are cut.
+
+## What stays from the web version
+
+The rules and scoring, ported line for line into `src/shared/game/engine.ts` (checked against the original on 14,200 random games over every case). "Today" changes at midnight America/New_York. The interactive How to play on its fixed 3x3 sample board. The word "Archive". A visible build label (`0.1.0-bN`, bumped by `scripts/bump-build.mjs`).
+
+Convention fixes in the Reddit build: no text under 12px (long tile words split with one hyphen), tap targets at least 44px, and color is never the only signal (revealed tiles and history squares carry a check, a cross, ×2, or a dash). The clue separator is a middle dot instead of an em dash.
+
+## How a move works
+
+The client sends one action to `POST /api/action`: a board index (0 to 24) for a tap, or -1 for "Proceed to next clue". The server loads the player's saved action list, replays it through the engine, applies the new action, saves the list, and returns a `PublicView`: the words, which ones are revealed and how, the current clue's label and count, the round label, guesses left, the opening-round dots as counts only, the history rows, and the tally. Signed-out players send their earlier actions with each move, since nothing is saved for them.
+
+## What is stored in Redis
+
+Redis is per installation (per subreddit). No personal data beyond the Reddit user id Devvit gives the server.
+
+| Key | Value | Added |
+|---|---|---|
+| `cb:v1:u:<userId>:d:<YYYY-MM-DD>` | JSON `{ v: 1, actions, finishedAt?, onTime? }` for one player and one day. `finishedAt` and `onTime` (closed on its own day) are set when the case is closed. | Step 1 |
+| `cb:v1:u:<userId>:tut` | `"1"` once the player has closed How to play | Step 1 |
+| `cb:v1:post:<YYYY-MM-DD>` | Id of the app's post for that day | Step 1 |
+| `cb:v1:postlock:<YYYY-MM-DD>` | Counter so two overlapping runs never both create a day's post | Step 1 |
+
+## Where the puzzle data lives
+
+`src/server/data/cases/YYYY-MM-DD.json`, one valid case per day, bundled into the server code only. `npm run cases` downloads the Puzzles tab of the sheet, rebuilds these files with the web game's own parsing and validation, and reports missing or invalid days.

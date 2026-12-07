@@ -1,0 +1,123 @@
+{
+  "date": "2026-10-26",
+  "words": [
+    "MINECRAFT",
+    "TETRIS",
+    "COAL",
+    "NUMBERS",
+    "CIRCLE",
+    "GAS",
+    "SUDOKU",
+    "HEAD",
+    "CLUB",
+    "WIPE",
+    "ACTION",
+    "EAGER",
+    "QUESADILLA",
+    "INSTINCT",
+    "BURGER",
+    "REVENGE",
+    "LEADING",
+    "GONG",
+    "OX",
+    "COW",
+    "YOGURT",
+    "MOUNTAIN",
+    "SCAFFOLD",
+    "MOSS",
+    "YODA"
+  ],
+  "targets": [
+    "MINECRAFT",
+    "TETRIS",
+    "NUMBERS",
+    "SUDOKU",
+    "HEAD",
+    "QUESADILLA",
+    "COW",
+    "YOGURT"
+  ],
+  "doubleCost": [
+    "LEADING",
+    "SCAFFOLD"
+  ],
+  "openingClues": [
+    {
+      "label": "Block",
+      "count": 3,
+      "words": [
+        "MINECRAFT",
+        "TETRIS",
+        "HEAD"
+      ]
+    },
+    {
+      "label": "Digits",
+      "count": 2,
+      "words": [
+        "NUMBERS",
+        "SUDOKU"
+      ]
+    },
+    {
+      "label": "Dairy",
+      "count": 3,
+      "words": [
+        "QUESADILLA",
+        "COW",
+        "YOGURT"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Ore",
+      "words": [
+        "MINECRAFT"
+      ]
+    },
+    {
+      "label": "Falling",
+      "words": [
+        "TETRIS"
+      ]
+    },
+    {
+      "label": "Phone",
+      "words": [
+        "NUMBERS"
+      ]
+    },
+    {
+      "label": "Puzzle",
+      "words": [
+        "SUDOKU"
+      ]
+    },
+    {
+      "label": "Ache",
+      "words": [
+        "HEAD"
+      ]
+    },
+    {
+      "label": "Filled",
+      "words": [
+        "QUESADILLA"
+      ]
+    },
+    {
+      "label": "Herd",
+      "words": [
+        "COW"
+      ]
+    },
+    {
+      "label": "Greek",
+      "words": [
+        "YOGURT"
+      ]
+    }
+  ],
+  "theme": ""
+}

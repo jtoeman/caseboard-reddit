@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-02",
+  "words": [
+    "TROPHY",
+    "BIRTHDAY",
+    "CHOICE",
+    "LOVE",
+    "CODE",
+    "FATE",
+    "BIRCH",
+    "RUBBER",
+    "LOCK",
+    "GEOMETRY",
+    "GHOST",
+    "LINE",
+    "MAT",
+    "ROCKET",
+    "FUTURE",
+    "TUXEDO",
+    "ENVELOPE",
+    "WASHINGTON",
+    "SELECTION",
+    "FITTINGS",
+    "TRACK",
+    "EPEE",
+    "PYRAMID",
+    "CLOAK",
+    "DREAM"
+  ],
+  "targets": [
+    "BIRTHDAY",
+    "LOVE",
+    "RUBBER",
+    "GEOMETRY",
+    "TUXEDO",
+    "ENVELOPE",
+    "TRACK",
+    "PYRAMID"
+  ],
+  "doubleCost": [
+    "FITTINGS",
+    "EPEE"
+  ],
+  "openingClues": [
+    {
+      "label": "Suit",
+      "count": 3,
+      "words": [
+        "BIRTHDAY",
+        "TUXEDO",
+        "TRACK"
+      ]
+    },
+    {
+      "label": "Triangle",
+      "count": 3,
+      "words": [
+        "LOVE",
+        "GEOMETRY",
+        "PYRAMID"
+      ]
+    },
+    {
+      "label": "Stamp",
+      "count": 2,
+      "words": [
+        "RUBBER",
+        "ENVELOPE"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Cake",
+      "words": [
+        "BIRTHDAY"
+      ]
+    },
+    {
+      "label": "Adore",
+      "words": [
+        "LOVE"
+      ]
+    },
+    {
+      "label": "Tire",
+      "words": [
+        "RUBBER"
+      ]
+    },
+    {
+      "label": "Shapes",
+      "words": [
+        "GEOMETRY"
+      ]
+    },
+    {
+      "label": "Formal",
+      "words": [
+        "TUXEDO"
+      ]
+    },
+    {
+      "label": "Mail",
+      "words": [
+        "ENVELOPE"
+      ]
+    },
+    {
+      "label": "Race",
+      "words": [
+        "TRACK"
+      ]
+    },
+    {
+      "label": "Sphinx",
+      "words": [
+        "PYRAMID"
+      ]
+    }
+  ],
+  "theme": ""
+}

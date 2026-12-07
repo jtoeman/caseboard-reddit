@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-07",
+  "words": [
+    "PRIDE",
+    "YIELD",
+    "CHEDDAR",
+    "NAIL",
+    "MOSS",
+    "RAZOR",
+    "FAIR",
+    "TERRACE",
+    "CHRISTIAN",
+    "LATCH",
+    "BASILICA",
+    "CHAIR",
+    "HAY",
+    "DUKE",
+    "WALKING",
+    "COUCH",
+    "PROTEST",
+    "TIE",
+    "WIT",
+    "COOKIE",
+    "SCREEN",
+    "MASK",
+    "DAGGER",
+    "APPLE",
+    "FENCE"
+  ],
+  "targets": [
+    "CHEDDAR",
+    "RAZOR",
+    "CHRISTIAN",
+    "HAY",
+    "PROTEST",
+    "WIT",
+    "DAGGER",
+    "FENCE"
+  ],
+  "doubleCost": [
+    "LATCH",
+    "COUCH"
+  ],
+  "openingClues": [
+    {
+      "label": "Sharp",
+      "count": 4,
+      "words": [
+        "CHEDDAR",
+        "RAZOR",
+        "WIT",
+        "DAGGER"
+      ]
+    },
+    {
+      "label": "Bale",
+      "count": 2,
+      "words": [
+        "CHRISTIAN",
+        "HAY"
+      ]
+    },
+    {
+      "label": "Picket",
+      "count": 2,
+      "words": [
+        "PROTEST",
+        "FENCE"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Cheese",
+      "words": [
+        "CHEDDAR"
+      ]
+    },
+    {
+      "label": "Shave",
+      "words": [
+        "RAZOR"
+      ]
+    },
+    {
+      "label": "Church",
+      "words": [
+        "CHRISTIAN"
+      ]
+    },
+    {
+      "label": "Horses",
+      "words": [
+        "HAY"
+      ]
+    },
+    {
+      "label": "Defy",
+      "words": [
+        "PROTEST"
+      ]
+    },
+    {
+      "label": "Intelligence",
+      "words": [
+        "WIT"
+      ]
+    },
+    {
+      "label": "Knife",
+      "words": [
+        "DAGGER"
+      ]
+    },
+    {
+      "label": "Epee",
+      "words": [
+        "FENCE"
+      ]
+    }
+  ],
+  "theme": ""
+}

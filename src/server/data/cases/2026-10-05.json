@@ -1,0 +1,123 @@
+{
+  "date": "2026-10-05",
+  "words": [
+    "HOUSE",
+    "RIDGE",
+    "ACTOR",
+    "PORT",
+    "COAST",
+    "BOOK",
+    "KITE",
+    "MUMBAI",
+    "WEST",
+    "CRYOGENICS",
+    "TRON",
+    "ANDES",
+    "ADMISSIONS",
+    "DREAM",
+    "HORSE",
+    "MACHINIST",
+    "ROTUNDA",
+    "DEAN",
+    "CLIMBING",
+    "ROD",
+    "SEAL",
+    "SKI",
+    "FIREFIGHTER",
+    "BENEFIT",
+    "GRANITE"
+  ],
+  "targets": [
+    "RIDGE",
+    "KITE",
+    "ANDES",
+    "ADMISSIONS",
+    "DEAN",
+    "CLIMBING",
+    "ROD",
+    "SKI"
+  ],
+  "doubleCost": [
+    "BOOK",
+    "HORSE"
+  ],
+  "openingClues": [
+    {
+      "label": "Mountain",
+      "count": 4,
+      "words": [
+        "RIDGE",
+        "ANDES",
+        "CLIMBING",
+        "SKI"
+      ]
+    },
+    {
+      "label": "Lightning",
+      "count": 2,
+      "words": [
+        "KITE",
+        "ROD"
+      ]
+    },
+    {
+      "label": "College",
+      "count": 2,
+      "words": [
+        "ADMISSIONS",
+        "DEAN"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Edge",
+      "words": [
+        "RIDGE"
+      ]
+    },
+    {
+      "label": "Fly",
+      "words": [
+        "KITE"
+      ]
+    },
+    {
+      "label": "Candies",
+      "words": [
+        "ANDES"
+      ]
+    },
+    {
+      "label": "Guilt",
+      "words": [
+        "ADMISSIONS"
+      ]
+    },
+    {
+      "label": "Professor",
+      "words": [
+        "DEAN"
+      ]
+    },
+    {
+      "label": "Wall",
+      "words": [
+        "CLIMBING"
+      ]
+    },
+    {
+      "label": "Cone",
+      "words": [
+        "ROD"
+      ]
+    },
+    {
+      "label": "Downhill",
+      "words": [
+        "SKI"
+      ]
+    }
+  ],
+  "theme": ""
+}

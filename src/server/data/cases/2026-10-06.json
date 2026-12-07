@@ -1,0 +1,123 @@
+{
+  "date": "2026-10-06",
+  "words": [
+    "POND",
+    "BOULEVARD",
+    "WIFE",
+    "OATMEAL",
+    "PIG",
+    "CODE",
+    "TECHNICIAN",
+    "COOKIE",
+    "CHESS",
+    "TERRACE",
+    "CHANGE",
+    "DIRECTION",
+    "ALGAE",
+    "CRAB",
+    "RHINO",
+    "VIENNA",
+    "FLOUR",
+    "DECK",
+    "HONEY",
+    "CREATIVITY",
+    "SALESMAN",
+    "TRUE",
+    "BAND",
+    "CONSEQUENCE",
+    "PAL"
+  ],
+  "targets": [
+    "WIFE",
+    "OATMEAL",
+    "CHESS",
+    "DIRECTION",
+    "FLOUR",
+    "HONEY",
+    "TRUE",
+    "PAL"
+  ],
+  "doubleCost": [
+    "COOKIE",
+    "SALESMAN"
+  ],
+  "openingClues": [
+    {
+      "label": "Mate",
+      "count": 3,
+      "words": [
+        "WIFE",
+        "CHESS",
+        "PAL"
+      ]
+    },
+    {
+      "label": "Cake",
+      "count": 3,
+      "words": [
+        "OATMEAL",
+        "FLOUR",
+        "HONEY"
+      ]
+    },
+    {
+      "label": "North",
+      "count": 2,
+      "words": [
+        "DIRECTION",
+        "TRUE"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Spouse",
+      "words": [
+        "WIFE"
+      ]
+    },
+    {
+      "label": "Porridge",
+      "words": [
+        "OATMEAL"
+      ]
+    },
+    {
+      "label": "Board",
+      "words": [
+        "CHESS"
+      ]
+    },
+    {
+      "label": "Route",
+      "words": [
+        "DIRECTION"
+      ]
+    },
+    {
+      "label": "Milled",
+      "words": [
+        "FLOUR"
+      ]
+    },
+    {
+      "label": "Bee",
+      "words": [
+        "HONEY"
+      ]
+    },
+    {
+      "label": "Accurate",
+      "words": [
+        "TRUE"
+      ]
+    },
+    {
+      "label": "Friend",
+      "words": [
+        "PAL"
+      ]
+    }
+  ],
+  "theme": ""
+}

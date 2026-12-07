@@ -1,0 +1,123 @@
+{
+  "date": "2026-11-14",
+  "words": [
+    "CYCLOPS",
+    "REPUTATION",
+    "STATISTICIAN",
+    "MELBOURNE",
+    "TOWNSHIP",
+    "HALLWAY",
+    "VETERINARIAN",
+    "METAL",
+    "TACHOMETER",
+    "OZONE",
+    "DUMBBELL",
+    "FRIENDSHIP",
+    "STEREO",
+    "COSMOLOGY",
+    "DISEASE",
+    "BOOMERANG",
+    "DEPUTY",
+    "EFFORT",
+    "DEEP",
+    "KANGAROO",
+    "ELEVATION",
+    "EXHAUST",
+    "JELLYFISH",
+    "RHUBARB",
+    "AQUARIUM"
+  ],
+  "targets": [
+    "CYCLOPS",
+    "MELBOURNE",
+    "METAL",
+    "DUMBBELL",
+    "STEREO",
+    "BOOMERANG",
+    "DEEP",
+    "KANGAROO"
+  ],
+  "doubleCost": [
+    "STATISTICIAN",
+    "HALLWAY"
+  ],
+  "openingClues": [
+    {
+      "label": "Mono",
+      "count": 2,
+      "words": [
+        "CYCLOPS",
+        "STEREO"
+      ]
+    },
+    {
+      "label": "Australia",
+      "count": 3,
+      "words": [
+        "MELBOURNE",
+        "BOOMERANG",
+        "KANGAROO"
+      ]
+    },
+    {
+      "label": "Heavy",
+      "count": 3,
+      "words": [
+        "METAL",
+        "DUMBBELL",
+        "DEEP"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Eye",
+      "words": [
+        "CYCLOPS"
+      ]
+    },
+    {
+      "label": "Sydney",
+      "words": [
+        "MELBOURNE"
+      ]
+    },
+    {
+      "label": "Copper",
+      "words": [
+        "METAL"
+      ]
+    },
+    {
+      "label": "Lift",
+      "words": [
+        "DUMBBELL"
+      ]
+    },
+    {
+      "label": "Audio",
+      "words": [
+        "STEREO"
+      ]
+    },
+    {
+      "label": "Returns",
+      "words": [
+        "BOOMERANG"
+      ]
+    },
+    {
+      "label": "Spiritual",
+      "words": [
+        "DEEP"
+      ]
+    },
+    {
+      "label": "Jumps",
+      "words": [
+        "KANGAROO"
+      ]
+    }
+  ],
+  "theme": ""
+}

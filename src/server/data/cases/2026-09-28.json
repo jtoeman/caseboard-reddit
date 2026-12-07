@@ -1,0 +1,123 @@
+{
+  "date": "2026-09-28",
+  "words": [
+    "LUNGS",
+    "SHADOW",
+    "TEMPLE",
+    "BUNNY",
+    "FAUCET",
+    "GIANT",
+    "DAGGER",
+    "CLOUD",
+    "COURT",
+    "CROWN",
+    "ANGEL",
+    "GRASS",
+    "CLOAK",
+    "AUSTRALIA",
+    "KANGAROO",
+    "PUPPET",
+    "MATCH",
+    "HAMMER",
+    "CAR",
+    "THUMB",
+    "ENGINE",
+    "BRIDGE",
+    "TUBE",
+    "FORK",
+    "SOCK"
+  ],
+  "targets": [
+    "LUNGS",
+    "BUNNY",
+    "GIANT",
+    "GRASS",
+    "KANGAROO",
+    "THUMB",
+    "TUBE",
+    "SOCK"
+  ],
+  "doubleCost": [
+    "AUSTRALIA",
+    "CAR"
+  ],
+  "openingClues": [
+    {
+      "label": "Breathe",
+      "count": 2,
+      "words": [
+        "LUNGS",
+        "TUBE"
+      ]
+    },
+    {
+      "label": "Hop",
+      "count": 3,
+      "words": [
+        "BUNNY",
+        "KANGAROO",
+        "SOCK"
+      ]
+    },
+    {
+      "label": "Green",
+      "count": 3,
+      "words": [
+        "GIANT",
+        "GRASS",
+        "THUMB"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Expand",
+      "words": [
+        "LUNGS"
+      ]
+    },
+    {
+      "label": "Easter",
+      "words": [
+        "BUNNY"
+      ]
+    },
+    {
+      "label": "Huge",
+      "words": [
+        "GIANT"
+      ]
+    },
+    {
+      "label": "Blades",
+      "words": [
+        "GRASS"
+      ]
+    },
+    {
+      "label": "Pouch",
+      "words": [
+        "KANGAROO"
+      ]
+    },
+    {
+      "label": "Hitchhike",
+      "words": [
+        "THUMB"
+      ]
+    },
+    {
+      "label": "Underground",
+      "words": [
+        "TUBE"
+      ]
+    },
+    {
+      "label": "Foot",
+      "words": [
+        "SOCK"
+      ]
+    }
+  ],
+  "theme": ""
+}

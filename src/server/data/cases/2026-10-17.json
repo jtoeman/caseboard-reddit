@@ -1,0 +1,123 @@
+{
+  "date": "2026-10-17",
+  "words": [
+    "ILLUSTRATOR",
+    "FORTRESS",
+    "PHYSICIAN",
+    "SQUASH",
+    "MARBLE",
+    "WEED",
+    "VISOR",
+    "SUNSHINE",
+    "MICROWAVE",
+    "CIDER",
+    "WALRUS",
+    "THERMOMETER",
+    "BAMBI",
+    "RIBBON",
+    "LANE",
+    "BINOCULARS",
+    "GREEN",
+    "FRODO",
+    "FLASHLIGHT",
+    "SNOWBOARD",
+    "LEMON",
+    "PERSPECTIVE",
+    "BULL",
+    "PUMPKIN",
+    "LAWN"
+  ],
+  "targets": [
+    "SQUASH",
+    "WEED",
+    "SUNSHINE",
+    "MICROWAVE",
+    "THERMOMETER",
+    "GREEN",
+    "PUMPKIN",
+    "LAWN"
+  ],
+  "doubleCost": [
+    "VISOR",
+    "LEMON"
+  ],
+  "openingClues": [
+    {
+      "label": "Gourd",
+      "count": 2,
+      "words": [
+        "SQUASH",
+        "PUMPKIN"
+      ]
+    },
+    {
+      "label": "Grass",
+      "count": 3,
+      "words": [
+        "WEED",
+        "GREEN",
+        "LAWN"
+      ]
+    },
+    {
+      "label": "Warm",
+      "count": 3,
+      "words": [
+        "SUNSHINE",
+        "MICROWAVE",
+        "THERMOMETER"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Stomp",
+      "words": [
+        "SQUASH"
+      ]
+    },
+    {
+      "label": "Dandelion",
+      "words": [
+        "WEED"
+      ]
+    },
+    {
+      "label": "Dawn",
+      "words": [
+        "SUNSHINE"
+      ]
+    },
+    {
+      "label": "Zap",
+      "words": [
+        "MICROWAVE"
+      ]
+    },
+    {
+      "label": "Mercury",
+      "words": [
+        "THERMOMETER"
+      ]
+    },
+    {
+      "label": "Giant",
+      "words": [
+        "GREEN"
+      ]
+    },
+    {
+      "label": "Spice",
+      "words": [
+        "PUMPKIN"
+      ]
+    },
+    {
+      "label": "Mower",
+      "words": [
+        "LAWN"
+      ]
+    }
+  ],
+  "theme": ""
+}

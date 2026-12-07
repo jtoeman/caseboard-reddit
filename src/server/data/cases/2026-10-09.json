@@ -1,0 +1,123 @@
+{
+  "date": "2026-10-09",
+  "words": [
+    "CHECK",
+    "ALBATROSS",
+    "SKYSCRAPER",
+    "FROG",
+    "FAIRY",
+    "PINE",
+    "STICK",
+    "STRAW",
+    "ARCTIC",
+    "BLOCK",
+    "DANCE",
+    "PITCH",
+    "SCORPION",
+    "LIFE",
+    "BOMB",
+    "TOWER",
+    "JAM",
+    "LIGHT",
+    "NOTE",
+    "ROSE",
+    "TRASH",
+    "PIPE",
+    "SCALE",
+    "WATER",
+    "BLUE"
+  ],
+  "targets": [
+    "SKYSCRAPER",
+    "PINE",
+    "STRAW",
+    "ARCTIC",
+    "TOWER",
+    "JAM",
+    "WATER",
+    "BLUE"
+  ],
+  "doubleCost": [
+    "STICK",
+    "LIFE"
+  ],
+  "openingClues": [
+    {
+      "label": "Tall",
+      "count": 3,
+      "words": [
+        "SKYSCRAPER",
+        "PINE",
+        "TOWER"
+      ]
+    },
+    {
+      "label": "Berry",
+      "count": 3,
+      "words": [
+        "STRAW",
+        "JAM",
+        "BLUE"
+      ]
+    },
+    {
+      "label": "Ocean",
+      "count": 2,
+      "words": [
+        "ARCTIC",
+        "WATER"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Stories",
+      "words": [
+        "SKYSCRAPER"
+      ]
+    },
+    {
+      "label": "Sap",
+      "words": [
+        "PINE"
+      ]
+    },
+    {
+      "label": "Broom",
+      "words": [
+        "STRAW"
+      ]
+    },
+    {
+      "label": "Pole",
+      "words": [
+        "ARCTIC"
+      ]
+    },
+    {
+      "label": "Babel",
+      "words": [
+        "TOWER"
+      ]
+    },
+    {
+      "label": "Squish",
+      "words": [
+        "JAM"
+      ]
+    },
+    {
+      "label": "Liquid",
+      "words": [
+        "WATER"
+      ]
+    },
+    {
+      "label": "Skies",
+      "words": [
+        "BLUE"
+      ]
+    }
+  ],
+  "theme": ""
+}

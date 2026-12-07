@@ -1,0 +1,123 @@
+{
+  "date": "2026-11-08",
+  "words": [
+    "ROBIN HOOD",
+    "REMOTE",
+    "CARTOONIST",
+    "EVAPORATION",
+    "FLEA",
+    "BURGER",
+    "CEMETERY",
+    "HOURGLASS",
+    "RIVET",
+    "CEREMONY",
+    "CHIP",
+    "MARSHMALLOW",
+    "SATURN",
+    "APPLE",
+    "SAHARA",
+    "POPPY",
+    "IONOSPHERE",
+    "COMPLEX",
+    "ARTISAN",
+    "SHRINE",
+    "CANOE",
+    "BUOY",
+    "NECTARINE",
+    "SILICON",
+    "VALLEY"
+  ],
+  "targets": [
+    "BURGER",
+    "HOURGLASS",
+    "CEREMONY",
+    "APPLE",
+    "SAHARA",
+    "SHRINE",
+    "BUOY",
+    "SILICON"
+  ],
+  "doubleCost": [
+    "EVAPORATION",
+    "CANOE"
+  ],
+  "openingClues": [
+    {
+      "label": "Bob",
+      "count": 3,
+      "words": [
+        "BURGER",
+        "APPLE",
+        "BUOY"
+      ]
+    },
+    {
+      "label": "Sand",
+      "count": 3,
+      "words": [
+        "HOURGLASS",
+        "SAHARA",
+        "SILICON"
+      ]
+    },
+    {
+      "label": "Worship",
+      "count": 2,
+      "words": [
+        "CEREMONY",
+        "SHRINE"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Buns",
+      "words": [
+        "BURGER"
+      ]
+    },
+    {
+      "label": "Timer",
+      "words": [
+        "HOURGLASS"
+      ]
+    },
+    {
+      "label": "Wedding",
+      "words": [
+        "CEREMONY"
+      ]
+    },
+    {
+      "label": "iPad",
+      "words": [
+        "APPLE"
+      ]
+    },
+    {
+      "label": "Desert",
+      "words": [
+        "SAHARA"
+      ]
+    },
+    {
+      "label": "Temple",
+      "words": [
+        "SHRINE"
+      ]
+    },
+    {
+      "label": "Ocean",
+      "words": [
+        "BUOY"
+      ]
+    },
+    {
+      "label": "Intel",
+      "words": [
+        "SILICON"
+      ]
+    }
+  ],
+  "theme": ""
+}

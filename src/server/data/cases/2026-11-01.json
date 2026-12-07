@@ -1,0 +1,123 @@
+{
+  "date": "2026-11-01",
+  "words": [
+    "FALL",
+    "LEAVES",
+    "EGGNOG",
+    "TURKEY",
+    "THANKS",
+    "PILGRIMS",
+    "HOLIDAYS",
+    "FAMILY",
+    "BROWN",
+    "SQUASH",
+    "APPLES",
+    "PIE",
+    "FIREPLACE",
+    "JACKETS",
+    "ORANGE",
+    "SPICES",
+    "NUTMEG",
+    "SWEATERS",
+    "MAPLE",
+    "FOOTBALL",
+    "FLU",
+    "TRAVEL",
+    "PINE",
+    "SNOWFALL",
+    "COLD"
+  ],
+  "targets": [
+    "HOLIDAYS",
+    "FAMILY",
+    "BROWN",
+    "JACKETS",
+    "ORANGE",
+    "SWEATERS",
+    "MAPLE",
+    "TRAVEL"
+  ],
+  "doubleCost": [
+    "TURKEY",
+    "FLU"
+  ],
+  "openingClues": [
+    {
+      "label": "Vacation",
+      "count": 3,
+      "words": [
+        "HOLIDAYS",
+        "FAMILY",
+        "TRAVEL"
+      ]
+    },
+    {
+      "label": "Color",
+      "count": 3,
+      "words": [
+        "BROWN",
+        "ORANGE",
+        "MAPLE"
+      ]
+    },
+    {
+      "label": "Wear",
+      "count": 2,
+      "words": [
+        "JACKETS",
+        "SWEATERS"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Happy",
+      "words": [
+        "HOLIDAYS"
+      ]
+    },
+    {
+      "label": "Tree",
+      "words": [
+        "FAMILY"
+      ]
+    },
+    {
+      "label": "Bag",
+      "words": [
+        "BROWN"
+      ]
+    },
+    {
+      "label": "Outer",
+      "words": [
+        "JACKETS"
+      ]
+    },
+    {
+      "label": "Juice",
+      "words": [
+        "ORANGE"
+      ]
+    },
+    {
+      "label": "Cashmere",
+      "words": [
+        "SWEATERS"
+      ]
+    },
+    {
+      "label": "Syrup",
+      "words": [
+        "MAPLE"
+      ]
+    },
+    {
+      "label": "Airport",
+      "words": [
+        "TRAVEL"
+      ]
+    }
+  ],
+  "theme": ""
+}

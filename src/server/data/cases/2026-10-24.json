@@ -1,0 +1,123 @@
+{
+  "date": "2026-10-24",
+  "words": [
+    "UNIVERSE",
+    "HYDROMETER",
+    "TROJAN",
+    "PRIEST",
+    "CONVENT",
+    "CHANGE",
+    "INCLINE",
+    "MIRACLE",
+    "FENCING",
+    "EXCELLENCE",
+    "HERNIA",
+    "CROSSED",
+    "ANDROID",
+    "CYCLING",
+    "CLIMBING",
+    "SYNTHESIS",
+    "INFIRMARY",
+    "MISSILE",
+    "PROCEDURE",
+    "KARATE",
+    "PAGODA",
+    "URN",
+    "CANAL",
+    "PUBLISHER",
+    "PRIDE"
+  ],
+  "targets": [
+    "PRIEST",
+    "CONVENT",
+    "FENCING",
+    "HERNIA",
+    "CYCLING",
+    "CLIMBING",
+    "INFIRMARY",
+    "PROCEDURE"
+  ],
+  "doubleCost": [
+    "HYDROMETER",
+    "CROSSED"
+  ],
+  "openingClues": [
+    {
+      "label": "Worship",
+      "count": 2,
+      "words": [
+        "PRIEST",
+        "CONVENT"
+      ]
+    },
+    {
+      "label": "Exertion",
+      "count": 3,
+      "words": [
+        "FENCING",
+        "CYCLING",
+        "CLIMBING"
+      ]
+    },
+    {
+      "label": "Medical",
+      "count": 3,
+      "words": [
+        "HERNIA",
+        "INFIRMARY",
+        "PROCEDURE"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Bishop",
+      "words": [
+        "PRIEST"
+      ]
+    },
+    {
+      "label": "Nun",
+      "words": [
+        "CONVENT"
+      ]
+    },
+    {
+      "label": "Epee",
+      "words": [
+        "FENCING"
+      ]
+    },
+    {
+      "label": "Back",
+      "words": [
+        "HERNIA"
+      ]
+    },
+    {
+      "label": "Peloton",
+      "words": [
+        "CYCLING"
+      ]
+    },
+    {
+      "label": "Mountain",
+      "words": [
+        "CLIMBING"
+      ]
+    },
+    {
+      "label": "Injury",
+      "words": [
+        "INFIRMARY"
+      ]
+    },
+    {
+      "label": "Routine",
+      "words": [
+        "PROCEDURE"
+      ]
+    }
+  ],
+  "theme": ""
+}

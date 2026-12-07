@@ -1,0 +1,123 @@
+{
+  "date": "2026-11-03",
+  "words": [
+    "BALLOT",
+    "DEMOCRAT",
+    "LOBBY",
+    "CAMPAIGN",
+    "VOTE",
+    "MAJORITY",
+    "CANDIDATE",
+    "TICKET",
+    "NOMINEE",
+    "REPUBLICAN",
+    "ABSENTEE",
+    "PARTISAN",
+    "CONGRESS",
+    "FLAG",
+    "RALLY",
+    "POLICY",
+    "CONCESSION",
+    "DISTRICT",
+    "BIAS",
+    "CONSTITUTION",
+    "POLL",
+    "VETO",
+    "ELECTION",
+    "SENATE",
+    "DEBATE"
+  ],
+  "targets": [
+    "BALLOT",
+    "CAMPAIGN",
+    "TICKET",
+    "FLAG",
+    "RALLY",
+    "CONCESSION",
+    "CONSTITUTION",
+    "ELECTION"
+  ],
+  "doubleCost": [
+    "CANDIDATE",
+    "ABSENTEE"
+  ],
+  "openingClues": [
+    {
+      "label": "Paper",
+      "count": 3,
+      "words": [
+        "BALLOT",
+        "TICKET",
+        "CONSTITUTION"
+      ]
+    },
+    {
+      "label": "Speech",
+      "count": 3,
+      "words": [
+        "CAMPAIGN",
+        "RALLY",
+        "CONCESSION"
+      ]
+    },
+    {
+      "label": "Day",
+      "count": 2,
+      "words": [
+        "FLAG",
+        "ELECTION"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Cast",
+      "words": [
+        "BALLOT"
+      ]
+    },
+    {
+      "label": "Crusade",
+      "words": [
+        "CAMPAIGN"
+      ]
+    },
+    {
+      "label": "Speeding",
+      "words": [
+        "TICKET"
+      ]
+    },
+    {
+      "label": "Wave",
+      "words": [
+        "FLAG"
+      ]
+    },
+    {
+      "label": "Road",
+      "words": [
+        "RALLY"
+      ]
+    },
+    {
+      "label": "Stand",
+      "words": [
+        "CONCESSION"
+      ]
+    },
+    {
+      "label": "Health",
+      "words": [
+        "CONSTITUTION"
+      ]
+    },
+    {
+      "label": "Decision",
+      "words": [
+        "ELECTION"
+      ]
+    }
+  ],
+  "theme": ""
+}

@@ -1,0 +1,123 @@
+{
+  "date": "2026-10-12",
+  "words": [
+    "FUTURE",
+    "BORAT",
+    "FLORA",
+    "CRATE",
+    "ACTRESS",
+    "ATHLETE",
+    "HOLOGRAM",
+    "WHARF",
+    "GADGET",
+    "COCOA",
+    "ALADDIN",
+    "ARCHITECT",
+    "OASIS",
+    "PAST",
+    "MANOR",
+    "AMINO",
+    "WATER POLO",
+    "AQUIFER",
+    "LUPUS",
+    "BAKER",
+    "ANXIOUS",
+    "SKI JUMPING",
+    "LACTIC",
+    "CONTINENT",
+    "GLOBE"
+  ],
+  "targets": [
+    "FUTURE",
+    "CRATE",
+    "ARCHITECT",
+    "PAST",
+    "AMINO",
+    "LUPUS",
+    "ANXIOUS",
+    "LACTIC"
+  ],
+  "doubleCost": [
+    "WHARF",
+    "AQUIFER"
+  ],
+  "openingClues": [
+    {
+      "label": "Tense",
+      "count": 3,
+      "words": [
+        "FUTURE",
+        "PAST",
+        "ANXIOUS"
+      ]
+    },
+    {
+      "label": "House",
+      "count": 3,
+      "words": [
+        "CRATE",
+        "ARCHITECT",
+        "LUPUS"
+      ]
+    },
+    {
+      "label": "Acid",
+      "count": 2,
+      "words": [
+        "AMINO",
+        "LACTIC"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Predict",
+      "words": [
+        "FUTURE"
+      ]
+    },
+    {
+      "label": "Dog",
+      "words": [
+        "CRATE"
+      ]
+    },
+    {
+      "label": "Layout",
+      "words": [
+        "ARCHITECT"
+      ]
+    },
+    {
+      "label": "Ago",
+      "words": [
+        "PAST"
+      ]
+    },
+    {
+      "label": "DNA",
+      "words": [
+        "AMINO"
+      ]
+    },
+    {
+      "label": "Disease",
+      "words": [
+        "LUPUS"
+      ]
+    },
+    {
+      "label": "Nervous",
+      "words": [
+        "ANXIOUS"
+      ]
+    },
+    {
+      "label": "Milk",
+      "words": [
+        "LACTIC"
+      ]
+    }
+  ],
+  "theme": ""
+}

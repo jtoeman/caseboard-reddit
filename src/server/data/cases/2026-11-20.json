@@ -1,0 +1,123 @@
+{
+  "date": "2026-11-20",
+  "words": [
+    "HISTORIAN",
+    "PANEL",
+    "OATES",
+    "CHAMPAGNE",
+    "SPINACH",
+    "WAY",
+    "BREWER",
+    "CORD",
+    "AUDITORIUM",
+    "SANATORIUM",
+    "EQUINOX",
+    "EFFECT",
+    "FROST",
+    "STOCKHOLM",
+    "PLIER",
+    "SAILOR",
+    "PADDLE",
+    "ANTIMATTER",
+    "TRAJECTORY",
+    "BILL",
+    "WINE",
+    "COMIC",
+    "KILN",
+    "GRAMOPHONE",
+    "CAMP"
+  ],
+  "targets": [
+    "OATES",
+    "CHAMPAGNE",
+    "SPINACH",
+    "WAY",
+    "AUDITORIUM",
+    "SAILOR",
+    "WINE",
+    "COMIC"
+  ],
+  "doubleCost": [
+    "PANEL",
+    "STOCKHOLM"
+  ],
+  "openingClues": [
+    {
+      "label": "Hall",
+      "count": 3,
+      "words": [
+        "OATES",
+        "WAY",
+        "AUDITORIUM"
+      ]
+    },
+    {
+      "label": "Cork",
+      "count": 2,
+      "words": [
+        "CHAMPAGNE",
+        "WINE"
+      ]
+    },
+    {
+      "label": "Popeye",
+      "count": 3,
+      "words": [
+        "SPINACH",
+        "SAILOR",
+        "COMIC"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "80s",
+      "words": [
+        "OATES"
+      ]
+    },
+    {
+      "label": "Bubbles",
+      "words": [
+        "CHAMPAGNE"
+      ]
+    },
+    {
+      "label": "Creamed",
+      "words": [
+        "SPINACH"
+      ]
+    },
+    {
+      "label": "Will",
+      "words": [
+        "WAY"
+      ]
+    },
+    {
+      "label": "Concert",
+      "words": [
+        "AUDITORIUM"
+      ]
+    },
+    {
+      "label": "Boat",
+      "words": [
+        "SAILOR"
+      ]
+    },
+    {
+      "label": "Bottle",
+      "words": [
+        "WINE"
+      ]
+    },
+    {
+      "label": "Strip",
+      "words": [
+        "COMIC"
+      ]
+    }
+  ],
+  "theme": ""
+}

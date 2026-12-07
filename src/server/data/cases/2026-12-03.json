@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-03",
+  "words": [
+    "GRILL",
+    "CRANE",
+    "SKI",
+    "MOON",
+    "COMPASS",
+    "CRYSTAL",
+    "MISSILE",
+    "SWISS",
+    "PUPIL",
+    "IGNITION",
+    "GAME",
+    "HARMONY",
+    "RIDE",
+    "ACTION",
+    "KITTEN",
+    "DICE",
+    "CLAMP",
+    "MATCH",
+    "TOKYO",
+    "QUESADILLA",
+    "CHANGE",
+    "SUGAR",
+    "CLUB",
+    "FLOUR",
+    "NEWT"
+  ],
+  "targets": [
+    "GRILL",
+    "SKI",
+    "SWISS",
+    "GAME",
+    "RIDE",
+    "DICE",
+    "QUESADILLA",
+    "SUGAR"
+  ],
+  "doubleCost": [
+    "MOON",
+    "ACTION"
+  ],
+  "openingClues": [
+    {
+      "label": "Cheese",
+      "count": 3,
+      "words": [
+        "GRILL",
+        "SWISS",
+        "QUESADILLA"
+      ]
+    },
+    {
+      "label": "Lift",
+      "count": 2,
+      "words": [
+        "SKI",
+        "RIDE"
+      ]
+    },
+    {
+      "label": "Cube",
+      "count": 3,
+      "words": [
+        "GAME",
+        "DICE",
+        "SUGAR"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "BBQ",
+      "words": [
+        "GRILL"
+      ]
+    },
+    {
+      "label": "Slopes",
+      "words": [
+        "SKI"
+      ]
+    },
+    {
+      "label": "Neutral",
+      "words": [
+        "SWISS"
+      ]
+    },
+    {
+      "label": "Play",
+      "words": [
+        "GAME"
+      ]
+    },
+    {
+      "label": "Carnival",
+      "words": [
+        "RIDE"
+      ]
+    },
+    {
+      "label": "Roll",
+      "words": [
+        "DICE"
+      ]
+    },
+    {
+      "label": "Burrito",
+      "words": [
+        "QUESADILLA"
+      ]
+    },
+    {
+      "label": "Cane",
+      "words": [
+        "SUGAR"
+      ]
+    }
+  ],
+  "theme": ""
+}

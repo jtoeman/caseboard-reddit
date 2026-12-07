@@ -1,0 +1,123 @@
+{
+  "date": "2026-10-27",
+  "words": [
+    "NIGHT",
+    "TREASURY",
+    "FLEA",
+    "ANCESTRY",
+    "SOCK",
+    "MISSION",
+    "QUEST",
+    "LOUT",
+    "TRUCKER",
+    "TAILOR",
+    "PLACE",
+    "PEBBLE",
+    "RUBY",
+    "GOGGLES",
+    "LETTUCE",
+    "BLANK",
+    "APPROVAL",
+    "MEETING",
+    "ACHILLES",
+    "MONOLITH",
+    "GIRAFFE",
+    "ZOO",
+    "ANGLING",
+    "BISCUIT",
+    "JUDGMENT"
+  ],
+  "targets": [
+    "NIGHT",
+    "FLEA",
+    "SOCK",
+    "QUEST",
+    "LOUT",
+    "PLACE",
+    "GOGGLES",
+    "ACHILLES"
+  ],
+  "doubleCost": [
+    "MISSION",
+    "TAILOR"
+  ],
+  "openingClues": [
+    {
+      "label": "Vision",
+      "count": 3,
+      "words": [
+        "NIGHT",
+        "QUEST",
+        "GOGGLES"
+      ]
+    },
+    {
+      "label": "Market",
+      "count": 2,
+      "words": [
+        "FLEA",
+        "PLACE"
+      ]
+    },
+    {
+      "label": "Heel",
+      "count": 3,
+      "words": [
+        "SOCK",
+        "LOUT",
+        "ACHILLES"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Light",
+      "words": [
+        "NIGHT"
+      ]
+    },
+    {
+      "label": "Bag",
+      "words": [
+        "FLEA"
+      ]
+    },
+    {
+      "label": "Shoe",
+      "words": [
+        "SOCK"
+      ]
+    },
+    {
+      "label": "Adventure",
+      "words": [
+        "QUEST"
+      ]
+    },
+    {
+      "label": "Jerk",
+      "words": [
+        "LOUT"
+      ]
+    },
+    {
+      "label": "Fire",
+      "words": [
+        "PLACE"
+      ]
+    },
+    {
+      "label": "Ski",
+      "words": [
+        "GOGGLES"
+      ]
+    },
+    {
+      "label": "Greek",
+      "words": [
+        "ACHILLES"
+      ]
+    }
+  ],
+  "theme": ""
+}

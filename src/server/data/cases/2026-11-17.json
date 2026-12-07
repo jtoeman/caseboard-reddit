@@ -1,0 +1,123 @@
+{
+  "date": "2026-11-17",
+  "words": [
+    "BLADE",
+    "CHICK",
+    "ELEPHANT",
+    "OYSTER",
+    "ODIN",
+    "WEATHER",
+    "UNDERPASS",
+    "CELERY",
+    "BREAD",
+    "POWERLIFTING",
+    "HOUSE",
+    "ICY",
+    "LOUSE",
+    "WIND",
+    "CAESAR",
+    "PIANIST",
+    "BROTHER",
+    "BALLOON",
+    "MOCHA",
+    "AZTEC",
+    "BOLT",
+    "RADIATOR",
+    "FOAM",
+    "PEAR",
+    "PARTICLE"
+  ],
+  "targets": [
+    "ELEPHANT",
+    "WEATHER",
+    "HOUSE",
+    "ICY",
+    "CAESAR",
+    "BROTHER",
+    "MOCHA",
+    "FOAM"
+  ],
+  "doubleCost": [
+    "POWERLIFTING",
+    "WIND"
+  ],
+  "openingClues": [
+    {
+      "label": "Big",
+      "count": 3,
+      "words": [
+        "ELEPHANT",
+        "HOUSE",
+        "BROTHER"
+      ]
+    },
+    {
+      "label": "Hail",
+      "count": 3,
+      "words": [
+        "WEATHER",
+        "ICY",
+        "CAESAR"
+      ]
+    },
+    {
+      "label": "Latte",
+      "count": 2,
+      "words": [
+        "MOCHA",
+        "FOAM"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Trunk",
+      "words": [
+        "ELEPHANT"
+      ]
+    },
+    {
+      "label": "Stormy",
+      "words": [
+        "WEATHER"
+      ]
+    },
+    {
+      "label": "Mansion",
+      "words": [
+        "HOUSE"
+      ]
+    },
+    {
+      "label": "Freezing",
+      "words": [
+        "ICY"
+      ]
+    },
+    {
+      "label": "Emperor",
+      "words": [
+        "CAESAR"
+      ]
+    },
+    {
+      "label": "Sibling",
+      "words": [
+        "BROTHER"
+      ]
+    },
+    {
+      "label": "Chocolate",
+      "words": [
+        "MOCHA"
+      ]
+    },
+    {
+      "label": "Sea",
+      "words": [
+        "FOAM"
+      ]
+    }
+  ],
+  "theme": ""
+}

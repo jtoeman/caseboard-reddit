@@ -1,0 +1,123 @@
+{
+  "date": "2026-10-01",
+  "words": [
+    "PUMPKIN",
+    "HAYRIDE",
+    "SPICE",
+    "BAT",
+    "WITCH",
+    "SKELETON",
+    "MONSTER",
+    "COFFIN",
+    "CANDY",
+    "CAULDRON",
+    "POTION",
+    "HAUNT",
+    "MUMMY",
+    "ZOMBIE",
+    "SPELL",
+    "GRAVEYARD",
+    "COBWEB",
+    "TOMBSTONE",
+    "BROOMSTICK",
+    "PHANTOM",
+    "TAROT",
+    "GOBLIN",
+    "AUTUMN",
+    "CANDLE",
+    "JACK O LANTERN"
+  ],
+  "targets": [
+    "PUMPKIN",
+    "SPICE",
+    "WITCH",
+    "SKELETON",
+    "MUMMY",
+    "ZOMBIE",
+    "SPELL",
+    "BROOMSTICK"
+  ],
+  "doubleCost": [
+    "AUTUMN",
+    "CANDLE"
+  ],
+  "openingClues": [
+    {
+      "label": "Latte",
+      "count": 2,
+      "words": [
+        "PUMPKIN",
+        "SPICE"
+      ]
+    },
+    {
+      "label": "Glinda",
+      "count": 3,
+      "words": [
+        "WITCH",
+        "SPELL",
+        "BROOMSTICK"
+      ]
+    },
+    {
+      "label": "Undead",
+      "count": 3,
+      "words": [
+        "SKELETON",
+        "MUMMY",
+        "ZOMBIE"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Carve",
+      "words": [
+        "PUMPKIN"
+      ]
+    },
+    {
+      "label": "Nutmeg",
+      "words": [
+        "SPICE"
+      ]
+    },
+    {
+      "label": "Wicked",
+      "words": [
+        "WITCH"
+      ]
+    },
+    {
+      "label": "Luge",
+      "words": [
+        "SKELETON"
+      ]
+    },
+    {
+      "label": "Fraser",
+      "words": [
+        "MUMMY"
+      ]
+    },
+    {
+      "label": "Walking",
+      "words": [
+        "ZOMBIE"
+      ]
+    },
+    {
+      "label": "Cast",
+      "words": [
+        "SPELL"
+      ]
+    },
+    {
+      "label": "Cleanup",
+      "words": [
+        "BROOMSTICK"
+      ]
+    }
+  ],
+  "theme": "October!"
+}

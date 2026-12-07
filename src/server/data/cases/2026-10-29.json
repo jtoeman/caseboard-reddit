@@ -1,0 +1,123 @@
+{
+  "date": "2026-10-29",
+  "words": [
+    "ALIEN",
+    "HEREDITARY",
+    "BACKROOMS",
+    "CONJURING",
+    "NOPE",
+    "SCREAM",
+    "POLTERGEIST",
+    "MISERY",
+    "EXORCIST",
+    "SIXTH SENSE",
+    "HOSTEL",
+    "SAW",
+    "CARRIE",
+    "THE FLY",
+    "MIST",
+    "PSYCHO",
+    "GHOSTBUSTERS",
+    "BEETLEJUICE",
+    "NIGHTMARE",
+    "FREDDY",
+    "DRACULA",
+    "GREMLINS",
+    "INSIDIOUS",
+    "CORALINE",
+    "MIDSOMMAR"
+  ],
+  "targets": [
+    "HEREDITARY",
+    "MISERY",
+    "CARRIE",
+    "MIST",
+    "GHOSTBUSTERS",
+    "BEETLEJUICE",
+    "GREMLINS",
+    "MIDSOMMAR"
+  ],
+  "doubleCost": [
+    "SCREAM",
+    "POLTERGEIST"
+  ],
+  "openingClues": [
+    {
+      "label": "A24",
+      "count": 2,
+      "words": [
+        "HEREDITARY",
+        "MIDSOMMAR"
+      ]
+    },
+    {
+      "label": "King",
+      "count": 3,
+      "words": [
+        "MISERY",
+        "CARRIE",
+        "MIST"
+      ]
+    },
+    {
+      "label": "Comedy",
+      "count": 3,
+      "words": [
+        "GHOSTBUSTERS",
+        "BEETLEJUICE",
+        "GREMLINS"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Genetics",
+      "words": [
+        "HEREDITARY"
+      ]
+    },
+    {
+      "label": "Author",
+      "words": [
+        "MISERY"
+      ]
+    },
+    {
+      "label": "Teenager",
+      "words": [
+        "CARRIE"
+      ]
+    },
+    {
+      "label": "Foggy",
+      "words": [
+        "MIST"
+      ]
+    },
+    {
+      "label": "Call",
+      "words": [
+        "GHOSTBUSTERS"
+      ]
+    },
+    {
+      "label": "Three",
+      "words": [
+        "BEETLEJUICE"
+      ]
+    },
+    {
+      "label": "Midnight",
+      "words": [
+        "GREMLINS"
+      ]
+    },
+    {
+      "label": "July",
+      "words": [
+        "MIDSOMMAR"
+      ]
+    }
+  ],
+  "theme": "Horror"
+}

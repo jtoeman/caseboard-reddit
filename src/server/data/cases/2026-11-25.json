@@ -1,0 +1,123 @@
+{
+  "date": "2026-11-25",
+  "words": [
+    "COOKING",
+    "HOME",
+    "AIRPORT",
+    "SHOP",
+    "MAIN",
+    "REST",
+    "EARLY",
+    "FLY",
+    "TRAVEL",
+    "INGREDIENTS",
+    "CLEANING",
+    "FAMILY",
+    "DRIVE",
+    "BASTE",
+    "POTATOES",
+    "STUFF",
+    "LAYERS",
+    "FALL",
+    "FOOTBALL",
+    "TAILGATE",
+    "RELAX",
+    "RECONNECT",
+    "GRATEFUL",
+    "TRAFFIC",
+    "PACKING"
+  ],
+  "targets": [
+    "COOKING",
+    "AIRPORT",
+    "MAIN",
+    "FLY",
+    "FAMILY",
+    "BASTE",
+    "STUFF",
+    "RECONNECT"
+  ],
+  "doubleCost": [
+    "TRAFFIC",
+    "PACKING"
+  ],
+  "openingClues": [
+    {
+      "label": "Turkey",
+      "count": 4,
+      "words": [
+        "COOKING",
+        "MAIN",
+        "BASTE",
+        "STUFF"
+      ]
+    },
+    {
+      "label": "Plane",
+      "count": 2,
+      "words": [
+        "AIRPORT",
+        "FLY"
+      ]
+    },
+    {
+      "label": "Hugs",
+      "count": 2,
+      "words": [
+        "FAMILY",
+        "RECONNECT"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Chef",
+      "words": [
+        "COOKING"
+      ]
+    },
+    {
+      "label": "JFK",
+      "words": [
+        "AIRPORT"
+      ]
+    },
+    {
+      "label": "Street",
+      "words": [
+        "MAIN"
+      ]
+    },
+    {
+      "label": "Shoo",
+      "words": [
+        "FLY"
+      ]
+    },
+    {
+      "label": "Siblings",
+      "words": [
+        "FAMILY"
+      ]
+    },
+    {
+      "label": "Moisten",
+      "words": [
+        "BASTE"
+      ]
+    },
+    {
+      "label": "Teddy",
+      "words": [
+        "STUFF"
+      ]
+    },
+    {
+      "label": "Reunite",
+      "words": [
+        "RECONNECT"
+      ]
+    }
+  ],
+  "theme": ""
+}

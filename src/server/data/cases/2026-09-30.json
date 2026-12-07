@@ -1,0 +1,123 @@
+{
+  "date": "2026-09-30",
+  "words": [
+    "SHERLOCK",
+    "SYDNEY",
+    "AVENGERS",
+    "LASER",
+    "VAMPIRE",
+    "TAJ MAHAL",
+    "TITANIC",
+    "GOTHAM",
+    "BROADWAY",
+    "HIMALAYAS",
+    "SUPERMAN",
+    "VENICE",
+    "SUBMARINE",
+    "SPHINX",
+    "CHAMELEON",
+    "TORNADO",
+    "NEPTUNE",
+    "CHESS",
+    "OLYMPICS",
+    "BATTERY",
+    "GLACIER",
+    "EVEREST",
+    "TREASURE",
+    "ORBIT",
+    "PACMAN"
+  ],
+  "targets": [
+    "SHERLOCK",
+    "AVENGERS",
+    "TITANIC",
+    "BROADWAY",
+    "HIMALAYAS",
+    "SUBMARINE",
+    "CHESS",
+    "EVEREST"
+  ],
+  "doubleCost": [
+    "SUPERMAN",
+    "SPHINX"
+  ],
+  "openingClues": [
+    {
+      "label": "Downey",
+      "count": 2,
+      "words": [
+        "SHERLOCK",
+        "AVENGERS"
+      ]
+    },
+    {
+      "label": "Musical",
+      "count": 3,
+      "words": [
+        "TITANIC",
+        "BROADWAY",
+        "CHESS"
+      ]
+    },
+    {
+      "label": "K2",
+      "count": 3,
+      "words": [
+        "HIMALAYAS",
+        "SUBMARINE",
+        "EVEREST"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Deduction",
+      "words": [
+        "SHERLOCK"
+      ]
+    },
+    {
+      "label": "Infinity",
+      "words": [
+        "AVENGERS"
+      ]
+    },
+    {
+      "label": "Iceberg",
+      "words": [
+        "TITANIC"
+      ]
+    },
+    {
+      "label": "Manhattan",
+      "words": [
+        "BROADWAY"
+      ]
+    },
+    {
+      "label": "Range",
+      "words": [
+        "HIMALAYAS"
+      ]
+    },
+    {
+      "label": "Hoagie",
+      "words": [
+        "SUBMARINE"
+      ]
+    },
+    {
+      "label": "Mate",
+      "words": [
+        "CHESS"
+      ]
+    },
+    {
+      "label": "Peak",
+      "words": [
+        "EVEREST"
+      ]
+    }
+  ],
+  "theme": ""
+}

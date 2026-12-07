@@ -1,0 +1,123 @@
+{
+  "date": "2026-11-22",
+  "words": [
+    "LONDON",
+    "BREAD",
+    "BLISS",
+    "SEA",
+    "DOUGH",
+    "LAS VEGAS",
+    "CLIMB",
+    "PAPRIKA",
+    "RECTORY",
+    "STATION",
+    "PRISON",
+    "PHOTOGRAPHER",
+    "MATRIX",
+    "RADISH",
+    "RABIES",
+    "JOGGING",
+    "CHARLEMAGNE",
+    "RESPECT",
+    "LATTE",
+    "LODGE",
+    "ROPE",
+    "DANCE",
+    "INTERSECTION",
+    "BROKER",
+    "PERU"
+  ],
+  "targets": [
+    "BREAD",
+    "SEA",
+    "CLIMB",
+    "PRISON",
+    "RABIES",
+    "LATTE",
+    "ROPE",
+    "DANCE"
+  ],
+  "doubleCost": [
+    "RADISH",
+    "PERU"
+  ],
+  "openingClues": [
+    {
+      "label": "Break",
+      "count": 3,
+      "words": [
+        "BREAD",
+        "PRISON",
+        "DANCE"
+      ]
+    },
+    {
+      "label": "Foam",
+      "count": 3,
+      "words": [
+        "SEA",
+        "RABIES",
+        "LATTE"
+      ]
+    },
+    {
+      "label": "Ladder",
+      "count": 2,
+      "words": [
+        "CLIMB",
+        "ROPE"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Sliced",
+      "words": [
+        "BREAD"
+      ]
+    },
+    {
+      "label": "Pacific",
+      "words": [
+        "SEA"
+      ]
+    },
+    {
+      "label": "Stairs",
+      "words": [
+        "CLIMB"
+      ]
+    },
+    {
+      "label": "Convict",
+      "words": [
+        "PRISON"
+      ]
+    },
+    {
+      "label": "Disease",
+      "words": [
+        "RABIES"
+      ]
+    },
+    {
+      "label": "Coffee",
+      "words": [
+        "LATTE"
+      ]
+    },
+    {
+      "label": "Knot",
+      "words": [
+        "ROPE"
+      ]
+    },
+    {
+      "label": "Swing",
+      "words": [
+        "DANCE"
+      ]
+    }
+  ],
+  "theme": ""
+}

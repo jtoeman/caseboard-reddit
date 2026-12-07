@@ -1,0 +1,123 @@
+{
+  "date": "2026-11-30",
+  "words": [
+    "CUSTODIAN",
+    "ALLIANCE",
+    "DEVOTION",
+    "HEART",
+    "CARAVAN",
+    "BLADE",
+    "FIELD",
+    "IMPACT",
+    "WRESTLING",
+    "HEADLIGHT",
+    "HEADPHONES",
+    "KINETICS",
+    "MOTOCROSS",
+    "BOW",
+    "FENCING",
+    "PESTO",
+    "CHEST",
+    "PAC-MAN",
+    "PROMENADE",
+    "SOY",
+    "CHIEF",
+    "BINOCULARS",
+    "FANTASY",
+    "PRIDE",
+    "HORSE"
+  ],
+  "targets": [
+    "HEART",
+    "BLADE",
+    "MOTOCROSS",
+    "FENCING",
+    "PESTO",
+    "SOY",
+    "FANTASY",
+    "HORSE"
+  ],
+  "doubleCost": [
+    "CHIEF",
+    "BINOCULARS"
+  ],
+  "openingClues": [
+    {
+      "label": "Racing",
+      "count": 3,
+      "words": [
+        "HEART",
+        "MOTOCROSS",
+        "HORSE"
+      ]
+    },
+    {
+      "label": "Sword",
+      "count": 3,
+      "words": [
+        "BLADE",
+        "FENCING",
+        "FANTASY"
+      ]
+    },
+    {
+      "label": "Sauce",
+      "count": 2,
+      "words": [
+        "PESTO",
+        "SOY"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Love",
+      "words": [
+        "HEART"
+      ]
+    },
+    {
+      "label": "Knife",
+      "words": [
+        "BLADE"
+      ]
+    },
+    {
+      "label": "Bikes",
+      "words": [
+        "MOTOCROSS"
+      ]
+    },
+    {
+      "label": "Epee",
+      "words": [
+        "FENCING"
+      ]
+    },
+    {
+      "label": "Basil",
+      "words": [
+        "PESTO"
+      ]
+    },
+    {
+      "label": "Sushi",
+      "words": [
+        "SOY"
+      ]
+    },
+    {
+      "label": "Dragon",
+      "words": [
+        "FANTASY"
+      ]
+    },
+    {
+      "label": "Stallion",
+      "words": [
+        "HORSE"
+      ]
+    }
+  ],
+  "theme": ""
+}

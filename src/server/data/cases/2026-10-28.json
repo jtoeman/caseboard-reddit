@@ -1,0 +1,123 @@
+{
+  "date": "2026-10-28",
+  "words": [
+    "VEAL",
+    "CASSETTE",
+    "FRAME",
+    "CRASH",
+    "DICE",
+    "MANTIS",
+    "GALLEY",
+    "STEWARD",
+    "MISC",
+    "BOBA",
+    "AWARD",
+    "CHAOS",
+    "ALTAR",
+    "SHED",
+    "CHERRY",
+    "CHANCE",
+    "GOPHER",
+    "PATH",
+    "BLACK",
+    "FOREST",
+    "ALMANAC",
+    "ILLUSION",
+    "CEREAL",
+    "CENTER",
+    "TREE"
+  ],
+  "targets": [
+    "DICE",
+    "MANTIS",
+    "MISC",
+    "BOBA",
+    "ALTAR",
+    "CHANCE",
+    "BLACK",
+    "TREE"
+  ],
+  "doubleCost": [
+    "FOREST",
+    "ILLUSION"
+  ],
+  "openingClues": [
+    {
+      "label": "Random",
+      "count": 3,
+      "words": [
+        "DICE",
+        "MISC",
+        "CHANCE"
+      ]
+    },
+    {
+      "label": "Pray",
+      "count": 2,
+      "words": [
+        "MANTIS",
+        "ALTAR"
+      ]
+    },
+    {
+      "label": "Tea",
+      "count": 3,
+      "words": [
+        "BOBA",
+        "BLACK",
+        "TREE"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Roll",
+      "words": [
+        "DICE"
+      ]
+    },
+    {
+      "label": "Insect",
+      "words": [
+        "MANTIS"
+      ]
+    },
+    {
+      "label": "Potpourri",
+      "words": [
+        "MISC"
+      ]
+    },
+    {
+      "label": "Fett",
+      "words": [
+        "BOBA"
+      ]
+    },
+    {
+      "label": "Sacrifice",
+      "words": [
+        "ALTAR"
+      ]
+    },
+    {
+      "label": "Rapper",
+      "words": [
+        "CHANCE"
+      ]
+    },
+    {
+      "label": "White",
+      "words": [
+        "BLACK"
+      ]
+    },
+    {
+      "label": "Branch",
+      "words": [
+        "TREE"
+      ]
+    }
+  ],
+  "theme": ""
+}

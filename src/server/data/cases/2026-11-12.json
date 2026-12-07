@@ -1,0 +1,123 @@
+{
+  "date": "2026-11-12",
+  "words": [
+    "HAMMOCK",
+    "BOMB",
+    "VALKYRIE",
+    "BELLOWS",
+    "TEAM",
+    "BANDAGE",
+    "SEGA",
+    "TOAST",
+    "CHATEAU",
+    "BALL",
+    "PARAMEDIC",
+    "CRYPT",
+    "NETBALL",
+    "HARMONY",
+    "AFFLECTION",
+    "PHARMACIST",
+    "FAUNA",
+    "OLIVE",
+    "POLICE",
+    "APHID",
+    "BABYLON",
+    "IMPULSE",
+    "TURMERIC",
+    "CALZONE",
+    "WOUND"
+  ],
+  "targets": [
+    "BOMB",
+    "TEAM",
+    "BANDAGE",
+    "TOAST",
+    "CHATEAU",
+    "PARAMEDIC",
+    "POLICE",
+    "WOUND"
+  ],
+  "doubleCost": [
+    "VALKYRIE",
+    "TURMERIC"
+  ],
+  "openingClues": [
+    {
+      "label": "Squad",
+      "count": 3,
+      "words": [
+        "BOMB",
+        "TEAM",
+        "POLICE"
+      ]
+    },
+    {
+      "label": "Injury",
+      "count": 3,
+      "words": [
+        "BANDAGE",
+        "PARAMEDIC",
+        "WOUND"
+      ]
+    },
+    {
+      "label": "French",
+      "count": 2,
+      "words": [
+        "TOAST",
+        "CHATEAU"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Atomic",
+      "words": [
+        "BOMB"
+      ]
+    },
+    {
+      "label": "Mates",
+      "words": [
+        "TEAM"
+      ]
+    },
+    {
+      "label": "Wrap",
+      "words": [
+        "BANDAGE"
+      ]
+    },
+    {
+      "label": "Bread",
+      "words": [
+        "TOAST"
+      ]
+    },
+    {
+      "label": "House",
+      "words": [
+        "CHATEAU"
+      ]
+    },
+    {
+      "label": "Ambulance",
+      "words": [
+        "PARAMEDIC"
+      ]
+    },
+    {
+      "label": "Officer",
+      "words": [
+        "POLICE"
+      ]
+    },
+    {
+      "label": "Cut",
+      "words": [
+        "WOUND"
+      ]
+    }
+  ],
+  "theme": ""
+}

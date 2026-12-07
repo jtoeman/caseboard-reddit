@@ -1,0 +1,123 @@
+{
+  "date": "2026-09-24",
+  "words": [
+    "ATLANTIS",
+    "GHOST",
+    "LIMOUSINE",
+    "ROBOT",
+    "WAKE",
+    "BOTTLE",
+    "HOLLYWOOD",
+    "MICROSCOPE",
+    "SCIENTIST",
+    "WEB",
+    "CENTURY",
+    "ICE CREAM",
+    "NINJA",
+    "TELESCOPE",
+    "YARD",
+    "MATTER",
+    "JUPITER",
+    "OCTOPUS",
+    "UNICORN",
+    "AMBULANCE",
+    "FALCON",
+    "KNIGHT",
+    "PENGUIN",
+    "VACUUM",
+    "BERMUDA"
+  ],
+  "targets": [
+    "ATLANTIS",
+    "GHOST",
+    "LIMOUSINE",
+    "MATTER",
+    "UNICORN",
+    "AMBULANCE",
+    "KNIGHT",
+    "VACUUM"
+  ],
+  "doubleCost": [
+    "NINJA",
+    "BERMUDA"
+  ],
+  "openingClues": [
+    {
+      "label": "Fictional",
+      "count": 3,
+      "words": [
+        "ATLANTIS",
+        "GHOST",
+        "UNICORN"
+      ]
+    },
+    {
+      "label": "Wheels",
+      "count": 3,
+      "words": [
+        "LIMOUSINE",
+        "AMBULANCE",
+        "VACUUM"
+      ]
+    },
+    {
+      "label": "Dark",
+      "count": 2,
+      "words": [
+        "MATTER",
+        "KNIGHT"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Lost",
+      "words": [
+        "ATLANTIS"
+      ]
+    },
+    {
+      "label": "Spooky",
+      "words": [
+        "GHOST"
+      ]
+    },
+    {
+      "label": "Fancy",
+      "words": [
+        "LIMOUSINE"
+      ]
+    },
+    {
+      "label": "Substance",
+      "words": [
+        "MATTER"
+      ]
+    },
+    {
+      "label": "Horsey",
+      "words": [
+        "UNICORN"
+      ]
+    },
+    {
+      "label": "Emergency",
+      "words": [
+        "AMBULANCE"
+      ]
+    },
+    {
+      "label": "Camelot",
+      "words": [
+        "KNIGHT"
+      ]
+    },
+    {
+      "label": "Dyson",
+      "words": [
+        "VACUUM"
+      ]
+    }
+  ],
+  "theme": ""
+}

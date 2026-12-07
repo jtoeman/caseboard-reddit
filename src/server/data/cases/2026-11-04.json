@@ -1,0 +1,123 @@
+{
+  "date": "2026-11-04",
+  "words": [
+    "BEIJING",
+    "SEASON",
+    "JERUSALEM",
+    "GAZEBO",
+    "FILE",
+    "CHAPLAIN",
+    "AFFAIR",
+    "PITCHFORK",
+    "RAMBO",
+    "CLUSTER",
+    "ZEUS",
+    "PILLAR",
+    "SLING",
+    "OPTICIAN",
+    "CANYON",
+    "PENGUIN",
+    "STAND",
+    "GOOSE",
+    "SEA",
+    "DART",
+    "MOTEL",
+    "CHEWBACCA",
+    "CATAPULT",
+    "ADAPTATION",
+    "THOUSAND"
+  ],
+  "targets": [
+    "SEASON",
+    "AFFAIR",
+    "PILLAR",
+    "CANYON",
+    "STAND",
+    "SEA",
+    "CATAPULT",
+    "THOUSAND"
+  ],
+  "doubleCost": [
+    "GAZEBO",
+    "SLING"
+  ],
+  "openingClues": [
+    {
+      "label": "Salt",
+      "count": 3,
+      "words": [
+        "SEASON",
+        "PILLAR",
+        "SEA"
+      ]
+    },
+    {
+      "label": "Fling",
+      "count": 2,
+      "words": [
+        "AFFAIR",
+        "CATAPULT"
+      ]
+    },
+    {
+      "label": "Grand",
+      "count": 3,
+      "words": [
+        "CANYON",
+        "STAND",
+        "THOUSAND"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Summer",
+      "words": [
+        "SEASON"
+      ]
+    },
+    {
+      "label": "Cheat",
+      "words": [
+        "AFFAIR"
+      ]
+    },
+    {
+      "label": "Ruins",
+      "words": [
+        "PILLAR"
+      ]
+    },
+    {
+      "label": "Deep",
+      "words": [
+        "CANYON"
+      ]
+    },
+    {
+      "label": "Rise",
+      "words": [
+        "STAND"
+      ]
+    },
+    {
+      "label": "Ocean",
+      "words": [
+        "SEA"
+      ]
+    },
+    {
+      "label": "Siege",
+      "words": [
+        "CATAPULT"
+      ]
+    },
+    {
+      "label": "Kilo",
+      "words": [
+        "THOUSAND"
+      ]
+    }
+  ],
+  "theme": ""
+}

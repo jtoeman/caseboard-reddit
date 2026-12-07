@@ -1,0 +1,123 @@
+{
+  "date": "2026-10-11",
+  "words": [
+    "GULL",
+    "CHUTNEY",
+    "PROTEST",
+    "TROUT",
+    "CHALK",
+    "CARP",
+    "QUANTUM",
+    "CASINO",
+    "SHERBET",
+    "LINE",
+    "BOXING",
+    "SPIDER",
+    "JEDI",
+    "TYPEWRITER",
+    "TRACK",
+    "MERCURY",
+    "CLOCK",
+    "LOBSTER",
+    "ULYSSES",
+    "SPONGE",
+    "WASABI",
+    "ARCHERY",
+    "WALKING",
+    "FENCE",
+    "SUSHI"
+  ],
+  "targets": [
+    "PROTEST",
+    "TROUT",
+    "CARP",
+    "CASINO",
+    "LINE",
+    "TRACK",
+    "FENCE",
+    "SUSHI"
+  ],
+  "doubleCost": [
+    "LOBSTER",
+    "WASABI"
+  ],
+  "openingClues": [
+    {
+      "label": "Picket",
+      "count": 3,
+      "words": [
+        "PROTEST",
+        "LINE",
+        "FENCE"
+      ]
+    },
+    {
+      "label": "Fish",
+      "count": 3,
+      "words": [
+        "TROUT",
+        "CARP",
+        "SUSHI"
+      ]
+    },
+    {
+      "label": "Gamble",
+      "count": 2,
+      "words": [
+        "CASINO",
+        "TRACK"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Sit-in",
+      "words": [
+        "PROTEST"
+      ]
+    },
+    {
+      "label": "Rainbow",
+      "words": [
+        "TROUT"
+      ]
+    },
+    {
+      "label": "Talk",
+      "words": [
+        "CARP"
+      ]
+    },
+    {
+      "label": "Royale",
+      "words": [
+        "CASINO"
+      ]
+    },
+    {
+      "label": "Straight",
+      "words": [
+        "LINE"
+      ]
+    },
+    {
+      "label": "Oval",
+      "words": [
+        "TRACK"
+      ]
+    },
+    {
+      "label": "Pawn",
+      "words": [
+        "FENCE"
+      ]
+    },
+    {
+      "label": "Raw",
+      "words": [
+        "SUSHI"
+      ]
+    }
+  ],
+  "theme": ""
+}

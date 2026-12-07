@@ -1,0 +1,123 @@
+{
+  "date": "2026-11-07",
+  "words": [
+    "CLERGY",
+    "NAVIGATOR",
+    "VALHALLA",
+    "BEYONCE",
+    "CORONA",
+    "NETTING",
+    "DONKEY",
+    "GENIUS",
+    "FAULT",
+    "SQUEEZE",
+    "DROUGHT",
+    "PROGRAMMER",
+    "POPCORN",
+    "STRAWBERRY",
+    "COURTHOUSE",
+    "GREECE",
+    "FLORA",
+    "LASER",
+    "COMIC",
+    "BLOT",
+    "GENETICS",
+    "AVENUE",
+    "ICE",
+    "AVENGER",
+    "LEAD"
+  ],
+  "targets": [
+    "VALHALLA",
+    "BEYONCE",
+    "SQUEEZE",
+    "DROUGHT",
+    "STRAWBERRY",
+    "COMIC",
+    "ICE",
+    "AVENGER"
+  ],
+  "doubleCost": [
+    "CORONA",
+    "BLOT"
+  ],
+  "openingClues": [
+    {
+      "label": "Thor",
+      "count": 3,
+      "words": [
+        "VALHALLA",
+        "COMIC",
+        "AVENGER"
+      ]
+    },
+    {
+      "label": "Lemonade",
+      "count": 3,
+      "words": [
+        "BEYONCE",
+        "SQUEEZE",
+        "STRAWBERRY"
+      ]
+    },
+    {
+      "label": "Dry",
+      "count": 2,
+      "words": [
+        "DROUGHT",
+        "ICE"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Norse",
+      "words": [
+        "VALHALLA"
+      ]
+    },
+    {
+      "label": "Singer",
+      "words": [
+        "BEYONCE"
+      ]
+    },
+    {
+      "label": "Juice",
+      "words": [
+        "SQUEEZE"
+      ]
+    },
+    {
+      "label": "Thirst",
+      "words": [
+        "DROUGHT"
+      ]
+    },
+    {
+      "label": "Shortcake",
+      "words": [
+        "STRAWBERRY"
+      ]
+    },
+    {
+      "label": "Manga",
+      "words": [
+        "COMIC"
+      ]
+    },
+    {
+      "label": "Cold",
+      "words": [
+        "ICE"
+      ]
+    },
+    {
+      "label": "Marvel",
+      "words": [
+        "AVENGER"
+      ]
+    }
+  ],
+  "theme": ""
+}

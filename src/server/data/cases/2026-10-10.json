@@ -1,0 +1,123 @@
+{
+  "date": "2026-10-10",
+  "words": [
+    "HANGAR",
+    "ACCORD",
+    "SLED",
+    "BUCK",
+    "BUCKET",
+    "CREEK",
+    "TAPIR",
+    "HOBBIT",
+    "SAMURAI",
+    "DEW",
+    "HELMET",
+    "WEIGHT",
+    "LURE",
+    "RAMEN",
+    "MARATHON",
+    "STOOL",
+    "JOKER",
+    "PHYSICIST",
+    "PLANET",
+    "BENCHMARK",
+    "CORK",
+    "GERBIL",
+    "SAW",
+    "APPLES",
+    "ABSORB"
+  ],
+  "targets": [
+    "SLED",
+    "BUCKET",
+    "CREEK",
+    "HOBBIT",
+    "DEW",
+    "LURE",
+    "JOKER",
+    "APPLES"
+  ],
+  "doubleCost": [
+    "SAMURAI",
+    "PLANET"
+  ],
+  "openingClues": [
+    {
+      "label": "Bob",
+      "count": 3,
+      "words": [
+        "SLED",
+        "LURE",
+        "APPLES"
+      ]
+    },
+    {
+      "label": "Water",
+      "count": 3,
+      "words": [
+        "BUCKET",
+        "CREEK",
+        "DEW"
+      ]
+    },
+    {
+      "label": "Movie",
+      "count": 2,
+      "words": [
+        "HOBBIT",
+        "JOKER"
+      ]
+    }
+  ],
+  "followupClues": [
+    {
+      "label": "Toboggan",
+      "words": [
+        "SLED"
+      ]
+    },
+    {
+      "label": "Well",
+      "words": [
+        "BUCKET"
+      ]
+    },
+    {
+      "label": "Brook",
+      "words": [
+        "CREEK"
+      ]
+    },
+    {
+      "label": "Orc",
+      "words": [
+        "HOBBIT"
+      ]
+    },
+    {
+      "label": "Morning",
+      "words": [
+        "DEW"
+      ]
+    },
+    {
+      "label": "Tempt",
+      "words": [
+        "LURE"
+      ]
+    },
+    {
+      "label": "Fool",
+      "words": [
+        "JOKER"
+      ]
+    },
+    {
+      "label": "Gala",
+      "words": [
+        "APPLES"
+      ]
+    }
+  ],
+  "theme": ""
+}
