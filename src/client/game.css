@@ -964,3 +964,37 @@ dialog { max-height: calc(100vh - 24px); }
 .archives-scroll > p { font-size: 13px; line-height: 1.4; }
 .cal-grid { gap: 3px; }
 .cal-cell { aspect-ratio: auto; height: 44px; }
+
+/* ---- Step 3: leaderboard, Post my result, flair ---- */
+.modal-inner .actions button { min-height: 44px; }
+.leaderboard { display: flex; flex-direction: column; gap: 6px; }
+.lb-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+.lb-row {
+  display: grid;
+  grid-template-columns: 28px 1fr auto;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  padding: 5px 4px;
+  border-bottom: 1px dashed var(--border);
+}
+.lb-rank { color: var(--ink-faint); text-align: right; }
+.lb-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--ink); }
+.lb-score { color: var(--ink); font-weight: 600; }
+.lb-score small { font-size: 12px; font-weight: 400; color: var(--ink-soft); }
+.lb-you { background: color-mix(in srgb, var(--accent-bg) 18%, transparent); border-radius: 4px; }
+.lb-you .lb-name { font-weight: 700; }
+.lb-gap { text-align: center; color: var(--ink-faint); font-size: 12px; padding: 2px 0; }
+.modal-inner p.lb-note { font-size: 12px; line-height: 1.45; }
+.flair-toggle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  font-size: 13px;
+  color: var(--ink);
+  cursor: pointer;
+}
+.flair-toggle input { width: 22px; height: 22px; flex: 0 0 auto; accent-color: var(--accent); }
+.flair-toggle[hidden] { display: none; }

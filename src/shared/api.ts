@@ -15,6 +15,8 @@ export type StateResponse = {
   signedIn: boolean;
   build: string;
   view: PublicView;
+  // Signed in and this player already posted their result comment for this day.
+  posted: boolean;
   // Signed-in players, once this case is closed. Null otherwise.
   stats: PersonalStats | null;
   // Signed-in players: stored in Redis. Signed out: always false (the client also checks local storage).
@@ -41,6 +43,7 @@ export type StatsResponse = {
   type: 'stats';
   signedIn: boolean;
   stats: PersonalStats;
+  flairOn: boolean;
 };
 
 export type ArchiveDay = {
@@ -60,3 +63,26 @@ export type ArchiveResponse = {
 };
 
 export type ErrorResponse = { type: 'error'; message: string };
+
+export type LeaderboardEntry = { rank: number; username: string; score: number; misses: number };
+
+export type LeaderboardResponse = {
+  type: 'leaderboard';
+  dateKey: string;
+  locked: boolean; // true until this player has closed the case
+  total: number; // players who closed it on the day
+  entries: LeaderboardEntry[]; // top 10
+  you: LeaderboardEntry | null;
+};
+
+export type PostResultRequest = { dateKey: string };
+
+export type PostResultResponse = {
+  type: 'post-result';
+  status: 'posted' | 'already' | 'no-post' | 'fallback';
+  message: string;
+};
+
+export type FlairRequest = { enabled: boolean };
+
+export type FlairResponse = { type: 'flair'; enabled: boolean; ok: boolean; message: string };

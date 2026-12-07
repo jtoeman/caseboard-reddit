@@ -39,6 +39,9 @@ Redis is per installation (per subreddit). No personal data beyond the Reddit us
 | `cb:v1:u:<userId>:d:<YYYY-MM-DD>` | JSON `{ v: 1, actions, finishedAt?, onTime? }` for one player and one day. `finishedAt` and `onTime` (closed on its own day) are set when the case is closed. | Step 1 |
 | `cb:v1:u:<userId>:tut` | `"1"` once the player has closed How to play | Step 1 |
 | `cb:v1:u:<userId>:days` | Hash of closed days: field `YYYY-MM-DD`, value `<onTime 1 or 0>:<score>`. Stats, streaks and the Archive marks are worked out from it. | Step 2 |
+| `cb:v1:u:<userId>:flair` | `"1"` when the player turned on streak flair, `"0"` when off | Step 3 |
+| `cb:v1:lb:<YYYY-MM-DD>` | Sorted set, one entry per player who closed the case on its day. Member is the Reddit username (shown on the board); the number packs score, misses and finish time so lower ranks higher. | Step 3 |
+| `cb:v1:posted:<YYYY-MM-DD>` | Hash of user id to the id of the result comment they posted | Step 3 |
 | `cb:v1:post:<YYYY-MM-DD>` | Id of the app's post for that day | Step 1 |
 | `cb:v1:postlock:<YYYY-MM-DD>` | Counter so two overlapping runs never both create a day's post | Step 1 |
 
@@ -52,6 +55,12 @@ Redis is per installation (per subreddit). No personal data beyond the Reddit us
 ## Daily post (Step 2)
 
 The scheduler runs `daily-post` every hour. It makes today's post (`Caseboard #75: Monday, Dec 7`) if it does not exist yet, with `postData { dateKey }` and a pinned comment from the app. The Redis lock means two overlapping runs make one post. A day with no valid case is skipped. Moderators also have a subreddit menu item, "Create today's Caseboard post", for the same thing.
+
+## Reddit features (Step 3)
+
+- Leaderboard [Owner, prompt]: one per day, shown on the result screen only after the player has closed the case. Top 10 plus the player's own rank. Lower score ranks higher; ties go to fewer misses (plain plus Red Herring), then the earlier finish. Only cases closed on their own day are ranked; Archive plays are not. Usernames are stored in the day's sorted set because the board shows them; nothing else about the player is kept.
+- Post my result: comments the spoiler-free result (`Caseboard #75 · score 7` plus the squares, no link) on the day's post from the player's own account (`runAs: USER`). If Reddit would post it as the app, the comment is deleted and the result is copied instead. One result comment per player per day.
+- Streak flair: opt-in from the Stats dialog. Sets the player's flair in this community to `🔍 <streak>`, updated when they close a case on its day, and cleared when turned off. Needs user flair enabled in the subreddit.
 
 ## Fitting Reddit's frame
 

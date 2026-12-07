@@ -57,3 +57,24 @@ export async function loadFinished(userId: string): Promise<DayOutcome[]> {
     return { dateKey, onTime: onTime === '1', score: Number(score) || 0 };
   });
 }
+
+// Opt-in streak flair. Redis key: cb:v1:u:<reddit user id>:flair, "1" when on.
+const flairKey = (userId: string) => `cb:v1:u:${userId}:flair`;
+// Result comments. Redis key: cb:v1:posted:<YYYY-MM-DD>, hash of user id -> comment id.
+const postedKey = (dateKey: string) => `cb:v1:posted:${dateKey}`;
+
+export async function loadFlairPref(userId: string): Promise<boolean> {
+  return (await redis.get(flairKey(userId))) === '1';
+}
+
+export async function saveFlairPref(userId: string, value: boolean): Promise<void> {
+  await redis.set(flairKey(userId), value ? '1' : '0');
+}
+
+export async function loadPostedComment(userId: string, dateKey: string): Promise<string | undefined> {
+  return redis.hGet(postedKey(dateKey), userId);
+}
+
+export async function savePostedComment(userId: string, dateKey: string, commentId: string): Promise<void> {
+  await redis.hSet(postedKey(dateKey), { [userId]: commentId });
+}

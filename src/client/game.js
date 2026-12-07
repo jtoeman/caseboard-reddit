@@ -30,6 +30,13 @@ var resultCloseBtn = document.getElementById('resultCloseBtn');
 var resultHeadline = document.getElementById('resultHeadline');
 var resultStats = document.getElementById('resultStats');
 var shareBtn = document.getElementById('shareBtn');
+var postResultBtn = document.getElementById('postResultBtn');
+var lbListEl = document.getElementById('lbList');
+var lbNoteEl = document.getElementById('lbNote');
+var lbTitleEl = document.getElementById('lbTitle');
+var flairRowEl = document.getElementById('flairRow');
+var flairToggleEl = document.getElementById('flairToggle');
+var flairMsgEl = document.getElementById('flairMsg');
 var toastEl = document.getElementById('toast');
 var nextCaseEl = document.getElementById('nextCase');
 var shareHeadingEl = document.getElementById('shareHeading');
@@ -352,11 +359,69 @@ function renderResult() {
     shareGridEl.appendChild(squaresFor(marks));
   });
   updateCountdown();
+  renderPostButton();
+  loadLeaderboard();
 
   if (!resultModalShown) {
     resultModalShown = true;
     resultModal.showModal();
   }
+}
+
+// "Post my result" comments from the player's own account on the day's post.
+function renderPostButton() {
+  postResultBtn.hidden = !info.signedIn;
+  postResultBtn.disabled = Boolean(info.posted);
+  postResultBtn.textContent = info.posted ? 'Result posted \u2713' : 'Post my result';
+}
+
+var leaderboardRequest = 0;
+function loadLeaderboard() {
+  var mine = ++leaderboardRequest;
+  lbTitleEl.textContent = info.isToday ? "Today's leaderboard" : 'Leaderboard for Case ' + info.caseNumber;
+  lbListEl.innerHTML = '';
+  if (!info.signedIn) {
+    lbNoteEl.textContent = 'Log in to Reddit to join the leaderboard.';
+    return;
+  }
+  lbNoteEl.textContent = 'Loading\u2026';
+  api('leaderboard?date=' + encodeURIComponent(info.dateKey)).then(function (lb) {
+    if (mine !== leaderboardRequest) return;
+    renderLeaderboard(lb);
+  }).catch(function () {
+    if (mine === leaderboardRequest) lbNoteEl.textContent = 'Could not load the leaderboard.';
+  });
+}
+
+function lbRow(e, isYou) {
+  var li = document.createElement('li');
+  li.className = 'lb-row' + (isYou ? ' lb-you' : '');
+  li.innerHTML = '<span class="lb-rank">' + e.rank + '</span>' +
+    '<span class="lb-name">u/' + escapeHtml(e.username) + (isYou ? ' (you)' : '') + '</span>' +
+    '<span class="lb-score">' + e.score + '<small> pts</small></span>';
+  return li;
+}
+
+function renderLeaderboard(lb) {
+  lbListEl.innerHTML = '';
+  if (lb.locked) {
+    lbNoteEl.textContent = 'Close the case to see the leaderboard.';
+    return;
+  }
+  var youName = lb.you ? lb.you.username : null;
+  lb.entries.forEach(function (e) { lbListEl.appendChild(lbRow(e, e.username === youName)); });
+  if (lb.you && lb.you.rank > lb.entries.length) {
+    var gap = document.createElement('li');
+    gap.className = 'lb-gap';
+    gap.textContent = '\u22EF';
+    gap.setAttribute('aria-hidden', 'true');
+    lbListEl.appendChild(gap);
+    lbListEl.appendChild(lbRow(lb.you, true));
+  }
+  var n = lb.total;
+  var note = n === 0 ? 'No one has closed this case on its day yet.' : n + (n === 1 ? ' player' : ' players') + ' closed it on its day. Lower is better; ties go to fewer misses, then the earlier finish.';
+  if (!lb.you && !info.isToday) note += ' Archive plays are not ranked.';
+  lbNoteEl.textContent = note;
 }
 
 function streakLine() {
@@ -438,18 +503,41 @@ function shareText() {
   return buildResultText(info.caseNumber, view.tally.score, view.turnLog, view.openMarks);
 }
 
-shareBtn.addEventListener('click', function () {
+// Copies the result; if the clipboard is blocked, shows the text so it can be copied by hand.
+function copyResult(reason) {
   var text = shareText();
+  var lead = reason ? reason + ' ' : '';
   if (navigator.clipboard && navigator.clipboard.writeText) {
     navigator.clipboard.writeText(text).then(function () {
-      toastEl.textContent = 'Copied to clipboard.';
+      toastEl.textContent = lead + 'Copied to clipboard.';
       showToast('Result copied');
     }, function () {
-      toastEl.textContent = text;
+      toastEl.textContent = lead + text;
     });
   } else {
-    toastEl.textContent = text;
+    toastEl.textContent = lead + text;
   }
+}
+
+shareBtn.addEventListener('click', function () { copyResult(''); });
+
+postResultBtn.addEventListener('click', function () {
+  postResultBtn.disabled = true;
+  postResultBtn.textContent = 'Posting\u2026';
+  api('post-result', { dateKey: info.dateKey }).then(function (r) {
+    if (r.status === 'posted' || r.status === 'already') {
+      info.posted = true;
+      renderPostButton();
+      toastEl.textContent = r.message;
+      showToast(r.message);
+      return;
+    }
+    renderPostButton();
+    copyResult(r.message.replace(/ Copy it instead\.$/, ''));
+  }).catch(function () {
+    renderPostButton();
+    toastEl.textContent = 'Could not post it. Copy it instead.';
+  });
 });
 
 viewResultBtn.addEventListener('click', function () { resultModal.showModal(); });
@@ -718,12 +806,27 @@ function openStats() {
     statGridEl.innerHTML = cells.map(function (c) {
       return '<div class="stat-cell"><b>' + c[1] + '</b><span>' + c[0] + '</span></div>';
     }).join('');
+    flairRowEl.hidden = !data.signedIn;
+    flairToggleEl.checked = Boolean(data.flairOn);
+    flairMsgEl.textContent = '';
     statsNoteEl.textContent = data.signedIn
       ? 'Lower scores are better. Your streak counts cases closed on their own day; Archive plays do not change it.'
       : 'Log in to Reddit to keep your streak and stats.';
     statsModal.showModal();
   }).catch(function () { showToast('Could not load your stats.'); });
 }
+
+flairToggleEl.addEventListener('change', function () {
+  var want = flairToggleEl.checked;
+  flairToggleEl.disabled = true;
+  api('flair', { enabled: want }).then(function (r) {
+    flairToggleEl.checked = r.enabled;
+    flairMsgEl.textContent = r.message;
+  }).catch(function () {
+    flairToggleEl.checked = !want;
+    flairMsgEl.textContent = 'Could not change your flair.';
+  }).then(function () { flairToggleEl.disabled = false; });
+});
 
 statsBtn.addEventListener('click', openStats);
 statsCloseBtn.addEventListener('click', function () { statsModal.close(); });

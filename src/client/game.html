@@ -137,9 +137,15 @@
     </div>
     <div class="stats" id="resultStats"></div>
     <div class="actions">
-      <button class="primary" id="shareBtn">Copy spoiler-free result</button>
+      <button type="button" id="shareBtn">Copy result</button>
+      <button type="button" class="primary" id="postResultBtn" hidden>Post my result</button>
     </div>
-    <div class="toast" id="toast"></div>
+    <div class="toast" id="toast" role="status"></div>
+    <section class="leaderboard" id="leaderboard" aria-labelledby="lbTitle">
+      <div class="modal-section-label" id="lbTitle">Leaderboard</div>
+      <ol class="lb-list" id="lbList"></ol>
+      <p class="lb-note" id="lbNote"></p>
+    </section>
     <div class="next-case" id="nextCase"></div>
   </div>
 </dialog>
@@ -175,6 +181,11 @@
     </div>
     <div class="stat-grid" id="statGrid"></div>
     <p class="signed-out-note" id="statsNote"></p>
+    <label class="flair-toggle" id="flairRow" hidden>
+      <input type="checkbox" id="flairToggle">
+      <span>Show my streak as my flair in this community (for example &ldquo;&#128269; 12&rdquo;)</span>
+    </label>
+    <div class="toast" id="flairMsg" role="status"></div>
   </div>
 </dialog>
 
