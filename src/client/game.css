@@ -848,7 +848,7 @@ dialog::backdrop {
   align-items: center;
   gap: 8px;
   /* Explicit fallback spacing above the button row, on top of .modal-inner's own
-     flex gap — keeps it from crowding the text directly above it in browsers/
+     flex gap: keeps it from crowding the text directly above it in browsers/
      renderers where flexbox gap on the outer column doesn't fully apply. */
   margin-top: 8px;
 }
@@ -863,6 +863,9 @@ body { padding: 10px 10px 12px; }
 
 /* Tile words: never under 12px [Convention]. Long words break onto a second line. */
 .tile {
+  /* A condensed face where the device has one, so more words fit on one line at 12px. */
+  font-family: 'Avenir Next Condensed', 'Roboto Condensed', sans-serif-condensed, 'Arial Narrow', var(--font-sans);
+  font-weight: 500;
   font-size: var(--tile-font, 12px);
   padding: 2px;
   white-space: pre-line;
@@ -901,8 +904,25 @@ button { min-height: 44px; }
 .cal-day { min-height: 36px; }
 .cal-day.cal-themed::after { font-size: 12px; top: -2px; right: 2px; }
 
-.head-actions { width: 128px; }
-.head-actions[hidden] { display: none; }
+/* Compact header: the Reddit frame can be under 600px tall. */
+.masthead { gap: 2px; padding-bottom: 6px; }
+.masthead-row { align-items: center; }
+.masthead h1 { font-size: 24px; line-height: 1.1; }
+.tagline { margin: 0; line-height: 1.3; }
+.head-actions { width: auto; flex-direction: row; gap: 6px; align-items: center; }
+.icon-btn {
+  width: 44px; height: 44px; min-height: 44px; padding: 0;
+  display: inline-flex; align-items: center; justify-content: center;
+  border-radius: 10px; color: var(--ink-soft);
+}
+.icon-btn[hidden] { display: none; }
+.icon-btn svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.icon-btn svg .fill { fill: currentColor; }
+.icon-btn:hover { color: var(--ink); }
+
+/* Board tiles take their height from fitViewport() (grid-auto-rows), not their width. */
+#board .tile { aspect-ratio: auto; height: 100%; }
+.clue-panel { gap: 4px; padding: 7px 12px; }
 .result-legend { font-family: var(--font-mono); font-size: 12px; color: var(--ink-soft); }
 .next-case { font-family: var(--font-mono); font-size: 12px; color: var(--ink-soft); }
 .load-error { font-size: 14px; color: var(--miss); }
@@ -923,3 +943,24 @@ button { min-height: 44px; }
 .share-sq.sq-double { color: var(--double-ink); font-size: 12px; letter-spacing: -0.05em; }
 .share-sq.sq-skip { color: var(--bg); }
 .log-squares { letter-spacing: 0; }
+
+/* ---- Archive and Stats (Reddit build) ---- */
+.cal-day { position: relative; flex-direction: column; gap: 0; line-height: 1.1; }
+.cal-day .cal-score { font-size: 12px; color: var(--ink-soft); }
+.cal-day.cal-done { background: color-mix(in srgb, var(--accent-bg) 22%, var(--tile)); }
+.cal-day.cal-done .cal-num::after { content: ' \2713'; color: var(--accent); }
+.cal-key { font-size: 12px !important; }
+.stat-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.stat-cell { background: var(--tile); border: 1px solid var(--tile-border); border-radius: 8px; padding: 10px 12px; display: flex; flex-direction: column; gap: 2px; }
+.stat-cell b { font-family: var(--font-serif); font-size: 24px; }
+.stat-cell span { font-family: var(--font-mono); font-size: 12px; color: var(--ink-soft); text-transform: uppercase; letter-spacing: 0.06em; }
+
+/* Reddit's mobile frame is short (about 595px tall). Let dialogs use nearly all of it
+   and keep the Archive calendar compact so a full month fits without scrolling. */
+dialog { max-height: calc(100vh - 24px); }
+.modal-inner, .archives-modal-inner { max-height: calc(100vh - 24px); }
+.archives-modal-inner { padding: 14px 16px 16px; }
+.archives-scroll { gap: 10px; }
+.archives-scroll > p { font-size: 13px; line-height: 1.4; }
+.cal-grid { gap: 3px; }
+.cal-cell { aspect-ratio: auto; height: 44px; }

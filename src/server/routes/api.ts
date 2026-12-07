@@ -1,12 +1,14 @@
 import { Hono } from 'hono';
 import { context, reddit } from '@devvit/web/server';
-import type { ActionRequest, ActionResponse, ErrorResponse, StateResponse } from '../../shared/api';
+import type { ActionRequest, ActionResponse, ArchiveResponse, ErrorResponse, StateResponse, StatsResponse } from '../../shared/api';
 import type { Action } from '../../shared/game/types';
 import { applyAction, publicView, replay } from '../../shared/game/engine';
 import { caseLabel, caseNumberFor, formatLongDate } from '../../shared/game/dates';
 import { BUILD_LABEL } from '../../shared/build';
-import { findCase, todayKey } from '../core/cases';
-import { currentUserId, loadDay, loadTutorialSeen, saveDay, saveTutorialSeen } from '../core/saved';
+import { findCase, playableDates, themeFor, todayKey } from '../core/cases';
+import { computeStats } from '../../shared/game/stats';
+import type { PersonalStats } from '../../shared/game/stats';
+import { currentUserId, loadDay, loadFinished, loadTutorialSeen, recordFinished, saveDay, saveTutorialSeen } from '../core/saved';
 import type { SavedDay } from '../core/saved';
 
 // 25 taps plus a Proceed for every clue is well under this.
@@ -22,6 +24,10 @@ function requestedDate(query: string | undefined): string {
   if (query) return query;
   const fromPost = context.postData?.dateKey;
   return typeof fromPost === 'string' ? fromPost : todayKey();
+}
+
+async function statsFor(userId: string): Promise<PersonalStats> {
+  return computeStats(await loadFinished(userId), todayKey());
 }
 
 function cleanActions(raw: unknown): Action[] | null {
@@ -46,6 +52,14 @@ api.get('/state', async (c) => {
     userId ? loadTutorialSeen(userId) : Promise.resolve(false),
   ]);
   const game = replay(found.data, saved?.actions ?? []);
+  const view = publicView(game);
+
+  // Keep the closed-days index in step with the day saves.
+  let stats: PersonalStats | null = null;
+  if (userId && saved && view.over) {
+    await recordFinished(userId, dateKey, saved.onTime === true, view.tally.score);
+    stats = await statsFor(userId);
+  }
 
   return c.json<StateResponse>({
     type: 'state',
@@ -58,7 +72,8 @@ api.get('/state', async (c) => {
     username: username ?? null,
     signedIn: Boolean(userId),
     build: BUILD_LABEL,
-    view: publicView(game),
+    view,
+    stats,
     tutorialSeen,
   });
 });
@@ -86,11 +101,12 @@ api.post('/action', async (c) => {
   if (!prior) return c.json(fail('That move is not valid.'), 400);
 
   const game = replay(found.data, prior);
-  if (game.state.over) return c.json<ActionResponse>({ type: 'result', changed: false, mark: null, view: publicView(game) });
+  if (game.state.over) return c.json<ActionResponse>({ type: 'result', changed: false, mark: null, view: publicView(game), stats: null });
 
   const result = applyAction(game, action[0] ?? -2);
   const view = publicView(game);
 
+  let stats: PersonalStats | null = null;
   if (userId && result.changed) {
     const next: SavedDay = { v: 1, actions: game.actions };
     if (view.over) {
@@ -98,7 +114,36 @@ api.post('/action', async (c) => {
       next.onTime = body.dateKey === todayKey();
     }
     await saveDay(userId, body.dateKey, next);
+    if (view.over) {
+      await recordFinished(userId, body.dateKey, next.onTime === true, view.tally.score);
+      stats = await statsFor(userId);
+    }
   }
 
-  return c.json<ActionResponse>({ type: 'result', changed: result.changed, mark: result.mark, view });
+  return c.json<ActionResponse>({ type: 'result', changed: result.changed, mark: result.mark, view, stats });
+});
+
+api.get('/stats', async (c) => {
+  const userId = currentUserId();
+  const outcomes = userId ? await loadFinished(userId) : [];
+  return c.json<StatsResponse>({ type: 'stats', signedIn: Boolean(userId), stats: computeStats(outcomes, todayKey()) });
+});
+
+// Every playable day (first case through today), with this player's score where closed.
+api.get('/archive', async (c) => {
+  const userId = currentUserId();
+  const outcomes = userId ? await loadFinished(userId) : [];
+  const scores = new Map(outcomes.map((o) => [o.dateKey, o.score]));
+  return c.json<ArchiveResponse>({
+    type: 'archive',
+    todayKey: todayKey(),
+    signedIn: Boolean(userId),
+    days: playableDates().map((dateKey) => ({
+      dateKey,
+      caseNumber: caseNumberFor(dateKey),
+      theme: themeFor(dateKey),
+      score: scores.get(dateKey) ?? null,
+    })),
+    stats: computeStats(outcomes, todayKey()),
+  });
 });

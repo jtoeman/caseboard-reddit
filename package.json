@@ -15,7 +15,8 @@
     "test:types": "tsc --build",
     "test:unit": "rolldown tests/engine.test.ts --format esm --platform node -o .cache/tests/engine.test.mjs && node --test .cache/tests/engine.test.mjs",
     "cases": "node scripts/build-cases.mjs",
-    "preview:local": "vite -c tests/vite.preview.config.mjs"
+    "preview:local": "vite -c tests/vite.preview.config.mjs",
+    "test:server": "node tests/server-smoke.mjs"
   },
   "engines": {
     "node": ">=22.0.0"

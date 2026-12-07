@@ -31,5 +31,7 @@ jobs:
             run: npm run lint
           - name: Unit Test
             run: npm run test:unit
+          - name: Server smoke test
+            run: npm run test:server
           - name: Build
             run: npm run build

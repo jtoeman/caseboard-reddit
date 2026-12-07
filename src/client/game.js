@@ -13,6 +13,8 @@ var queue = Promise.resolve();
 var pendingTiles = {};
 var lastClueSignature = null;
 var resultModalShown = false;
+var latestStats = null;    // PersonalStats once a case is closed (signed in)
+var tutorialChecked = false;
 
 var boardEl = document.getElementById('board');
 var cluePanelEl = document.getElementById('cluePanel');
@@ -54,8 +56,23 @@ var dotsRowEl = document.getElementById('dotsRow');
 var headerShareRowEl = document.getElementById('headerShareRow');
 var viewResultBtn = document.getElementById('viewResultBtn');
 var appEl = document.querySelector('.app');
+var mastheadEl = document.querySelector('.masthead');
+var turnControlsEl = document.querySelector('.turn-controls');
 var eyebrowLabelEl = document.getElementById('eyebrowLabel');
 var feedbackToastEl = document.getElementById('feedbackToast');
+var archiveBtn = document.getElementById('archiveBtn');
+var statsBtn = document.getElementById('statsBtn');
+var archiveModal = document.getElementById('archiveModal');
+var archiveCloseBtn = document.getElementById('archiveCloseBtn');
+var calPrevBtn = document.getElementById('calPrevBtn');
+var calNextBtn = document.getElementById('calNextBtn');
+var calMonthLabel = document.getElementById('calMonthLabel');
+var calGridEl = document.getElementById('calGrid');
+var calEmptyEl = document.getElementById('calEmpty');
+var statsModal = document.getElementById('statsModal');
+var statsCloseBtn = document.getElementById('statsCloseBtn');
+var statGridEl = document.getElementById('statGrid');
+var statsNoteEl = document.getElementById('statsNote');
 
 // ---- Server calls ----
 
@@ -112,11 +129,23 @@ function showFeedback(kind) {
 
 // ---- Layout ----
 
-// Tile words never go under 12px; wider tiles get a little more.
+// The whole game fits in the Reddit frame without scrolling: the board takes the height
+// left after the header, the clue panel, the Proceed button and room for two history rows.
+// Tiles are never taller than they are wide, and never shorter than 44px.
+var BOARD_GAP = 5;
+var HISTORY_RESERVE = 56;
 function fitViewport() {
   var boardMax = appEl.clientWidth;
-  var tileSize = (boardMax - 4 * 5) / 5;
-  var tileFont = Math.max(12, Math.min(14, tileSize * 0.17));
+  var tileW = (boardMax - 4 * BOARD_GAP) / 5;
+  var appStyle = getComputedStyle(appEl);
+  var gap = parseFloat(appStyle.rowGap) || 8;
+  var bodyStyle = getComputedStyle(document.body);
+  var chrome = parseFloat(bodyStyle.paddingTop) + parseFloat(bodyStyle.paddingBottom);
+  var used = mastheadEl.offsetHeight + cluePanelEl.offsetHeight + turnControlsEl.offsetHeight + 4 * gap + chrome + HISTORY_RESERVE;
+  var avail = window.innerHeight - used;
+  var tileH = Math.floor(Math.max(44, Math.min(tileW, (avail - 4 * BOARD_GAP) / 5)));
+  boardEl.style.gridAutoRows = tileH + 'px';
+  var tileFont = Math.max(12, Math.min(14, Math.min(tileW, tileH * 1.2) * 0.17));
   boardEl.style.setProperty('--tile-font', tileFont + 'px');
   if (view) fitTileWords();
 }
@@ -135,17 +164,30 @@ function buildBoard() {
   fitViewport();
 }
 
-// Where to split a long word with a hyphen: near the middle, between syllables if we can.
+// Where to split a long word with one hyphen: the split nearest the middle where the
+// second part starts like a syllable (THANK-FUL, CORN-BREAD, MAY-FLOWER, TRADI-TION).
+// Where to break a word too long for its tile. Prefers a common suffix (GATHER-ING),
+// else the consonant break nearest the middle that keeps blends and digraphs whole.
+var BLENDS = ['BL', 'BR', 'CL', 'CR', 'DR', 'FL', 'FR', 'GL', 'GR', 'PL', 'PR', 'TR', 'SC', 'SK', 'SL', 'SM', 'SN', 'SP', 'ST', 'SW', 'TW', 'CH', 'SH', 'TH', 'WH', 'PH', 'QU'];
+var KEEP_TOGETHER = ['BL', 'BR', 'CL', 'CR', 'DR', 'FL', 'FR', 'GL', 'GR', 'PL', 'PR', 'TR', 'TH', 'CH', 'SH', 'PH', 'WH', 'CK', 'GH', 'QU'];
+var SUFFIXES = ['TION', 'SION', 'NESS', 'MENT', 'LESS', 'ABLE', 'ING', 'FUL'];
 function splitPoint(word) {
   var vowel = /[AEIOUY]/;
+  for (var s = 0; s < SUFFIXES.length; s++) {
+    var suf = SUFFIXES[s], at = word.length - suf.length;
+    if (at >= 4 && word.slice(at) === suf && /^[A-Z]+$/.test(word)) return at;
+  }
   var best = -1, bestScore = Infinity;
-  for (var i = 3; i <= word.length - 3; i++) {
-    var a = word[i - 1], b = word[i];
-    if (!/[A-Z]/.test(a) || !/[A-Z]/.test(b)) continue;
-    var syllable = (vowel.test(a) && !vowel.test(b)) || (!vowel.test(a) && !vowel.test(b) && vowel.test(word[i + 1] || ''));
-    var score = Math.abs(i - word.length / 2) + (syllable ? 0 : 1.5);
+  for (var i = 2; i <= word.length - 3; i++) {
+    var b = word[i], next = word[i + 1] || '';
+    if (!/[A-Z]/.test(word[i - 1]) || !/[A-Z]/.test(b) || vowel.test(b)) continue;
+    if (KEEP_TOGETHER.indexOf(word.slice(i - 1, i + 1)) !== -1) continue;
+    if (!vowel.test(next) && BLENDS.indexOf(b + next) === -1) continue;
+    // A break between two consonants (CHRIS-TIAN) reads better than one after a vowel.
+    var score = Math.abs(i - word.length / 2) + (vowel.test(word[i - 1]) ? 1.5 : 0);
     if (score < bestScore) { bestScore = score; best = i; }
   }
+  if (best === -1) best = Math.ceil(word.length / 2);
   return best;
 }
 
@@ -154,10 +196,16 @@ function fitTileWords() {
   Array.prototype.forEach.call(boardEl.children, function (tile, i) {
     var word = view.words[i];
     tile.textContent = word;
+    if (word.indexOf(' ') !== -1 || !tile.clientWidth) return;
+    // Measure the word on one line against the tile's inner width, with a little room.
     tile.style.whiteSpace = 'nowrap';
-    var fits = tile.scrollWidth <= tile.clientWidth;
+    var range = document.createRange();
+    range.selectNodeContents(tile);
+    var textWidth = range.getBoundingClientRect().width;
     tile.style.whiteSpace = '';
-    if (word.indexOf(' ') !== -1 || fits) return;
+    var cs = getComputedStyle(tile);
+    var inner = tile.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+    if (textWidth <= inner - 2) return;
     var at = splitPoint(word);
     if (at > 0) tile.textContent = word.slice(0, at) + '-\n' + word.slice(at);
   });
@@ -295,7 +343,8 @@ function renderResult() {
     '<span>Clues used: ' + tally.cluesUsed + '</span>' +
     '<span>Plain misses: ' + tally.plainMisses + '</span>' +
     '<span>Red Herring misses: ' + tally.doubleMisses + ' (&times;2 = ' + (tally.doubleMisses * 2) + ' pts)</span>' +
-    '<span>Words found: ' + view.foundCount + ' / ' + view.totalTargets + '</span>';
+    '<span>Words found: ' + view.foundCount + ' / ' + view.totalTargets + '</span>' +
+    streakLine();
 
   shareHeadingEl.textContent = 'CASEBOARD #' + info.caseNumber + ' · SCORE ' + tally.score;
   shareGridEl.innerHTML = '';
@@ -308,6 +357,14 @@ function renderResult() {
     resultModalShown = true;
     resultModal.showModal();
   }
+}
+
+function streakLine() {
+  if (!info.signedIn) return '<span class="signed-out-note">Log in to Reddit to keep your streak and stats.</span>';
+  if (!info.isToday) return '<span>Archive play: your streak is unchanged.</span>';
+  if (!latestStats) return '';
+  var n = latestStats.currentStreak;
+  return '<span>Streak: ' + n + ' day' + (n === 1 ? '' : 's') + ' (best ' + latestStats.maxStreak + ')</span>';
 }
 
 function updateCountdown() {
@@ -331,6 +388,7 @@ function onTileTap(i) {
   sendAction(i, function (res) {
     delete pendingTiles[i];
     view = res.view;
+    if (res.stats) latestStats = res.stats;
     if (res.mark) showFeedback(res.mark === 'double' ? 'miss-double' : res.mark);
     render();
   });
@@ -339,6 +397,7 @@ function onTileTap(i) {
 function proceed() {
   sendAction(-1, function (res) {
     view = res.view;
+    if (res.stats) latestStats = res.stats;
     render();
   });
 }
@@ -525,22 +584,150 @@ tutPrimaryBtn.addEventListener('click', function () {
 function startWith(state) {
   info = state;
   view = state.view;
+  latestStats = state.stats;
   localActions = [];
+  pendingTiles = {};
   lastClueSignature = null;
   resultModalShown = false;
+  queue = Promise.resolve();
   updateEyebrowLabel();
+  archiveBtn.hidden = false;
+  statsBtn.hidden = false;
   buildBoard();
   render();
+  if (tutorialChecked) return;
+  tutorialChecked = true;
   var seen = info.signedIn ? info.tutorialSeen : localTutorialSeen();
   if (!seen && !view.over && view.actionCount === 0) openHelpModal();
 }
 
+// A case from the Archive (or today's, to go back). The post's own day is the default.
+function loadCase(dateKey) {
+  var path = dateKey ? 'state?date=' + encodeURIComponent(dateKey) : 'state';
+  return api(path).then(startWith);
+}
+
 function boot() {
-  api('state').then(startWith).catch(function (err) {
+  loadCase(null).catch(function (err) {
     clueTextEl.innerHTML = '<span class="load-error">' + escapeHtml(err.message || 'Could not load the case.') + '</span>';
     eyebrowLabelEl.textContent = 'Caseboard';
   });
 }
+
+// ---- Archive: the web game's calendar, fed by /api/archive ----
+
+var archiveData = null;
+var archiveViewMonth = null; // "YYYY-MM"
+
+function monthKeyOf(iso) { return iso.slice(0, 7); }
+
+function renderArchiveCalendar() {
+  calGridEl.innerHTML = '';
+  var byDate = {};
+  archiveData.days.forEach(function (d) { byDate[d.dateKey] = d; });
+  var todayStr = archiveData.todayKey;
+  var parts = archiveViewMonth.split('-').map(Number);
+  var year = parts[0], month = parts[1];
+  var monthStart = Date.UTC(year, month - 1, 1);
+  calMonthLabel.textContent = new Date(monthStart).toLocaleDateString('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' });
+  var firstWeekday = new Date(monthStart).getUTCDay();
+  var daysInMonth = new Date(Date.UTC(year, month, 0)).getUTCDate();
+
+  for (var i = 0; i < firstWeekday; i++) {
+    var blank = document.createElement('div');
+    blank.className = 'cal-cell cal-empty';
+    calGridEl.appendChild(blank);
+  }
+
+  var anyPlayable = false;
+  for (var day = 1; day <= daysInMonth; day++) {
+    var iso = year + '-' + (month < 10 ? '0' + month : month) + '-' + (day < 10 ? '0' + day : day);
+    var entry = byDate[iso];
+    var isToday = iso === todayStr;
+    var cell = document.createElement('div');
+    cell.className = 'cal-cell' + (entry ? '' : ' cal-unplayed');
+
+    if (entry) {
+      anyPlayable = true;
+      var label = 'Case ' + entry.caseNumber + (entry.theme ? ': ' + entry.theme : '') + (isToday ? ' (today)' : '') +
+        (entry.score !== null ? ', closed, score ' + entry.score : '');
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'cal-day' + (isToday ? ' cal-today' : '') + (entry.theme ? ' cal-themed' : '') + (entry.score !== null ? ' cal-done' : '');
+      btn.innerHTML = '<span class="cal-num">' + day + '</span>' + (entry.score !== null ? '<span class="cal-score">' + entry.score + '</span>' : '');
+      btn.title = label;
+      btn.setAttribute('aria-label', label);
+      btn.addEventListener('click', (function (clickedIso) {
+        return function () {
+          archiveModal.close();
+          loadCase(clickedIso).catch(function () { showToast('Could not open that case.'); });
+        };
+      })(iso));
+      cell.appendChild(btn);
+    } else {
+      var span = document.createElement('span');
+      span.className = 'cal-day';
+      span.textContent = String(day);
+      cell.appendChild(span);
+    }
+    calGridEl.appendChild(cell);
+  }
+
+  calEmptyEl.hidden = anyPlayable;
+  var dates = archiveData.days.map(function (d) { return d.dateKey; }).sort();
+  var earliestMonth = dates.length ? monthKeyOf(dates[0]) : archiveViewMonth;
+  calPrevBtn.disabled = archiveViewMonth <= earliestMonth;
+  calNextBtn.disabled = archiveViewMonth >= monthKeyOf(todayStr);
+}
+
+function shiftArchiveMonth(delta) {
+  var parts = archiveViewMonth.split('-').map(Number);
+  var d = new Date(Date.UTC(parts[0], parts[1] - 1 + delta, 1));
+  var mm = d.getUTCMonth() + 1;
+  archiveViewMonth = d.getUTCFullYear() + '-' + (mm < 10 ? '0' + mm : mm);
+  renderArchiveCalendar();
+}
+
+function openArchive() {
+  api('archive').then(function (data) {
+    archiveData = data;
+    archiveViewMonth = monthKeyOf(info ? info.dateKey : data.todayKey);
+    renderArchiveCalendar();
+    archiveModal.showModal();
+  }).catch(function () { showToast('Could not load the Archive.'); });
+}
+
+archiveBtn.addEventListener('click', openArchive);
+archiveCloseBtn.addEventListener('click', function () { archiveModal.close(); });
+archiveModal.addEventListener('click', function (e) { if (e.target === archiveModal) archiveModal.close(); });
+calPrevBtn.addEventListener('click', function () { shiftArchiveMonth(-1); });
+calNextBtn.addEventListener('click', function () { shiftArchiveMonth(1); });
+
+// ---- Stats ----
+
+function openStats() {
+  api('stats').then(function (data) {
+    var st = data.stats;
+    var cells = [
+      ['Cases closed', st.played],
+      ['Current streak', st.currentStreak],
+      ['Best streak', st.maxStreak],
+      ['Average score', st.averageScore === null ? '-' : st.averageScore],
+      ['Best score', st.bestScore === null ? '-' : st.bestScore]
+    ];
+    statGridEl.innerHTML = cells.map(function (c) {
+      return '<div class="stat-cell"><b>' + c[1] + '</b><span>' + c[0] + '</span></div>';
+    }).join('');
+    statsNoteEl.textContent = data.signedIn
+      ? 'Lower scores are better. Your streak counts cases closed on their own day; Archive plays do not change it.'
+      : 'Log in to Reddit to keep your streak and stats.';
+    statsModal.showModal();
+  }).catch(function () { showToast('Could not load your stats.'); });
+}
+
+statsBtn.addEventListener('click', openStats);
+statsCloseBtn.addEventListener('click', function () { statsModal.close(); });
+statsModal.addEventListener('click', function (e) { if (e.target === statsModal) statsModal.close(); });
 
 window.addEventListener('resize', fitViewport);
 if (window.visualViewport) window.visualViewport.addEventListener('resize', fitViewport);

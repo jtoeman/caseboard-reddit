@@ -1,5 +1,6 @@
 import { context, redis } from '@devvit/web/server';
 import type { Action } from '../../shared/game/types';
+import type { DayOutcome } from '../../shared/game/stats';
 
 // Per-player, per-day save: the list of actions, replayed by the server to rebuild the
 // case. Versioned so the shape can change later.
@@ -13,6 +14,9 @@ export type SavedDay = {
 
 const dayKey = (userId: string, dateKey: string) => `cb:v1:u:${userId}:d:${dateKey}`;
 const tutorialKey = (userId: string) => `cb:v1:u:${userId}:tut`;
+// Index of closed cases, one hash per player: field = date, value = "<onTime 1|0>:<score>".
+// Redis key: cb:v1:u:<reddit user id>:days
+const daysKey = (userId: string) => `cb:v1:u:${userId}:days`;
 
 export function currentUserId(): string | undefined {
   return context.userId;
@@ -40,4 +44,16 @@ export async function loadTutorialSeen(userId: string): Promise<boolean> {
 
 export async function saveTutorialSeen(userId: string): Promise<void> {
   await redis.set(tutorialKey(userId), '1');
+}
+
+export async function recordFinished(userId: string, dateKey: string, onTime: boolean, score: number): Promise<void> {
+  await redis.hSet(daysKey(userId), { [dateKey]: `${onTime ? 1 : 0}:${score}` });
+}
+
+export async function loadFinished(userId: string): Promise<DayOutcome[]> {
+  const all = await redis.hGetAll(daysKey(userId));
+  return Object.entries(all).map(([dateKey, v]) => {
+    const [onTime, score] = v.split(':');
+    return { dateKey, onTime: onTime === '1', score: Number(score) || 0 };
+  });
 }

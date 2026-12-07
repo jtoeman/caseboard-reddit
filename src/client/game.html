@@ -14,13 +14,20 @@
       <div class="masthead-title">
         <div class="eyebrow"><span id="eyebrowLabel">Loading&hellip;</span></div>
         <h1>Caseboard</h1>
-        <p class="tagline">Find the 8 words to solve the case (beware the red herrings!)</p>
       </div>
       <span class="head-actions">
-        <button type="button" class="help-btn" id="helpBtn">How to play</button>
-        <button type="button" class="help-btn" id="archiveBtn" hidden>Archive</button>
+        <button type="button" class="icon-btn" id="helpBtn" aria-label="How to play" title="How to play">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M9.3 9.2a2.8 2.8 0 0 1 5.4 1c0 1.9-2.7 2.4-2.7 4.1"/><circle cx="12" cy="17.6" r="0.6" class="fill"/></svg>
+        </button>
+        <button type="button" class="icon-btn" id="archiveBtn" aria-label="Archive" title="Archive" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>
+        </button>
+        <button type="button" class="icon-btn" id="statsBtn" aria-label="Stats" title="Stats" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V12M12 20V5M19 20v-5"/></svg>
+        </button>
       </span>
     </div>
+    <p class="tagline">Find the 8 words to solve the case (beware the red herrings!)</p>
   </div>
 
   <div class="clue-panel" id="cluePanel">
@@ -134,6 +141,40 @@
     </div>
     <div class="toast" id="toast"></div>
     <div class="next-case" id="nextCase"></div>
+  </div>
+</dialog>
+
+<dialog id="archiveModal">
+  <div class="modal-inner archives-modal-inner">
+    <div class="archives-scroll">
+      <div class="modal-header">
+        <h2>Case Archive</h2>
+        <button type="button" class="modal-close" id="archiveCloseBtn">Close</button>
+      </div>
+      <p>Replay any past case. These don&rsquo;t affect your streak.</p>
+      <div class="cal-nav">
+        <button type="button" class="cal-nav-btn" id="calPrevBtn" aria-label="Previous month">&#8249;</button>
+        <span class="cal-month-label" id="calMonthLabel"></span>
+        <button type="button" class="cal-nav-btn" id="calNextBtn" aria-label="Next month">&#8250;</button>
+      </div>
+      <div class="cal-weekdays">
+        <span>S</span><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span>
+      </div>
+      <div class="cal-grid" id="calGrid"></div>
+      <p class="archives-empty" id="calEmpty" hidden>No cases this month.</p>
+      <p class="cal-key">&#10003; = closed, with your score. &#9733; = themed case.</p>
+    </div>
+  </div>
+</dialog>
+
+<dialog id="statsModal">
+  <div class="modal-inner">
+    <div class="modal-header">
+      <h2>Your stats</h2>
+      <button type="button" class="modal-close" id="statsCloseBtn">Close</button>
+    </div>
+    <div class="stat-grid" id="statGrid"></div>
+    <p class="signed-out-note" id="statsNote"></p>
   </div>
 </dialog>
 

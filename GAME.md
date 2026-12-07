@@ -38,8 +38,30 @@ Redis is per installation (per subreddit). No personal data beyond the Reddit us
 |---|---|---|
 | `cb:v1:u:<userId>:d:<YYYY-MM-DD>` | JSON `{ v: 1, actions, finishedAt?, onTime? }` for one player and one day. `finishedAt` and `onTime` (closed on its own day) are set when the case is closed. | Step 1 |
 | `cb:v1:u:<userId>:tut` | `"1"` once the player has closed How to play | Step 1 |
+| `cb:v1:u:<userId>:days` | Hash of closed days: field `YYYY-MM-DD`, value `<onTime 1 or 0>:<score>`. Stats, streaks and the Archive marks are worked out from it. | Step 2 |
 | `cb:v1:post:<YYYY-MM-DD>` | Id of the app's post for that day | Step 1 |
 | `cb:v1:postlock:<YYYY-MM-DD>` | Counter so two overlapping runs never both create a day's post | Step 1 |
+
+## Stats, streaks and the Archive (Step 2)
+
+- A streak counts days closed on their own day (`onTime`). Archive plays count as cases closed and show their score in the Archive, but never touch a streak. The current streak runs back from today, or from yesterday if today is not closed yet.
+- Stats shown: cases closed, current streak, best streak, average score, best score (lower is better).
+- `GET /api/stats` and `GET /api/archive` (every day from #1 through today that has a case, with the player's score where closed). `GET /api/state?date=YYYY-MM-DD` opens a past case; future days and days before #1 are refused.
+- Signed-out players can play; nothing is saved and the result screen says so.
+
+## Daily post (Step 2)
+
+The scheduler runs `daily-post` every hour. It makes today's post (`Caseboard #75: Monday, Dec 7`) if it does not exist yet, with `postData { dateKey }` and a pinned comment from the app. The Redis lock means two overlapping runs make one post. A day with no valid case is skipped. Moderators also have a subreddit menu item, "Create today's Caseboard post", for the same thing.
+
+## Fitting Reddit's frame
+
+Reddit's mobile frame on desktop is about 375x595. The board sizes its rows from the height that is left after the header, clue panel and button, so the whole case fits without scrolling. Tile words use a condensed system font; a word that still does not fit is split once with a hyphen at a natural break (THANK-FUL, GATHER-ING).
+
+## Testing locally
+
+- `npm run test:unit`: engine checks against the Dec 7 case.
+- `npm run test:server`: the real routes and daily-post code with Reddit and Redis stubbed.
+- `npm run preview:local`: the real client and API at http://localhost:5198/game.html with the same stubs.
 
 ## Where the puzzle data lives
 

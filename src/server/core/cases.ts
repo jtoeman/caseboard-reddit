@@ -29,3 +29,7 @@ export function playableDates(): string[] {
   const today = todayKey();
   return [...cases.keys()].filter((d) => d >= FIRST_CASE_DATE && d <= today).sort().reverse();
 }
+
+export function themeFor(dateKey: string): string {
+  return cases.get(dateKey)?.theme ?? '';
+}

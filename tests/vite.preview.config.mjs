@@ -1,5 +1,5 @@
 // Local layout preview: the real client and the real /api routes, with Reddit and Redis stubbed.
-// npm run preview:local, then open http://localhost:5199/splash.html or /game.html
+// npm run preview:local, then open http://localhost:5198/splash.html or /game.html
 import { defineConfig } from "vite";
 import { fileURLToPath } from "node:url";
 
@@ -34,5 +34,5 @@ export default defineConfig({
     },
   },
   ssr: { noExternal: true },
-  server: { port: 5199, strictPort: true },
+  server: { port: 5198, strictPort: true },
 });
